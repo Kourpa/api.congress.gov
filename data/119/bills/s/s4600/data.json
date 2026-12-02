@@ -49,9 +49,52 @@
       "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 512.",
       "type": "calendar",
       "under": "General Orders"
+    },
+    {
+      "acted_at": "2026-12-01",
+      "action_code": "",
+      "references": [],
+      "text": "The committee substitute withdrawn by Unanimous Consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-01",
+      "action_code": "",
+      "references": [
+        {
+          "reference": "CR S5896-5897",
+          "type": "consideration"
+        }
+      ],
+      "text": "Measure laid before Senate by unanimous consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-01",
+      "action_code": "",
+      "how": "by Voice Vote",
+      "references": [
+        {
+          "reference": "CR S5897",
+          "type": "text of amendment in the nature of a substitute"
+        }
+      ],
+      "result": "pass",
+      "status": "PASS_OVER:SENATE",
+      "text": "Passed Senate with an amendment by Voice Vote.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "s"
     }
   ],
-  "amendments": [],
+  "amendments": [
+    {
+      "amendment_id": "samdt7035-119",
+      "amendment_type": "samdt",
+      "chamber": "s",
+      "number": "7035"
+    }
+  ],
   "bill_id": "s4600-119",
   "bill_type": "s",
   "by_request": false,
@@ -86,6 +129,8 @@
     "active_at": "2026-06-17",
     "awaiting_signature": false,
     "enacted": false,
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-01",
     "vetoed": false
   },
   "introduced_at": "2026-05-20",
@@ -102,8 +147,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "REPORTED",
-  "status_at": "2026-06-17",
+  "status": "PASS_OVER:SENATE",
+  "status_at": "2026-12-01",
   "subjects": [
     "Asia",
     "Brunei",
@@ -123,6 +168,13 @@
   "summary": null,
   "titles": [
     {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "South China Sea Strategy Act of 2026",
+      "type": "display"
+    },
+    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -137,11 +189,11 @@
       "type": "short"
     },
     {
-      "as": null,
+      "as": "passed senate",
       "is_for_portion": false,
       "textVersionCode": null,
       "title": "South China Sea Strategy Act of 2026",
-      "type": "display"
+      "type": "short"
     },
     {
       "as": "introduced",
@@ -151,6 +203,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-09-25T18:59:56Z",
+  "updated_at": "2026-12-02T16:07:48Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4600.xml"
 }

@@ -1,13 +1,16 @@
-<bill session="119" type="h" number="185" updated="2026-12-01T15:42:05Z">
-  <state datetime="2025-01-03">REFERRED</state>
+<bill session="119" type="h" number="185" updated="2026-12-02T17:33:58Z">
+  <state datetime="2026-12-01T18:01:04-05:00">PASS_OVER:HOUSE</state>
   <status>
-    <introduced datetime="2025-01-03"/>
+    <unknown datetime="2026-12-01T18:01:04-05:00"/>
   </status>
   <introduced datetime="2025-01-03"/>
   <titles>
-    <title type="display">Responsible Legislating Act</title>
-    <title type="short" as="introduced">Responsible Legislating Act</title>
     <title type="official" as="introduced">To advance responsible policies.</title>
+    <title type="official">To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes.</title>
+    <title type="official" as="amended by house">To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes.</title>
+    <title type="display">Epstein Files Transparency Act II</title>
+    <title type="short" as="introduced">Responsible Legislating Act</title>
+    <title type="short" as="passed house">Epstein Files Transparency Act II</title>
   </titles>
   <sponsor bioguide_id="M000312"/>
   <cosponsors/>
@@ -84,6 +87,36 @@
     <action datetime="2025-03-14">
       <text>Referred to the Subcommittee on Livestock, Dairy, and Poultry.</text>
     </action>
+    <action datetime="2026-12-01T16:39:03-05:00">
+      <text>Mr. Massie moved to suspend the rules and pass the bill, as amended.</text>
+    </action>
+    <action datetime="2026-12-01T16:39:06-05:00">
+      <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H6451-6457" label="consideration"/>
+    </action>
+    <action datetime="2026-12-01T16:39:07-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 185.</text>
+    </action>
+    <action datetime="2026-12-01T17:24:40-05:00">
+      <text>At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.</text>
+    </action>
+    <action datetime="2026-12-01T17:53:43-05:00">
+      <text>Considered as unfinished business.</text>
+      <reference ref="CR H6458-6459" label="consideration"/>
+    </action>
+    <vote how="roll" type="vote" roll="333" datetime="2026-12-01T18:01:04-05:00" where="h" result="pass" suspension="1" state="PASS_OVER:HOUSE">
+      <text>On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333).</text>
+      <reference ref="CR H6451-6452" label="text"/>
+    </vote>
+    <action datetime="2026-12-01T18:01:05-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
+    <action datetime="2026-12-01T18:01:09-05:00">
+      <text>The title of the measure was amended. Agreed to without objection.</text>
+    </action>
+    <action datetime="2026-12-01">
+      <text>Received in the Senate.</text>
+    </action>
   </actions>
   <committees>
     <committee code="HSAG" name="House Agriculture" subcommittee="" activity="Referred To"/>
@@ -118,7 +151,7 @@
     <bill session="119" type="h" number="2480" relation="unknown"/>
   </relatedbills>
   <subjects>
-    <term name="Government operations and politics"/>
+    <term name="Law"/>
     <term name="Administrative law and regulatory procedures"/>
     <term name="Advisory bodies"/>
     <term name="Agricultural marketing and promotion"/>

@@ -1,13 +1,14 @@
-<bill session="119" type="s" number="4600" updated="2026-09-25T18:59:56Z">
-  <state datetime="2026-06-17">REPORTED</state>
+<bill session="119" type="s" number="4600" updated="2026-12-02T16:07:48Z">
+  <state datetime="2026-12-01">PASS_OVER:SENATE</state>
   <status>
-    <unknown datetime="2026-06-17"/>
+    <unknown datetime="2026-12-01"/>
   </status>
   <introduced datetime="2026-05-20"/>
   <titles>
+    <title type="display">South China Sea Strategy Act of 2026</title>
     <title type="short" as="introduced">South China Sea Strategy Act of 2026</title>
     <title type="short" as="reported to senate">South China Sea Strategy Act of 2026</title>
-    <title type="display">South China Sea Strategy Act of 2026</title>
+    <title type="short" as="passed senate">South China Sea Strategy Act of 2026</title>
     <title type="official" as="introduced">A bill to require a South China Sea diplomatic engagement strategy, and for other purposes.</title>
   </titles>
   <sponsor bioguide_id="D000622"/>
@@ -30,6 +31,17 @@
     <calendar datetime="2026-07-27" calendar="Senate Legislative" under="General Orders" number="512">
       <text>Placed on Senate Legislative Calendar under General Orders. Calendar No. 512.</text>
     </calendar>
+    <action datetime="2026-12-01">
+      <text>The committee substitute withdrawn by Unanimous Consent.</text>
+    </action>
+    <action datetime="2026-12-01">
+      <text>Measure laid before Senate by unanimous consent.</text>
+      <reference ref="CR S5896-5897" label="consideration"/>
+    </action>
+    <vote how="by Voice Vote" type="vote" datetime="2026-12-01" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate with an amendment by Voice Vote.</text>
+      <reference ref="CR S5897" label="text of amendment in the nature of a substitute"/>
+    </vote>
   </actions>
   <committees>
     <committee code="SSFR" name="Senate Foreign Relations" subcommittee="" activity="Reported By, Markup By, Referred To"/>
@@ -50,5 +62,7 @@
     <term name="Taiwan"/>
     <term name="Vietnam"/>
   </subjects>
-  <amendments/>
+  <amendments>
+    <amendment number="s7035"/>
+  </amendments>
 </bill>

@@ -1,7 +1,7 @@
-<bill session="119" type="s" number="4767" updated="2026-11-10T22:20:01Z">
-  <state datetime="2026-06-11">REFERRED</state>
+<bill session="119" type="s" number="4767" updated="2026-12-02T12:03:29Z">
+  <state datetime="2026-12-01">REPORTED</state>
   <status>
-    <introduced datetime="2026-06-11"/>
+    <unknown datetime="2026-12-01"/>
   </status>
   <introduced datetime="2026-06-11"/>
   <titles>
@@ -14,6 +14,7 @@
     <cosponsor bioguide_id="B001303" joined="2026-06-11"/>
     <cosponsor bioguide_id="C000127" joined="2026-07-23"/>
     <cosponsor bioguide_id="C001088" joined="2026-11-09"/>
+    <cosponsor bioguide_id="W000790" joined="2026-12-01"/>
   </cosponsors>
   <actions>
     <action datetime="2026-06-11">
@@ -25,9 +26,12 @@
     <action datetime="2026-07-21">
       <text>Committee on Energy and Natural Resources Subcommittee on National Parks. Hearings held.</text>
     </action>
+    <action datetime="2026-12-01" state="REPORTED">
+      <text>Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.</text>
+    </action>
   </actions>
   <committees>
-    <committee code="SSEG" name="Senate Energy and Natural Resources" subcommittee="" activity="Referred To"/>
+    <committee code="SSEG" name="Senate Energy and Natural Resources" subcommittee="" activity="Markup By, Referred To"/>
     <committee code="SSEG04" name="Senate Energy and Natural Resources" subcommittee="National Parks" activity="Hearings By (Subcommittee)"/>
   </committees>
   <relatedbills>

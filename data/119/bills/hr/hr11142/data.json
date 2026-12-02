@@ -17,6 +17,18 @@
       "status": "REFERRED",
       "text": "Referred to the House Committee on House Administration.",
       "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-01T10:15:06-05:00",
+      "action_code": "H1L210",
+      "bill_ids": [
+        "hres1679-119",
+        "hr3495-119",
+        "hr5267-119"
+      ],
+      "references": [],
+      "text": "Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -37,7 +49,8 @@
   "cosponsors": [],
   "enacted_as": null,
   "history": {
-    "active": false,
+    "active": true,
+    "active_at": "2026-12-01T10:15:06-05:00",
     "awaiting_signature": false,
     "enacted": false,
     "vetoed": false
@@ -56,6 +69,12 @@
     {
       "bill_id": "s4134-119",
       "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hres1679-119",
+      "identified_by": "House",
       "reason": "related",
       "type": "bill"
     }
@@ -104,6 +123,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-11-25T20:24:56Z",
+  "updated_at": "2026-12-02T20:36:31Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11142.xml"
 }

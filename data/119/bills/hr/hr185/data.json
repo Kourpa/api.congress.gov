@@ -237,6 +237,91 @@
       "references": [],
       "text": "Referred to the Subcommittee on Livestock, Dairy, and Poultry.",
       "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-01T16:39:03-05:00",
+      "action_code": "H30300",
+      "references": [],
+      "text": "Mr. Massie moved to suspend the rules and pass the bill, as amended.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-01T16:39:06-05:00",
+      "action_code": "H30000",
+      "references": [
+        {
+          "reference": "CR H6451-6457",
+          "type": "consideration"
+        }
+      ],
+      "text": "Considered under suspension of the rules.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-01T16:39:07-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 185.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-01T17:24:40-05:00",
+      "action_code": "H37220",
+      "references": [],
+      "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-01T17:53:43-05:00",
+      "action_code": "H30000",
+      "references": [
+        {
+          "reference": "CR H6458-6459",
+          "type": "consideration"
+        }
+      ],
+      "text": "Considered as unfinished business.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-01T18:01:04-05:00",
+      "action_code": "H37300",
+      "how": "roll",
+      "references": [
+        {
+          "reference": "CR H6451-6452",
+          "type": "text"
+        }
+      ],
+      "result": "pass",
+      "roll": "333",
+      "status": "PASS_OVER:HOUSE",
+      "suspension": true,
+      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333).",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-01T18:01:05-05:00",
+      "action_code": "H38310",
+      "references": [],
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-01T18:01:09-05:00",
+      "action_code": "H38800",
+      "references": [],
+      "text": "The title of the measure was amended. Agreed to without objection.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-01",
+      "action_code": "",
+      "references": [],
+      "text": "Received in the Senate.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -415,14 +500,17 @@
   "cosponsors": [],
   "enacted_as": null,
   "history": {
-    "active": false,
+    "active": true,
+    "active_at": "2026-12-01T16:39:03-05:00",
     "awaiting_signature": false,
     "enacted": false,
+    "house_passage_result": "pass",
+    "house_passage_result_at": "2026-12-01T18:01:04-05:00",
     "vetoed": false
   },
   "introduced_at": "2025-01-03",
   "number": "185",
-  "official_title": "To advance responsible policies.",
+  "official_title": "To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes.",
   "popular_title": null,
   "related_bills": [
     {
@@ -456,7 +544,7 @@
       "type": "bill"
     }
   ],
-  "short_title": "Responsible Legislating Act",
+  "short_title": "Epstein Files Transparency Act II",
   "sponsor": {
     "bioguide_id": "M000312",
     "district": "2",
@@ -465,8 +553,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "REFERRED",
-  "status_at": "2025-01-03",
+  "status": "PASS_OVER:HOUSE",
+  "status_at": "2026-12-01T18:01:04-05:00",
   "subjects": [
     "Administrative law and regulatory procedures",
     "Advisory bodies",
@@ -495,7 +583,6 @@
     "First responders and emergency personnel",
     "Government employee pay, benefits, personnel management",
     "Government information and archives",
-    "Government operations and politics",
     "Higher education",
     "Historical and cultural resources",
     "House of Representatives",
@@ -505,6 +592,7 @@
     "Income tax exclusion",
     "Inflation and prices",
     "Interest, dividends, interest rates",
+    "Law",
     "Law enforcement officers",
     "Life, casualty, property insurance",
     "Livestock",
@@ -523,7 +611,7 @@
     "Veterans' education, employment, rehabilitation",
     "Wages and earnings"
   ],
-  "subjects_top_term": "Government operations and politics",
+  "subjects_top_term": "Law",
   "summary": {
     "as": "Introduced in House",
     "asOf": "2025-01-03",
@@ -532,10 +620,31 @@
   },
   "titles": [
     {
+      "as": "introduced",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "To advance responsible policies.",
+      "type": "official"
+    },
+    {
       "as": null,
       "is_for_portion": false,
       "textVersionCode": null,
-      "title": "Responsible Legislating Act",
+      "title": "To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes.",
+      "type": "official"
+    },
+    {
+      "as": "amended by house",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes.",
+      "type": "official"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Epstein Files Transparency Act II",
       "type": "display"
     },
     {
@@ -546,13 +655,13 @@
       "type": "short"
     },
     {
-      "as": "introduced",
+      "as": "passed house",
       "is_for_portion": false,
       "textVersionCode": null,
-      "title": "To advance responsible policies.",
-      "type": "official"
+      "title": "Epstein Files Transparency Act II",
+      "type": "short"
     }
   ],
-  "updated_at": "2026-12-01T15:42:05Z",
+  "updated_at": "2026-12-02T17:33:58Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr185.xml"
 }

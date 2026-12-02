@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>185</number>
-    <updateDate>2026-12-01T15:42:05Z</updateDate>
-    <updateDateIncludingText>2026-12-01T15:42:05Z</updateDateIncludingText>
+    <updateDate>2026-12-02T17:33:58Z</updateDate>
+    <updateDateIncludingText>2026-12-02T20:03:43Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -374,6 +374,133 @@
       </item>
     </relatedBills>
     <actions>
+      <item>
+        <actionDate>2026-12-01</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Received in the Senate.</text>
+        <type>IntroReferral</type>
+      </item>
+      <item>
+        <actionDate>2026-12-01</actionDate>
+        <actionTime>18:01:09</actionTime>
+        <text>The title of the measure was amended. Agreed to without objection.</text>
+        <type>Floor</type>
+        <actionCode>H38800</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-01</actionDate>
+        <actionTime>18:01:05</actionTime>
+        <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+        <type>Floor</type>
+        <actionCode>H38310</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-01</actionDate>
+        <actionTime>18:01:04</actionTime>
+        <text>On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333). (text: CR H6451-6452)</text>
+        <type>Floor</type>
+        <actionCode>H37300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>333</rollNumber>
+            <url>https://clerk.house.gov/evs/2026/roll333.xml</url>
+            <chamber>House</chamber>
+            <congress>119</congress>
+            <date>2026-12-01T23:01:04Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-01</actionDate>
+        <actionTime>18:01:04</actionTime>
+        <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333).</text>
+        <type>Floor</type>
+        <actionCode>8000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>333</rollNumber>
+            <url>https://clerk.house.gov/evs/2026/roll333.xml</url>
+            <chamber>House</chamber>
+            <congress>119</congress>
+            <date>2026-12-01T23:01:04Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-01</actionDate>
+        <actionTime>17:53:43</actionTime>
+        <text>Considered as unfinished business. (consideration: CR H6458-6459)</text>
+        <type>Floor</type>
+        <actionCode>H30000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-01</actionDate>
+        <actionTime>17:24:40</actionTime>
+        <text>At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.</text>
+        <type>Floor</type>
+        <actionCode>H37220</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-01</actionDate>
+        <actionTime>16:39:07</actionTime>
+        <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 185.</text>
+        <type>Floor</type>
+        <actionCode>H8D000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-01</actionDate>
+        <actionTime>16:39:06</actionTime>
+        <text>Considered under suspension of the rules. (consideration: CR H6451-6457)</text>
+        <type>Floor</type>
+        <actionCode>H30000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-01</actionDate>
+        <actionTime>16:39:03</actionTime>
+        <text>Mr. Massie moved to suspend the rules and pass the bill, as amended.</text>
+        <type>Floor</type>
+        <actionCode>H30300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
       <item>
         <actionDate>2025-03-14</actionDate>
         <committees>
@@ -775,7 +902,7 @@
       </item>
     </sponsors>
     <policyArea>
-      <name>Government Operations and Politics</name>
+      <name>Law</name>
     </policyArea>
     <subjects>
       <legislativeSubjects>
@@ -993,8 +1120,8 @@
         </item>
       </legislativeSubjects>
       <policyArea>
-        <name>Government Operations and Politics</name>
-        <updateDate>2025-03-10T19:28:12Z</updateDate>
+        <name>Law</name>
+        <updateDate>2026-12-02T14:03:03Z</updateDate>
       </policyArea>
     </subjects>
     <summaries>
@@ -1006,13 +1133,43 @@
         <text><![CDATA[<p><em>Two analyses are included below. The first, updated analysis below is based on <a href="https://docs.house.gov/billsthisweek/20261130/H185_SUS_xml%20(1).pdf">draft bill text</a> that was made available by the House of Representatives and differs from the bill text as introduced. The second analysis is based on the bill text as originally introduced.</em></p><p><strong>Epstein Files Transparency Act II</strong></p><p>This bill strengthens the disclosure requirements under the Epstein Files Transparency Act (EFTA) and establishes a mechanism to enforce the requirements.</p><p>EFTA, enacted in 2025, requires the Department of Justice (DOJ) to make publicly available all unclassified records in its possession related to Jeffrey Epstein, subject to limited exceptions. Among the exceptions, the law permits withholding or redacting identifying information about victims and materials that could jeopardize an active federal investigation.</p><p>This bill expressly prohibits DOJ from withholding, delaying, or redacting a file based on common law legal privileges, including attorney-client privilege and work-product privilege. The bill also requires each redaction (currently, all redactions) to have a written justification.</p><p>To enforce EFTA's disclosure requirements, the bill allows victims, state prosecutors or authorized officials, and Members of Congress to sue DOJ in federal court for failing to comply.</p><p>Under the bill, victims may access full, unredacted records related to them or the harm they suffered, including handwritten notes of Federal Bureau of Investigation (FBI) officials during witness interviews; state prosecutors or authorized officials may review full, unredacted records (including classified records) and use them in investigations and judicial proceedings; and Members of Congress may access full, unredacted versions of Epstein-related records that are made publicly available under EFTA.</p><p>Finally, the bill subjects officials or employees of the DOJ, FBI, or U.S. attorneys' offices to federal criminal penalties for concealing, removing, destroying, mutilating, falsifying, withholding, misrepresenting, or making false statements or certifications concerning Epstein-related records.</p><p><em>The analysis below is based on the bill text as originally introduced. Draft bill text would make this bill a vehicle for the Epstein Files Transparency Act II.&nbsp;</em></p><p><strong>Responsible Legislating Act</strong></p><p>This bill establishes or modifies various federal programs and requirements, including those related to retirement accounts, penalties for certain sex offenses, foreign investment and ownership, and appropriations.</p><p>The bill makes changes to retirement account contributions and distributions, including increasing the maximum amount that may be contributed to a Roth Individual Retirement Account&nbsp;(IRA) to include certain contributions to a Savings Incentive Match Plan for Employees (SIMPLE IRA) or Simplified&nbsp;Employee Pension (SEP) plan, subject to limitations.&nbsp;</p><p>The bill establishes an enhanced penalty—an additional prison term of up to five years—for certain interstate human trafficking offenses or coercion of sexual activity that occurs in a school zone or related area.</p><p>The Department of Commerce must report on efforts to increase foreign direct investment in semiconductor-related manufacturing and production. The Federal Maritime Commission must evaluate the effect of foreign ownership of marine terminals at the 15 largest U.S. container ports on U.S. economic security.</p><p>The bill provides additional appropriations for the Departments of Health and Human Services, Agriculture, State, Defense, Homeland Security, and Energy.</p><p>The bill extends mandatory livestock market reporting requirements through&nbsp;FY2025.</p><p>The bill revises the required frequency of meetings held by a credit union's board of directors by decreasing the frequency for existing credit unions with satisfactory soundness ratings.&nbsp;</p><p>The National Aeronautics and Space Administration's (NASA's) enhanced-use leasing authority is reauthorized through 2033.</p><p>The bill requires hearings on the bill's implementation within one year of the date of enactment.</p>]]></text>
       </summary>
     </summaries>
-    <title>Responsible Legislating Act</title>
+    <title>Epstein Files Transparency Act II</title>
     <titles>
+      <item>
+        <titleType>Official Titles as Amended by House</titleType>
+        <titleTypeCode>7</titleTypeCode>
+        <title>To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes.</title>
+        <updateDate>2026-12-02T09:08:26Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Engrossed in House</billTextVersionName>
+        <billTextVersionCode>EH</billTextVersionCode>
+      </item>
       <item>
         <titleType>Display Title</titleType>
         <titleTypeCode>45</titleTypeCode>
-        <title>Responsible Legislating Act</title>
-        <updateDate>2025-03-06T07:23:21Z</updateDate>
+        <title>Epstein Files Transparency Act II</title>
+        <updateDate>2026-12-02T06:23:35Z</updateDate>
+      </item>
+      <item>
+        <titleType>Short Title(s) as Passed House</titleType>
+        <titleTypeCode>104</titleTypeCode>
+        <title>Epstein Files Transparency Act II</title>
+        <updateDate>2026-12-02T06:23:34Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Engrossed in House</billTextVersionName>
+        <billTextVersionCode>EH</billTextVersionCode>
+      </item>
+      <item>
+        <titleType>Official Title from EH (Engrossed in House) bill text</titleType>
+        <titleTypeCode>259</titleTypeCode>
+        <title>To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes.</title>
+        <updateDate>2026-12-02T06:23:34Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Engrossed in House</billTextVersionName>
+        <billTextVersionCode>EH</billTextVersionCode>
       </item>
       <item>
         <titleType>Short Title(s) as Introduced</titleType>
@@ -1033,6 +1190,15 @@
     </titles>
     <textVersions>
       <item>
+        <type>Engrossed in House</type>
+        <date>2026-12-01T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr185eh/xml/BILLS-119hr185eh.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
         <type>Introduced in House</type>
         <date>2025-01-03T05:00:00Z</date>
         <formats>
@@ -1043,8 +1209,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2025-03-14</actionDate>
-      <text>Referred to the Subcommittee on Livestock, Dairy, and Poultry.</text>
+      <actionDate>2026-12-01</actionDate>
+      <text>Received in the Senate.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">
