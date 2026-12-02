@@ -1,7 +1,7 @@
-<bill session="119" type="sr" number="974" updated="2026-11-24T15:56:39Z">
-  <state datetime="2026-11-20">REFERRED</state>
+<bill session="119" type="sr" number="974" updated="2026-12-01T15:22:57Z">
+  <state datetime="2026-11-30">PASSED:SIMPLERES</state>
   <status>
-    <introduced datetime="2026-11-20"/>
+    <unknown datetime="2026-11-30"/>
   </status>
   <introduced datetime="2026-11-20"/>
   <titles>
@@ -20,9 +20,16 @@
       <text>Referred to the Committee on the Judiciary.</text>
       <reference ref="CR S5846" label="text"/>
     </action>
+    <action datetime="2026-11-30">
+      <text>Senate Committee on the Judiciary discharged by Unanimous Consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-11-30" where="s" result="pass" state="PASSED:SIMPLERES">
+      <text>Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent.</text>
+      <reference ref="CR S5859" label="consideration"/>
+    </vote>
   </actions>
   <committees>
-    <committee code="SSJU" name="Senate Judiciary" subcommittee="" activity="Referred To"/>
+    <committee code="SSJU" name="Senate Judiciary" subcommittee="" activity="Discharged From, Referred To"/>
   </committees>
   <relatedbills/>
   <subjects>

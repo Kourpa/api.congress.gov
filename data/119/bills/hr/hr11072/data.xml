@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="11072" updated="2026-11-24T06:38:45Z">
+<bill session="119" type="h" number="11072" updated="2026-12-01T18:25:44Z">
   <state datetime="2026-11-18">REFERRED</state>
   <status>
     <introduced datetime="2026-11-18"/>
@@ -32,7 +32,11 @@
     <committee code="HSSY" name="House Science, Space, and Technology" subcommittee="" activity="Referred To"/>
     <committee code="HSAG" name="House Agriculture" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
-  <subjects/>
+  <relatedbills>
+    <bill session="119" type="s" number="2598" relation="identical"/>
+  </relatedbills>
+  <subjects>
+    <term name="Public lands and natural resources"/>
+  </subjects>
   <amendments/>
 </bill>

@@ -1,7 +1,7 @@
-<bill session="119" type="s" number="921" updated="2026-11-30T14:41:30Z">
-  <state datetime="2026-03-23">PASS_OVER:SENATE</state>
+<bill session="119" type="s" number="921" updated="2026-12-01T16:56:08Z">
+  <state datetime="2026-11-30T15:17:20-05:00">PASS_BACK:HOUSE</state>
   <status>
-    <unknown datetime="2026-03-23"/>
+    <unknown datetime="2026-11-30T15:17:20-05:00"/>
   </status>
   <introduced datetime="2025-03-10"/>
   <titles>
@@ -56,6 +56,23 @@
     </action>
     <action datetime="2026-03-24T14:11:36-04:00">
       <text>Held at the desk.</text>
+    </action>
+    <action datetime="2026-11-30T15:06:29-05:00">
+      <text>Mr. Griffith moved to suspend the rules and pass the bill, as amended.</text>
+    </action>
+    <action datetime="2026-11-30T15:06:51-05:00">
+      <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H6343-6345" label="consideration"/>
+    </action>
+    <action datetime="2026-11-30T15:06:54-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on S. 921.</text>
+    </action>
+    <vote how="by voice vote" type="vote2" datetime="2026-11-30T15:17:20-05:00" where="h" result="pass" state="PASS_BACK:HOUSE">
+      <text>On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.</text>
+      <reference ref="CR H6343" label="text"/>
+    </vote>
+    <action datetime="2026-11-30T15:17:25-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
     </action>
   </actions>
   <committees>

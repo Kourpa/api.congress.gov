@@ -1,7 +1,7 @@
-<bill session="119" type="s" number="1157" updated="2026-11-24T22:46:17Z">
-  <state datetime="2026-06-08">PASS_OVER:SENATE</state>
+<bill session="119" type="s" number="1157" updated="2026-12-01T17:02:58Z">
+  <state datetime="2026-11-30T15:21:38-05:00">PASSED:BILL</state>
   <status>
-    <unknown datetime="2026-06-08"/>
+    <unknown datetime="2026-11-30T15:21:38-05:00"/>
   </status>
   <introduced datetime="2025-03-26"/>
   <titles>
@@ -50,6 +50,23 @@
     </action>
     <action datetime="2026-06-09T12:08:15-04:00">
       <text>Held at the desk.</text>
+    </action>
+    <action datetime="2026-11-30T15:17:26-05:00">
+      <text>Mr. Griffith moved to suspend the rules and pass the bill.</text>
+    </action>
+    <action datetime="2026-11-30T15:17:34-05:00">
+      <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H6345" label="consideration"/>
+    </action>
+    <action datetime="2026-11-30T15:17:35-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on S. 1157.</text>
+    </action>
+    <vote how="by voice vote" type="vote2" datetime="2026-11-30T15:21:38-05:00" where="h" result="pass" state="PASSED:BILL">
+      <text>On motion to suspend the rules and pass the bill Agreed to by voice vote.</text>
+      <reference ref="CR H6345" label="text"/>
+    </vote>
+    <action datetime="2026-11-30T15:21:42-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
     </action>
   </actions>
   <committees>

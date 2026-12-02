@@ -1,7 +1,7 @@
-<bill session="119" type="s" number="4394" updated="2026-09-30T15:35:27Z">
-  <state datetime="2026-06-10">PASS_OVER:SENATE</state>
+<bill session="119" type="s" number="4394" updated="2026-12-01T17:41:38Z">
+  <state datetime="2026-11-30T19:02:05-05:00">PASSED:BILL</state>
   <status>
-    <unknown datetime="2026-06-10"/>
+    <unknown datetime="2026-11-30T19:02:05-05:00"/>
   </status>
   <introduced datetime="2026-04-27"/>
   <titles>
@@ -57,6 +57,30 @@
     </action>
     <action datetime="2026-06-15T10:50:05-04:00">
       <text>Held at the desk.</text>
+    </action>
+    <action datetime="2026-11-30T16:43:02-05:00">
+      <text>Mr. Fry moved to suspend the rules and pass the bill.</text>
+      <reference ref="CR H6359-6361" label="consideration"/>
+    </action>
+    <action datetime="2026-11-30T16:43:10-05:00">
+      <text>Considered under suspension of the rules.</text>
+    </action>
+    <action datetime="2026-11-30T16:43:11-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on S. 4394.</text>
+    </action>
+    <action datetime="2026-11-30T16:50:17-05:00">
+      <text>At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.</text>
+    </action>
+    <action datetime="2026-11-30T18:33:04-05:00">
+      <text>Considered as unfinished business.</text>
+      <reference ref="CR H6364-6365" label="consideration"/>
+    </action>
+    <vote how="roll" type="vote2" roll="328" datetime="2026-11-30T19:02:05-05:00" where="h" result="pass" suspension="1" state="PASSED:BILL">
+      <text>On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 352 - 44 (Roll no. 328).</text>
+      <reference ref="CR H6359-6360" label="text"/>
+    </vote>
+    <action datetime="2026-11-30T19:02:07-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
     </action>
   </actions>
   <committees>
