@@ -320,8 +320,25 @@
       "acted_at": "2026-12-01",
       "action_code": "",
       "references": [],
-      "text": "Received in the Senate.",
+      "text": "Received in the Senate, read twice.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-02",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [
+        {
+          "reference": "CR S5902-5904",
+          "type": "consideration"
+        }
+      ],
+      "result": "pass",
+      "status": "PASSED:BILL",
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote2",
+      "where": "s"
     }
   ],
   "amendments": [],
@@ -506,6 +523,8 @@
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-12-01T18:01:04-05:00",
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-02",
     "vetoed": false
   },
   "introduced_at": "2025-01-03",
@@ -553,8 +572,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "PASS_OVER:HOUSE",
-  "status_at": "2026-12-01T18:01:04-05:00",
+  "status": "PASSED:BILL",
+  "status_at": "2026-12-02",
   "subjects": [
     "Administrative law and regulatory procedures",
     "Advisory bodies",
@@ -662,6 +681,6 @@
       "type": "short"
     }
   ],
-  "updated_at": "2026-12-02T17:33:58Z",
+  "updated_at": "2026-12-03T15:05:17Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr185.xml"
 }

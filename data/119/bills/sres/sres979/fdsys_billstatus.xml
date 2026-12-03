@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>979</number>
-    <updateDate>2026-12-02T11:56:24Z</updateDate>
-    <updateDateIncludingText>2026-12-02T16:48:44Z</updateDateIncludingText>
+    <updateDate>2026-12-03T15:07:22Z</updateDate>
+    <updateDateIncludingText>2026-12-03T15:07:22Z</updateDateIncludingText>
     <originChamber>Senate</originChamber>
     <originChamberCode>S</originChamberCode>
     <type>SRES</type>
@@ -12,6 +12,30 @@
     <congress>119</congress>
     <legislationUrl>https://www.congress.gov/bill/119th-congress/senate-resolution/979</legislationUrl>
     <actions>
+      <item>
+        <actionDate>2026-12-02</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Cloture motion on the meaure presented in Senate. (CR S5905)</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-02</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Measure laid before Senate by motion. (consideration: CR S5905)</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-02</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Motion to proceed to executive session to consideration of measure made in Senate by Voice Vote.</text>
+        <type>Floor</type>
+      </item>
       <item>
         <actionDate>2026-12-01</actionDate>
         <sourceSystem>
@@ -65,6 +89,125 @@
         <updateDate>2026-12-02T11:56:24Z</updateDate>
       </item>
     </titles>
+    <amendments>
+      <amendment>
+        <number>7038</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-03T12:08:32Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>T000250</bioguideId>
+            <fullName>Sen. Thune, John [R-SD]</fullName>
+            <firstName>John</firstName>
+            <lastName>Thune</lastName>
+            <party>R</party>
+            <state>SD</state>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-02T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>SRES</type>
+          <originChamber>Senate</originChamber>
+          <originChamberCode>S</originChamberCode>
+          <number>979</number>
+          <title>An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.</title>
+          <updateDateIncludingText>2026-12-03</updateDateIncludingText>
+        </amendedBill>
+        <amendedAmendment>
+          <number>7037</number>
+          <congress>119</congress>
+          <type>SAMDT</type>
+          <updateDate>2026-12-03T12:08:32Z</updateDate>
+        </amendedAmendment>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-02</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-02</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+      <amendment>
+        <number>7037</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-03T12:08:32Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>T000250</bioguideId>
+            <fullName>Sen. Thune, John [R-SD]</fullName>
+            <firstName>John</firstName>
+            <lastName>Thune</lastName>
+            <party>R</party>
+            <state>SD</state>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-02T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>SRES</type>
+          <originChamber>Senate</originChamber>
+          <originChamberCode>S</originChamberCode>
+          <number>979</number>
+          <title>An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.</title>
+          <updateDateIncludingText>2026-12-03</updateDateIncludingText>
+        </amendedBill>
+        <amendmentsToAmendment>
+          <count>1</count>
+        </amendmentsToAmendment>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-02</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-02</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+    </amendments>
     <textVersions>
       <item>
         <type>Placed on Calendar Senate</type>
@@ -77,8 +220,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-12-01</actionDate>
-      <text>Placed on Senate Executive Calendar under Over, Under the Rule. Calendar No. 7.</text>
+      <actionDate>2026-12-02</actionDate>
+      <text>Cloture motion on the meaure presented in Senate. (CR S5905)</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

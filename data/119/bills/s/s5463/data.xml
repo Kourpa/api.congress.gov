@@ -1,12 +1,13 @@
-<bill session="119" type="s" number="5463" updated="2026-11-13T12:03:37Z">
-  <state datetime="2026-09-23">REFERRED</state>
+<bill session="119" type="s" number="5463" updated="2026-12-03T18:38:17Z">
+  <state datetime="2026-12-02">PASS_OVER:SENATE</state>
   <status>
-    <introduced datetime="2026-09-23"/>
+    <unknown datetime="2026-12-02"/>
   </status>
   <introduced datetime="2026-09-23"/>
   <titles>
     <title type="display">National American History and Founders Month Act</title>
     <title type="short" as="introduced">National American History and Founders Month Act</title>
+    <title type="short" as="passed senate">National American History and Founders Month Act</title>
     <title type="official" as="introduced">A bill to amend title 36, United States Code, to request the President to designate a month each year as National American History and Founders Month.</title>
   </titles>
   <sponsor bioguide_id="W000437"/>
@@ -22,9 +23,17 @@
     <action datetime="2026-09-23" state="REFERRED">
       <text>Read twice and referred to the Committee on the Judiciary.</text>
     </action>
+    <action datetime="2026-12-02">
+      <text>Senate Committee on the Judiciary discharged by Unanimous Consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-02" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate without amendment by Unanimous Consent.</text>
+      <reference ref="CR S5930" label="consideration"/>
+      <reference ref="CR S5930" label="text"/>
+    </vote>
   </actions>
   <committees>
-    <committee code="SSJU" name="Senate Judiciary" subcommittee="" activity="Referred To"/>
+    <committee code="SSJU" name="Senate Judiciary" subcommittee="" activity="Discharged From, Referred To"/>
   </committees>
   <relatedbills>
     <bill session="119" type="s" number="5279" relation="unknown"/>
@@ -32,6 +41,9 @@
   </relatedbills>
   <subjects>
     <term name="Government operations and politics"/>
+    <term name="Commemorative events and holidays"/>
+    <term name="Presidents and presidential powers, Vice Presidents"/>
+    <term name="U.S. history"/>
   </subjects>
   <amendments/>
 </bill>

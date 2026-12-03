@@ -49,9 +49,47 @@
       "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 172.",
       "type": "calendar",
       "under": "General Orders"
+    },
+    {
+      "acted_at": "2026-12-02",
+      "action_code": "",
+      "references": [],
+      "text": "The committee substitute withdrawn by Unanimous Consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-02",
+      "action_code": "",
+      "references": [
+        {
+          "reference": "CR S5917-5920",
+          "type": "consideration"
+        }
+      ],
+      "text": "Measure laid before Senate by unanimous consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-02",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [],
+      "result": "pass",
+      "status": "PASS_OVER:SENATE",
+      "text": "Passed Senate with an amendment by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "s"
     }
   ],
-  "amendments": [],
+  "amendments": [
+    {
+      "amendment_id": "samdt7036-119",
+      "amendment_type": "samdt",
+      "chamber": "s",
+      "number": "7036"
+    }
+  ],
   "bill_id": "s1433-119",
   "bill_type": "s",
   "by_request": false,
@@ -88,6 +126,8 @@
     "active_at": "2025-04-30",
     "awaiting_signature": false,
     "enacted": false,
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-02",
     "vetoed": false
   },
   "introduced_at": "2025-04-10",
@@ -102,7 +142,7 @@
       "type": "bill"
     }
   ],
-  "short_title": "Northwest Straits Marine Conservation Initiative Reauthorization Act of 2025",
+  "short_title": "Northwest Straits Marine Conservation Initiative Reauthorization Act of 2026",
   "sponsor": {
     "bioguide_id": "M001111",
     "district": null,
@@ -111,8 +151,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "REPORTED",
-  "status_at": "2025-04-30",
+  "status": "PASS_OVER:SENATE",
+  "status_at": "2026-12-02",
   "subjects": [
     "Advisory bodies",
     "Aquatic ecology",
@@ -138,6 +178,13 @@
   },
   "titles": [
     {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Northwest Straits Marine Conservation Initiative Reauthorization Act of 2026",
+      "type": "display"
+    },
+    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -152,11 +199,11 @@
       "type": "short"
     },
     {
-      "as": null,
+      "as": "passed senate",
       "is_for_portion": false,
       "textVersionCode": null,
-      "title": "Northwest Straits Marine Conservation Initiative Reauthorization Act of 2025",
-      "type": "display"
+      "title": "Northwest Straits Marine Conservation Initiative Reauthorization Act of 2026",
+      "type": "short"
     },
     {
       "as": "introduced",
@@ -166,6 +213,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-09-08T18:03:40Z",
+  "updated_at": "2026-12-03T15:16:17Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1433.xml"
 }

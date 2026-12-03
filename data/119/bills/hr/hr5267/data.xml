@@ -1,7 +1,7 @@
-<bill session="119" type="h" number="5267" updated="2026-12-02T20:11:29Z">
-  <state datetime="2026-07-21">REPORTED</state>
+<bill session="119" type="h" number="5267" updated="2026-12-03T16:47:16Z">
+  <state datetime="2026-12-02T16:08:50-05:00">PASS_OVER:HOUSE</state>
   <status>
-    <unknown datetime="2026-07-21"/>
+    <unknown datetime="2026-12-02T16:08:50-05:00"/>
   </status>
   <introduced datetime="2025-09-10"/>
   <titles>
@@ -196,6 +196,36 @@
     <action datetime="2026-12-01T10:15:06-05:00">
       <text>Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.</text>
     </action>
+    <action datetime="2026-12-02T15:02:29-05:00">
+      <text>Rule H. Res. 1679 passed House.</text>
+    </action>
+    <action datetime="2026-12-02T15:05:06-05:00">
+      <text>Considered under the provisions of rule H. Res. 1665.</text>
+      <reference ref="CR H6506-6510" label="consideration"/>
+    </action>
+    <action datetime="2026-12-02T15:05:11-05:00">
+      <text>Rule provides for consideration of H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 3495 and H.R. 5267 under a closed rule with one hour of debate and one motion to recommit on each bill.</text>
+    </action>
+    <action datetime="2026-12-02T15:05:58-05:00">
+      <text>DEBATE - The House proceeded with one hour of debate on H.R. 5267.</text>
+    </action>
+    <action datetime="2026-12-02T15:23:02-05:00">
+      <text>The previous question was ordered pursuant to the rule.</text>
+    </action>
+    <action datetime="2026-12-02T15:23:41-05:00">
+      <text>POSTPONED PROCEEDINGS - At the conclusion of debate on H.R. 5267, the Chair put the question on passage of the bill and by voice vote, announced that the ayes had prevailed. Mr. Scott (VA) demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.</text>
+    </action>
+    <action datetime="2026-12-02T15:33:49-05:00">
+      <text>Considered as unfinished business.</text>
+      <reference ref="CR H6510" label="consideration"/>
+    </action>
+    <vote how="roll" type="vote" roll="337" datetime="2026-12-02T16:08:50-05:00" where="h" result="pass" state="PASS_OVER:HOUSE">
+      <text>On passage Passed by the Yeas and Nays: 231 - 187 (Roll no. 337).</text>
+      <reference ref="CR H6506-6507" label="text"/>
+    </vote>
+    <action datetime="2026-12-02T16:08:52-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
   </actions>
   <committees>
     <committee code="HSED" name="House Education and Workforce" subcommittee="" activity="Reported By, Markup By, Referred To"/>
@@ -214,7 +244,9 @@
     <term name="Small business"/>
     <term name="Wages and earnings"/>
   </subjects>
-  <amendments/>
+  <amendments>
+    <amendment number="h275"/>
+  </amendments>
   <summary date="2026-11-13T23:57:40Z" status="Reported to House">American Franchise Act
 
 This bill explicitly states that, for purposes of requirements under the National Labor Relations Act (NLRA) and the Fair Labor Standards Act of 1938 (FLSA), franchisors are only considered to be joint employers with their franchisees if they regularly exercise direct and immediate control over the terms and conditions of employment for a franchisee's employees (e.g., directly hiring or firing employees on a regular basis). (The NLRA provides for collective bargaining rights in the private sector. The FLSA provides for a minimum wage, overtime pay, and other standards for employment.)

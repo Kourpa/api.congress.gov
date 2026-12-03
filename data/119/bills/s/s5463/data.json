@@ -17,6 +17,37 @@
       "status": "REFERRED",
       "text": "Read twice and referred to the Committee on the Judiciary.",
       "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-02",
+      "action_code": "",
+      "committees": [
+        "SSJU"
+      ],
+      "references": [],
+      "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-02",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [
+        {
+          "reference": "CR S5930",
+          "type": "consideration"
+        },
+        {
+          "reference": "CR S5930",
+          "type": "text"
+        }
+      ],
+      "result": "pass",
+      "status": "PASS_OVER:SENATE",
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "s"
     }
   ],
   "amendments": [],
@@ -27,6 +58,7 @@
   "committees": [
     {
       "activity": [
+        "Discharged From",
         "Referred To"
       ],
       "committee": "Senate Judiciary",
@@ -68,9 +100,12 @@
   ],
   "enacted_as": null,
   "history": {
-    "active": false,
+    "active": true,
+    "active_at": "2026-12-02",
     "awaiting_signature": false,
     "enacted": false,
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-02",
     "vetoed": false
   },
   "introduced_at": "2026-09-23",
@@ -100,10 +135,13 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "REFERRED",
-  "status_at": "2026-09-23",
+  "status": "PASS_OVER:SENATE",
+  "status_at": "2026-12-02",
   "subjects": [
-    "Government operations and politics"
+    "Commemorative events and holidays",
+    "Government operations and politics",
+    "Presidents and presidential powers, Vice Presidents",
+    "U.S. history"
   ],
   "subjects_top_term": "Government operations and politics",
   "summary": null,
@@ -123,6 +161,13 @@
       "type": "short"
     },
     {
+      "as": "passed senate",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "National American History and Founders Month Act",
+      "type": "short"
+    },
+    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -130,6 +175,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-11-13T12:03:37Z",
+  "updated_at": "2026-12-03T18:38:17Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5463.xml"
 }

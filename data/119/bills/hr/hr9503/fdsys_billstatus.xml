@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>9503</number>
-    <updateDate>2026-12-02T17:26:24Z</updateDate>
-    <updateDateIncludingText>2026-12-02T17:26:24Z</updateDateIncludingText>
+    <updateDate>2026-12-03T11:56:29Z</updateDate>
+    <updateDateIncludingText>2026-12-03T16:03:44Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -13,6 +13,18 @@
     <legislationUrl>https://www.congress.gov/bill/119th-congress/house-bill/9503</legislationUrl>
     <constitutionalAuthorityStatementText><![CDATA[<pre>[Congressional Record Volume 172, Number 108 (Monday, June 29, 2026)][House]From the Congressional Record Online through the Government Publishing Office [<a href="https://www.gpo.gov">www.gpo.gov</a>]By Mr. RUTHERFORD:H.R. 9503.Congress has the power to enact this legislation pursuantto the following:Article 1, Section 8 of the United States Constitution.[Page H4317]</pre>]]></constitutionalAuthorityStatementText>
     <committees>
+      <item>
+        <systemCode>ssju00</systemCode>
+        <name>Judiciary Committee</name>
+        <chamber>Senate</chamber>
+        <type>Standing</type>
+        <activities>
+          <item>
+            <name>Referred To</name>
+            <date>2026-12-02T17:31:02Z</date>
+          </item>
+        </activities>
+      </item>
       <item>
         <systemCode>hsju00</systemCode>
         <name>Judiciary Committee</name>
@@ -31,6 +43,20 @@
       </item>
     </committees>
     <actions>
+      <item>
+        <actionDate>2026-12-02</actionDate>
+        <committees>
+          <item>
+            <systemCode>ssju00</systemCode>
+            <name>Judiciary Committee</name>
+          </item>
+        </committees>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Received in the Senate and Read twice and referred to the Committee on the Judiciary.</text>
+        <type>IntroReferral</type>
+      </item>
       <item>
         <actionDate>2026-12-01</actionDate>
         <actionTime>16:38:28</actionTime>
@@ -56,7 +82,7 @@
       <item>
         <actionDate>2026-12-01</actionDate>
         <actionTime>16:38:25</actionTime>
-        <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.</text>
+        <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6449)</text>
         <type>Floor</type>
         <actionCode>8000</actionCode>
         <sourceSystem>
@@ -236,13 +262,33 @@
         <text><![CDATA[<p><em>The following analysis is based on <a href="https://docs.house.gov/billsthisweek/20261130/H9503_SUS_xml.pdf">draft bill text </a>that was made available by the House of Representatives and may differ from the bill text as introduced.</em></p><p><strong>Officer Leslie Coffelt U.S. Secret Service Police Act</strong></p><p>This bill renames the U.S. Secret Service Uniformed Division as the U.S. Secret Service Police and revises federal statutory references accordingly.</p>]]></text>
       </summary>
     </summaries>
-    <title>Officer Leslie Coffelt U.S. Secret Service Police Act of 2026</title>
+    <title>Officer Leslie Coffelt U.S. Secret Service Police Act</title>
     <titles>
       <item>
         <titleType>Display Title</titleType>
         <titleTypeCode>45</titleTypeCode>
-        <title>Officer Leslie Coffelt U.S. Secret Service Police Act of 2026</title>
-        <updateDate>2026-07-10T10:23:22Z</updateDate>
+        <title>Officer Leslie Coffelt U.S. Secret Service Police Act</title>
+        <updateDate>2026-12-03T06:08:27Z</updateDate>
+      </item>
+      <item>
+        <titleType>Short Title(s) as Passed House</titleType>
+        <titleTypeCode>104</titleTypeCode>
+        <title>Officer Leslie Coffelt U.S. Secret Service Police Act</title>
+        <updateDate>2026-12-03T06:08:25Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Engrossed in House</billTextVersionName>
+        <billTextVersionCode>EH</billTextVersionCode>
+      </item>
+      <item>
+        <titleType>Official Title from EH (Engrossed in House) bill text</titleType>
+        <titleTypeCode>259</titleTypeCode>
+        <title>To change the name of the United States Secret Service Uniformed Division to the United States Secret Service Police.</title>
+        <updateDate>2026-12-03T06:08:25Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Engrossed in House</billTextVersionName>
+        <billTextVersionCode>EH</billTextVersionCode>
       </item>
       <item>
         <titleType>Short Title(s) as Introduced</titleType>
@@ -263,6 +309,15 @@
     </titles>
     <textVersions>
       <item>
+        <type>Engrossed in House</type>
+        <date>2026-12-01T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr9503eh/xml/BILLS-119hr9503eh.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
         <type>Introduced in House</type>
         <date>2026-06-29T04:00:00Z</date>
         <formats>
@@ -273,9 +328,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-12-01</actionDate>
-      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
-      <actionTime>16:38:28</actionTime>
+      <actionDate>2026-12-02</actionDate>
+      <text>Received in the Senate and Read twice and referred to the Committee on the Judiciary.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

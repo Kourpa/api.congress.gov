@@ -81,9 +81,110 @@
       "references": [],
       "text": "Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-02T15:02:29-05:00",
+      "action_code": "H1L220",
+      "bill_ids": [
+        "hres1679-119"
+      ],
+      "references": [],
+      "text": "Rule H. Res. 1679 passed House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-02T15:05:06-05:00",
+      "action_code": "H30000",
+      "bill_ids": [
+        "hres1665-119"
+      ],
+      "references": [
+        {
+          "reference": "CR H6506-6510",
+          "type": "consideration"
+        }
+      ],
+      "text": "Considered under the provisions of rule H. Res. 1665.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-02T15:05:11-05:00",
+      "action_code": "H8D000",
+      "bill_ids": [
+        "hr3495-119"
+      ],
+      "references": [],
+      "text": "Rule provides for consideration of H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 3495 and H.R. 5267 under a closed rule with one hour of debate and one motion to recommit on each bill.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-02T15:05:58-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with one hour of debate on H.R. 5267.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-02T15:23:02-05:00",
+      "action_code": "H35000",
+      "references": [],
+      "text": "The previous question was ordered pursuant to the rule.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-02T15:23:41-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "POSTPONED PROCEEDINGS - At the conclusion of debate on H.R. 5267, the Chair put the question on passage of the bill and by voice vote, announced that the ayes had prevailed. Mr. Scott (VA) demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-02T15:33:49-05:00",
+      "action_code": "H30000",
+      "references": [
+        {
+          "reference": "CR H6510",
+          "type": "consideration"
+        }
+      ],
+      "text": "Considered as unfinished business.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-02T16:08:50-05:00",
+      "action_code": "H37100",
+      "how": "roll",
+      "references": [
+        {
+          "reference": "CR H6506-6507",
+          "type": "text"
+        }
+      ],
+      "result": "pass",
+      "roll": "337",
+      "status": "PASS_OVER:HOUSE",
+      "suspension": null,
+      "text": "On passage Passed by the Yeas and Nays: 231 - 187 (Roll no. 337).",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-02T16:08:52-05:00",
+      "action_code": "H38310",
+      "references": [],
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
     }
   ],
-  "amendments": [],
+  "amendments": [
+    {
+      "amendment_id": "hamdt275-119",
+      "amendment_type": "hamdt",
+      "chamber": "h",
+      "number": "275"
+    }
+  ],
   "bill_id": "hr5267-119",
   "bill_type": "hr",
   "by_request": false,
@@ -1690,6 +1791,8 @@
     "active_at": "2026-07-21",
     "awaiting_signature": false,
     "enacted": false,
+    "house_passage_result": "pass",
+    "house_passage_result_at": "2026-12-02T16:08:50-05:00",
     "vetoed": false
   },
   "introduced_at": "2025-09-10",
@@ -1725,8 +1828,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "REPORTED",
-  "status_at": "2026-07-21",
+  "status": "PASS_OVER:HOUSE",
+  "status_at": "2026-12-02T16:08:50-05:00",
   "subjects": [
     "Employee benefits and pensions",
     "Employee hiring",
@@ -1773,6 +1876,6 @@
       "type": "short"
     }
   ],
-  "updated_at": "2026-12-02T20:11:29Z",
+  "updated_at": "2026-12-03T16:47:16Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5267.xml"
 }
