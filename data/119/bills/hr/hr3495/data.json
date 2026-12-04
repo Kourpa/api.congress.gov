@@ -98,7 +98,12 @@
       "bill_ids": [
         "hres1679-119"
       ],
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H6523-6525",
+          "type": "consideration"
+        }
+      ],
       "text": "Considered under the provisions of rule H. Res. 1679.",
       "type": "action"
     },
@@ -131,7 +136,12 @@
       "acted_at": "2026-12-03T10:11:26-05:00",
       "action_code": "H37100",
       "how": "roll",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H6523",
+          "type": "text"
+        }
+      ],
       "result": "pass",
       "roll": "339",
       "status": "PASS_OVER:HOUSE",
@@ -607,6 +617,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-04T11:56:37Z",
+  "updated_at": "2026-12-04T15:42:00Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3495.xml"
 }
