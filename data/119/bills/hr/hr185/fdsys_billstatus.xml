@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>185</number>
-    <updateDate>2026-12-03T15:05:17Z</updateDate>
-    <updateDateIncludingText>2026-12-03T15:05:17Z</updateDateIncludingText>
+    <updateDate>2026-12-04T11:56:41Z</updateDate>
+    <updateDateIncludingText>2026-12-04T11:56:41Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -374,6 +374,14 @@
       </item>
     </relatedBills>
     <actions>
+      <item>
+        <actionDate>2026-12-03</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Message on Senate action sent to the House.</text>
+        <type>Floor</type>
+      </item>
       <item>
         <actionDate>2026-12-02</actionDate>
         <sourceSystem>
@@ -1154,6 +1162,16 @@
     <title>Epstein Files Transparency Act II</title>
     <titles>
       <item>
+        <titleType>Short Titles from ENR (Enrolled) bill text</titleType>
+        <titleTypeCode>147</titleTypeCode>
+        <title>Epstein Files Transparency Act II</title>
+        <updateDate>2026-12-04T04:53:29Z</updateDate>
+        <chamberCode>J</chamberCode>
+        <chamberName>Joint</chamberName>
+        <billTextVersionName>Enrolled Bill</billTextVersionName>
+        <billTextVersionCode>ENR</billTextVersionCode>
+      </item>
+      <item>
         <titleType>Official Titles as Amended by House</titleType>
         <titleTypeCode>7</titleTypeCode>
         <title>To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes.</title>
@@ -1208,11 +1226,33 @@
     </titles>
     <textVersions>
       <item>
+        <type>Enrolled Bill</type>
+        <date/>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr185enr/uslm/BILLS-119hr185enr.xml</url>
+            <type>United States Legislative Markup</type>
+          </item>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr185enr/xml/BILLS-119hr185enr.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
         <type>Engrossed in House</type>
         <date>2026-12-01T05:00:00Z</date>
         <formats>
           <item>
             <url>https://www.govinfo.gov/content/pkg/BILLS-119hr185eh/xml/BILLS-119hr185eh.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
+        <type>Received in Senate</type>
+        <date>2026-12-01T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr185rds/xml/BILLS-119hr185rds.xml</url>
           </item>
         </formats>
       </item>
@@ -1227,8 +1267,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-12-02</actionDate>
-      <text>Passed Senate without amendment by Unanimous Consent. (consideration: CR S5902-5904)</text>
+      <actionDate>2026-12-03</actionDate>
+      <text>Message on Senate action sent to the House.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

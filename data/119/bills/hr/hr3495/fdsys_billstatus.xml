@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>3495</number>
-    <updateDate>2026-12-02T21:26:27Z</updateDate>
-    <updateDateIncludingText>2026-12-02T21:26:27Z</updateDateIncludingText>
+    <updateDate>2026-12-04T11:56:37Z</updateDate>
+    <updateDateIncludingText>2026-12-04T12:04:29Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -13,6 +13,18 @@
     <legislationUrl>https://www.congress.gov/bill/119th-congress/house-bill/3495</legislationUrl>
     <constitutionalAuthorityStatementText><![CDATA[<pre>[Congressional Record Volume 171, Number 84 (Monday, May 19, 2025)][House]From the Congressional Record Online through the Government Publishing Office [<a href="https://www.gpo.gov">www.gpo.gov</a>]By Mr. KILEY of California:H.R. 3495.Congress has the power to enact this legislation pursuantto the following:Article I Section 8[Page H2147]</pre>]]></constitutionalAuthorityStatementText>
     <committees>
+      <item>
+        <systemCode>sshr00</systemCode>
+        <name>Health, Education, Labor, and Pensions Committee</name>
+        <chamber>Senate</chamber>
+        <type>Standing</type>
+        <activities>
+          <item>
+            <name>Referred To</name>
+            <date>2026-12-03T19:16:08Z</date>
+          </item>
+        </activities>
+      </item>
       <item>
         <systemCode>hsed00</systemCode>
         <name>Education and Workforce Committee</name>
@@ -69,8 +81,9 @@
         <number>1665</number>
         <type>HRES</type>
         <latestAction>
-          <actionDate>2026-11-17</actionDate>
-          <text>Placed on the House Calendar, Calendar No. 93.</text>
+          <actionDate>2026-12-02</actionDate>
+          <text>Pursuant to the provisions of H. Res. 1679, H. Res. 1665 is laid on the table.</text>
+          <actionTime>15:02:55</actionTime>
         </latestAction>
         <relationshipDetails>
           <item>
@@ -89,9 +102,9 @@
         <number>1679</number>
         <type>HRES</type>
         <latestAction>
-          <actionDate>2026-12-01</actionDate>
-          <text>POSTPONED PROCEEDINGS - At the conclusion of debate on H. Res. 1679, the Chair put the question on ordering the previous question and by voice vote, announced that the ayes had prevailed. Ms. Scanlon demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.</text>
-          <actionTime>13:07:49</actionTime>
+          <actionDate>2026-12-02</actionDate>
+          <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+          <actionTime>15:02:30</actionTime>
         </latestAction>
         <relationshipDetails>
           <item>
@@ -106,6 +119,117 @@
       </item>
     </relatedBills>
     <actions>
+      <item>
+        <actionDate>2026-12-03</actionDate>
+        <committees>
+          <item>
+            <systemCode>sshr00</systemCode>
+            <name>Health, Education, Labor, and Pensions Committee</name>
+          </item>
+        </committees>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.</text>
+        <type>IntroReferral</type>
+      </item>
+      <item>
+        <actionDate>2026-12-03</actionDate>
+        <actionTime>10:11:30</actionTime>
+        <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+        <type>Floor</type>
+        <actionCode>H38310</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-03</actionDate>
+        <actionTime>10:11:26</actionTime>
+        <text>On passage Passed by the Yeas and Nays: 237 - 180 (Roll no. 339).</text>
+        <type>Floor</type>
+        <actionCode>H37100</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>339</rollNumber>
+            <url>https://clerk.house.gov/evs/2026/roll339.xml</url>
+            <chamber>House</chamber>
+            <congress>119</congress>
+            <date>2026-12-03T15:11:26Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-03</actionDate>
+        <actionTime>10:11:26</actionTime>
+        <text>Passed/agreed to in House: On passage Passed by the Yeas and Nays: 237 - 180 (Roll no. 339).</text>
+        <type>Floor</type>
+        <actionCode>8000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>339</rollNumber>
+            <url>https://clerk.house.gov/evs/2026/roll339.xml</url>
+            <chamber>House</chamber>
+            <congress>119</congress>
+            <date>2026-12-03T15:11:26Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-03</actionDate>
+        <actionTime>09:34:32</actionTime>
+        <text>The previous question was ordered pursuant to the rule.</text>
+        <type>Floor</type>
+        <actionCode>H35000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-03</actionDate>
+        <actionTime>09:19:40</actionTime>
+        <text>DEBATE - The House proceeded with one hour of debate on H.R. 3495.</text>
+        <type>Floor</type>
+        <actionCode>H8D000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-03</actionDate>
+        <actionTime>09:18:55</actionTime>
+        <text>Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.</text>
+        <type>Floor</type>
+        <actionCode>H8D000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-03</actionDate>
+        <actionTime>09:18:50</actionTime>
+        <text>Considered under the provisions of rule H. Res. 1679.</text>
+        <type>Floor</type>
+        <actionCode>H30000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
       <item>
         <actionDate>2026-12-01</actionDate>
         <actionTime>10:15:06</actionTime>
@@ -675,6 +799,26 @@
     <title>Direct Seller and Real Estate Agent Harmonization Act</title>
     <titles>
       <item>
+        <titleType>Short Title(s) as Passed House</titleType>
+        <titleTypeCode>104</titleTypeCode>
+        <title>Direct Seller and Real Estate Agent Harmonization Act</title>
+        <updateDate>2026-12-04T04:53:29Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Engrossed in House</billTextVersionName>
+        <billTextVersionCode>EH</billTextVersionCode>
+      </item>
+      <item>
+        <titleType>Official Title from EH (Engrossed in House) bill text</titleType>
+        <titleTypeCode>259</titleTypeCode>
+        <title>To amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes.</title>
+        <updateDate>2026-12-04T04:53:29Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Engrossed in House</billTextVersionName>
+        <billTextVersionCode>EH</billTextVersionCode>
+      </item>
+      <item>
         <titleType>Display Title</titleType>
         <titleTypeCode>45</titleTypeCode>
         <title>Direct Seller and Real Estate Agent Harmonization Act</title>
@@ -707,7 +851,102 @@
         <billTextVersionCode>IH</billTextVersionCode>
       </item>
     </titles>
+    <amendments>
+      <amendment>
+        <number>276</number>
+        <congress>119</congress>
+        <type>HAMDT</type>
+        <description>Pursuant to the provisions of H. Res. 1679, the amendment in the nature of a substitute recommended by the Committee on Education and Workforce now printed in the bill is considered adopted.</description>
+        <updateDate>2026-12-04T09:09:24Z</updateDate>
+        <latestAction>
+          <actionDate>2026-12-03</actionDate>
+          <text>On agreeing to the Rules amendment (A001) Agreed to without objection.</text>
+        </latestAction>
+        <sponsors>
+          <item>
+            <name>Rules Committee</name>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-03T05:00:00Z</submittedDate>
+        <chamber>House of Representatives</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>3495</number>
+          <title>Direct Seller and Real Estate Agent Harmonization Act</title>
+          <updateDateIncludingText>2026-12-04</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>4</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-03</actionDate>
+              <text>On agreeing to the Rules amendment (A001) Agreed to without objection.</text>
+              <type/>
+              <actionCode>72500</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-03</actionDate>
+              <text>Amendment in the nature of a substitute reported by the House Committee on Rules.</text>
+              <type>NotUsed</type>
+              <actionCode>71500</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+              <committees>
+                <item>
+                  <systemCode>hsru00</systemCode>
+                  <name>Rules Committee</name>
+                </item>
+              </committees>
+            </item>
+            <item>
+              <actionDate>2026-12-03</actionDate>
+              <text>House amendment offered/reported by: Amendment in the nature of a substitute reported by the House Committee on Rules.</text>
+              <type>NotUsed</type>
+              <actionCode>71500</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+              <committees>
+                <item>
+                  <systemCode>hsru00</systemCode>
+                  <name>Rules Committee</name>
+                </item>
+              </committees>
+            </item>
+            <item>
+              <actionDate>2026-12-03</actionDate>
+              <text>House amendment considered as adopted: On agreeing to the Rules amendment (A001) Agreed to without objection.</text>
+              <type/>
+              <actionCode>72500</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+      </amendment>
+    </amendments>
     <textVersions>
+      <item>
+        <type>Engrossed in House</type>
+        <date>2026-12-03T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr3495eh/xml/BILLS-119hr3495eh.xml</url>
+          </item>
+        </formats>
+      </item>
       <item>
         <type>Reported in House</type>
         <date>2026-02-11T05:00:00Z</date>
@@ -728,9 +967,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-12-01</actionDate>
-      <text>Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.</text>
-      <actionTime>10:15:06</actionTime>
+      <actionDate>2026-12-03</actionDate>
+      <text>Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

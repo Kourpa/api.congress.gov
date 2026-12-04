@@ -17,6 +17,28 @@
       "status": "REFERRED",
       "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
       "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-03",
+      "action_code": "",
+      "committees": [
+        "SSGA"
+      ],
+      "references": [],
+      "text": "Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-03",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [],
+      "result": "pass",
+      "status": "PASS_OVER:SENATE",
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "s"
     }
   ],
   "amendments": [],
@@ -27,6 +49,7 @@
   "committees": [
     {
       "activity": [
+        "Discharged From",
         "Referred To"
       ],
       "committee": "Senate Homeland Security and Governmental Affairs",
@@ -108,9 +131,12 @@
   ],
   "enacted_as": null,
   "history": {
-    "active": false,
+    "active": true,
+    "active_at": "2026-12-03",
     "awaiting_signature": false,
     "enacted": false,
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-03",
     "vetoed": false
   },
   "introduced_at": "2025-03-06",
@@ -134,8 +160,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "REFERRED",
-  "status_at": "2025-03-06",
+  "status": "PASS_OVER:SENATE",
+  "status_at": "2026-12-03",
   "subjects": [
     "Buy American requirements",
     "Congressional oversight",
@@ -162,6 +188,13 @@
       "type": "short"
     },
     {
+      "as": "passed senate",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Make American Flags in America Act of 2025",
+      "type": "short"
+    },
+    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -169,6 +202,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2025-12-19T12:03:16Z",
+  "updated_at": "2026-12-04T11:58:33Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s900.xml"
 }

@@ -1,14 +1,16 @@
-<bill session="119" type="h" number="3495" updated="2026-12-02T21:26:27Z">
-  <state datetime="2025-09-17">REPORTED</state>
+<bill session="119" type="h" number="3495" updated="2026-12-04T11:56:37Z">
+  <state datetime="2026-12-03T10:11:26-05:00">PASS_OVER:HOUSE</state>
   <status>
-    <unknown datetime="2025-09-17"/>
+    <unknown datetime="2026-12-03T10:11:26-05:00"/>
   </status>
   <introduced datetime="2025-05-19"/>
   <titles>
-    <title type="display">Direct Seller and Real Estate Agent Harmonization Act</title>
     <title type="short" as="introduced">Direct Seller and Real Estate Agent Harmonization Act</title>
     <title type="short" as="reported to house">Direct Seller and Real Estate Agent Harmonization Act</title>
+    <title type="short" as="passed house">Direct Seller and Real Estate Agent Harmonization Act</title>
     <title type="official" as="introduced">To amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes.</title>
+    <title type="official">To amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes.</title>
+    <title type="display">Direct Seller and Real Estate Agent Harmonization Act</title>
   </titles>
   <sponsor bioguide_id="K000401"/>
   <cosponsors>
@@ -72,8 +74,30 @@
     <action datetime="2026-12-01T10:15:06-05:00">
       <text>Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.</text>
     </action>
+    <action datetime="2026-12-03T09:18:50-05:00">
+      <text>Considered under the provisions of rule H. Res. 1679.</text>
+    </action>
+    <action datetime="2026-12-03T09:18:55-05:00">
+      <text>Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.</text>
+    </action>
+    <action datetime="2026-12-03T09:19:40-05:00">
+      <text>DEBATE - The House proceeded with one hour of debate on H.R. 3495.</text>
+    </action>
+    <action datetime="2026-12-03T09:34:32-05:00">
+      <text>The previous question was ordered pursuant to the rule.</text>
+    </action>
+    <vote how="roll" type="vote" roll="339" datetime="2026-12-03T10:11:26-05:00" where="h" result="pass" state="PASS_OVER:HOUSE">
+      <text>On passage Passed by the Yeas and Nays: 237 - 180 (Roll no. 339).</text>
+    </vote>
+    <action datetime="2026-12-03T10:11:30-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
+    <action datetime="2026-12-03">
+      <text>Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.</text>
+    </action>
   </actions>
   <committees>
+    <committee code="SSHR" name="Senate Health, Education, Labor, and Pensions" subcommittee="" activity="Referred To"/>
     <committee code="HSED" name="House Education and Workforce" subcommittee="" activity="Reported By, Reported By, Markup By, Referred To"/>
   </committees>
   <relatedbills>
@@ -86,7 +110,9 @@
     <term name="Labor standards"/>
     <term name="Self-employed"/>
   </subjects>
-  <amendments/>
+  <amendments>
+    <amendment number="h276"/>
+  </amendments>
   <summary date="2026-07-29T13:17:25Z" status="Reported to House">Direct Seller and Real Estate Agent Harmonization Act
 
 This bill excludes a real estate agent or a direct seller of consumer products from the definition of an employee for the purpose of applying the Fair Labor Standards Act of 1938 (FLSA). Workers who are considered employees under the FLSA must be paid the&#160;minimum wage and are generally eligible to receive overtime compensation for hours worked in excess of a 40-hour workweek.</summary>

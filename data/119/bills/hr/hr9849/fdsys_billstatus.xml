@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>9849</number>
-    <updateDate>2026-11-19T09:07:47Z</updateDate>
-    <updateDateIncludingText>2026-11-19T09:07:47Z</updateDateIncludingText>
+    <updateDate>2026-12-04T09:06:27Z</updateDate>
+    <updateDateIncludingText>2026-12-04T09:06:27Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -13,6 +13,30 @@
     <legislationUrl>https://www.congress.gov/bill/119th-congress/house-bill/9849</legislationUrl>
     <constitutionalAuthorityStatementText><![CDATA[<pre>[Congressional Record Volume 172, Number 120 (Wednesday, July 22, 2026)][House]From the Congressional Record Online through the Government Publishing Office [<a href="https://www.gpo.gov">www.gpo.gov</a>]By Mr. FIGURES:H.R. 9849.Congress has the power to enact this legislation pursuantto the following:Article I, Section 8 of the United States Constitution[Page H5177]</pre>]]></constitutionalAuthorityStatementText>
     <committees>
+      <item>
+        <systemCode>hsii00</systemCode>
+        <name>Natural Resources Committee</name>
+        <chamber>House</chamber>
+        <type>Standing</type>
+        <subcommittees>
+          <item>
+            <systemCode>hsii10</systemCode>
+            <name>Federal Lands Subcommittee</name>
+            <activities>
+              <item>
+                <name>Referred to</name>
+                <date>2026-12-03T15:41:45Z</date>
+              </item>
+            </activities>
+          </item>
+        </subcommittees>
+        <activities>
+          <item>
+            <name>Referred To</name>
+            <date>2026-07-22T15:03:50Z</date>
+          </item>
+        </activities>
+      </item>
       <item>
         <systemCode>hsbu00</systemCode>
         <name>Budget Committee</name>
@@ -25,20 +49,23 @@
           </item>
         </activities>
       </item>
-      <item>
-        <systemCode>hsii00</systemCode>
-        <name>Natural Resources Committee</name>
-        <chamber>House</chamber>
-        <type>Standing</type>
-        <activities>
-          <item>
-            <name>Referred To</name>
-            <date>2026-07-22T15:03:50Z</date>
-          </item>
-        </activities>
-      </item>
     </committees>
     <actions>
+      <item>
+        <actionDate>2026-12-03</actionDate>
+        <committees>
+          <item>
+            <systemCode>hsii10</systemCode>
+            <name>Federal Lands Subcommittee</name>
+          </item>
+        </committees>
+        <sourceSystem>
+          <code>1</code>
+          <name>House committee actions</name>
+        </sourceSystem>
+        <text>Referred to the Subcommittee on Federal Lands.</text>
+        <type>Committee</type>
+      </item>
       <item>
         <actionDate>2026-07-22</actionDate>
         <text>Referred to the Committee on Natural Resources, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text>
@@ -849,8 +876,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-07-22</actionDate>
-      <text>Referred to the Committee on Natural Resources, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text>
+      <actionDate>2026-12-03</actionDate>
+      <text>Referred to the Subcommittee on Federal Lands.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

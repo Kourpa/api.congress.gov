@@ -1,13 +1,15 @@
-<bill session="119" type="h" number="1628" updated="2026-12-03T16:25:11Z">
+<bill session="119" type="h" number="1628" updated="2026-12-04T11:56:40Z">
   <state datetime="2026-12-02T13:38:38-05:00">PASS_OVER:HOUSE</state>
   <status>
     <unknown datetime="2026-12-02T13:38:38-05:00"/>
   </status>
   <introduced datetime="2025-02-26"/>
   <titles>
-    <title type="display">761st Tank Battalion Congressional Gold Medal Act</title>
     <title type="short" as="introduced">761st Tank Battalion Congressional Gold Medal Act</title>
+    <title type="short" as="passed house">761st Tank Battalion Congressional Gold Medal Act</title>
     <title type="official" as="introduced">To award a Congressional Gold Medal to the 761st Tank Battalion, collectively, in recognition of their crucial role in the success of Allied forces in Europe and for the example they set as the first Black soldiers to go to war as part of an American armored unit.</title>
+    <title type="official">To award a Congressional Gold Medal to the 761st Tank Battalion, collectively, in recognition of their crucial role in the success of Allied forces in Europe and for the example they set as the first Black soldiers to go to war as part of an American armored unit.</title>
+    <title type="display">761st Tank Battalion Congressional Gold Medal Act</title>
   </titles>
   <sponsor bioguide_id="P000609"/>
   <cosponsors>
@@ -329,8 +331,12 @@
     <action datetime="2026-12-02T13:38:42-05:00">
       <text>Motion to reconsider laid on the table Agreed to without objection.</text>
     </action>
+    <action datetime="2026-12-03">
+      <text>Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.</text>
+    </action>
   </actions>
   <committees>
+    <committee code="SSBK" name="Senate Banking, Housing, and Urban Affairs" subcommittee="" activity="Referred To"/>
     <committee code="HSHA" name="House Committee on House Administration" subcommittee="" activity="Referred To"/>
     <committee code="HSBA" name="House Financial Services" subcommittee="" activity="Referred To"/>
   </committees>

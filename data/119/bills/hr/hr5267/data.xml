@@ -1,14 +1,16 @@
-<bill session="119" type="h" number="5267" updated="2026-12-03T16:47:16Z">
+<bill session="119" type="h" number="5267" updated="2026-12-04T11:56:36Z">
   <state datetime="2026-12-02T16:08:50-05:00">PASS_OVER:HOUSE</state>
   <status>
     <unknown datetime="2026-12-02T16:08:50-05:00"/>
   </status>
   <introduced datetime="2025-09-10"/>
   <titles>
-    <title type="display">American Franchise Act</title>
-    <title type="official" as="introduced">To preserve the franchise business model.</title>
     <title type="short" as="introduced">American Franchise Act</title>
     <title type="short" as="reported to house">American Franchise Act</title>
+    <title type="short" as="passed house">American Franchise Act</title>
+    <title type="official" as="introduced">To preserve the franchise business model.</title>
+    <title type="official">To preserve the franchise business model.</title>
+    <title type="display">American Franchise Act</title>
   </titles>
   <sponsor bioguide_id="H001082"/>
   <cosponsors>
@@ -226,8 +228,12 @@
     <action datetime="2026-12-02T16:08:52-05:00">
       <text>Motion to reconsider laid on the table Agreed to without objection.</text>
     </action>
+    <action datetime="2026-12-03">
+      <text>Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.</text>
+    </action>
   </actions>
   <committees>
+    <committee code="SSHR" name="Senate Health, Education, Labor, and Pensions" subcommittee="" activity="Referred To"/>
     <committee code="HSED" name="House Education and Workforce" subcommittee="" activity="Reported By, Markup By, Referred To"/>
   </committees>
   <relatedbills>

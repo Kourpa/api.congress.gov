@@ -1,12 +1,13 @@
-<bill session="119" type="s" number="900" updated="2025-12-19T12:03:16Z">
-  <state datetime="2025-03-06">REFERRED</state>
+<bill session="119" type="s" number="900" updated="2026-12-04T11:58:33Z">
+  <state datetime="2026-12-03">PASS_OVER:SENATE</state>
   <status>
-    <introduced datetime="2025-03-06"/>
+    <unknown datetime="2026-12-03"/>
   </status>
   <introduced datetime="2025-03-06"/>
   <titles>
     <title type="display">Make American Flags in America Act of 2025</title>
     <title type="short" as="introduced">Make American Flags in America Act of 2025</title>
+    <title type="short" as="passed senate">Make American Flags in America Act of 2025</title>
     <title type="official" as="introduced">A bill to require certain flags of the United States to be made in the United States, and for other purposes.</title>
   </titles>
   <sponsor bioguide_id="C001098"/>
@@ -26,9 +27,15 @@
     <action datetime="2025-03-06" state="REFERRED">
       <text>Read twice and referred to the Committee on Homeland Security and Governmental Affairs.</text>
     </action>
+    <action datetime="2026-12-03">
+      <text>Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-03" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate without amendment by Unanimous Consent.</text>
+    </vote>
   </actions>
   <committees>
-    <committee code="SSGA" name="Senate Homeland Security and Governmental Affairs" subcommittee="" activity="Referred To"/>
+    <committee code="SSGA" name="Senate Homeland Security and Governmental Affairs" subcommittee="" activity="Discharged From, Referred To"/>
   </committees>
   <relatedbills>
     <bill session="119" type="h" number="1421" relation="unknown"/>

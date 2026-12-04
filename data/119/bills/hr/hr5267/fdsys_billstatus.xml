@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>5267</number>
-    <updateDate>2026-12-03T16:47:16Z</updateDate>
-    <updateDateIncludingText>2026-12-03T16:47:16Z</updateDateIncludingText>
+    <updateDate>2026-12-04T11:56:36Z</updateDate>
+    <updateDateIncludingText>2026-12-04T12:34:34Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -13,6 +13,18 @@
     <legislationUrl>https://www.congress.gov/bill/119th-congress/house-bill/5267</legislationUrl>
     <constitutionalAuthorityStatementText><![CDATA[<pre>[Congressional Record Volume 171, Number 148 (Wednesday, September 10, 2025)][House]From the Congressional Record Online through the Government Publishing Office [<a href="https://www.gpo.gov">www.gpo.gov</a>]By Mr. HERN of Oklahoma:H.R. 5267.Congress has the power to enact this legislation pursuantto the following:Article I, Section 8[Page H4239]</pre>]]></constitutionalAuthorityStatementText>
     <committees>
+      <item>
+        <systemCode>sshr00</systemCode>
+        <name>Health, Education, Labor, and Pensions Committee</name>
+        <chamber>Senate</chamber>
+        <type>Standing</type>
+        <activities>
+          <item>
+            <name>Referred To</name>
+            <date>2026-12-03T19:17:29Z</date>
+          </item>
+        </activities>
+      </item>
       <item>
         <systemCode>hsed00</systemCode>
         <name>Education and Workforce Committee</name>
@@ -93,6 +105,20 @@
     </relatedBills>
     <actions>
       <item>
+        <actionDate>2026-12-03</actionDate>
+        <committees>
+          <item>
+            <systemCode>sshr00</systemCode>
+            <name>Health, Education, Labor, and Pensions Committee</name>
+          </item>
+        </committees>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.</text>
+        <type>IntroReferral</type>
+      </item>
+      <item>
         <actionDate>2026-12-02</actionDate>
         <actionTime>16:08:52</actionTime>
         <text>Motion to reconsider laid on the table Agreed to without objection.</text>
@@ -127,7 +153,7 @@
       <item>
         <actionDate>2026-12-02</actionDate>
         <actionTime>16:08:50</actionTime>
-        <text>Passed/agreed to in House: On passage Passed by the Yeas and Nays: 231 - 187 (Roll no. 337).</text>
+        <text>Passed/agreed to in House: On passage Passed by the Yeas and Nays: 231 - 187 (Roll no. 337). (text: CR H6506-6507)</text>
         <type>Floor</type>
         <actionCode>8000</actionCode>
         <sourceSystem>
@@ -2210,6 +2236,26 @@
     <title>American Franchise Act</title>
     <titles>
       <item>
+        <titleType>Short Title(s) as Passed House</titleType>
+        <titleTypeCode>104</titleTypeCode>
+        <title>American Franchise Act</title>
+        <updateDate>2026-12-04T04:53:29Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Engrossed in House</billTextVersionName>
+        <billTextVersionCode>EH</billTextVersionCode>
+      </item>
+      <item>
+        <titleType>Official Title from EH (Engrossed in House) bill text</titleType>
+        <titleTypeCode>259</titleTypeCode>
+        <title>To preserve the franchise business model.</title>
+        <updateDate>2026-12-04T04:53:29Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Engrossed in House</billTextVersionName>
+        <billTextVersionCode>EH</billTextVersionCode>
+      </item>
+      <item>
         <titleType>Display Title</titleType>
         <titleTypeCode>45</titleTypeCode>
         <title>American Franchise Act</title>
@@ -2267,7 +2313,7 @@
           <originChamberCode>H</originChamberCode>
           <number>5267</number>
           <title>American Franchise Act</title>
-          <updateDateIncludingText>2026-12-03</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-04</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>4</count>
@@ -2330,6 +2376,15 @@
     </amendments>
     <textVersions>
       <item>
+        <type>Engrossed in House</type>
+        <date>2026-12-02T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr5267eh/xml/BILLS-119hr5267eh.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
         <type>Reported in House</type>
         <date>2026-09-08T04:00:00Z</date>
         <formats>
@@ -2349,9 +2404,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-12-02</actionDate>
-      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
-      <actionTime>16:08:52</actionTime>
+      <actionDate>2026-12-03</actionDate>
+      <text>Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">
