@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="11123" updated="2026-11-28T04:23:38Z">
+<bill session="119" type="h" number="11123" updated="2026-12-07T20:01:53Z">
   <state datetime="2026-11-19">REFERRED</state>
   <status>
     <introduced datetime="2026-11-19"/>
@@ -24,7 +24,13 @@
   <committees>
     <committee code="HSJU" name="House Judiciary" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
-  <subjects/>
+  <relatedbills>
+    <bill session="119" type="s" number="5799" relation="identical"/>
+    <bill session="118" type="h" number="8509" relation="cross-congress related"/>
+    <bill session="118" type="s" number="4385" relation="cross-congress related"/>
+  </relatedbills>
+  <subjects>
+    <term name="Crime and law enforcement"/>
+  </subjects>
   <amendments/>
 </bill>
