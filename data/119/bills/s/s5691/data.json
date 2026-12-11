@@ -17,9 +17,82 @@
       "status": "REFERRED",
       "text": "Read twice and referred to the Committee on Foreign Relations.",
       "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-08",
+      "action_code": "",
+      "committees": [
+        "SSFR"
+      ],
+      "references": [],
+      "text": "Senate Committee on Foreign Relations discharged by Unanimous Consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-08",
+      "action_code": "",
+      "references": [
+        {
+          "reference": "CR S6055",
+          "type": "consideration"
+        }
+      ],
+      "text": "Measure laid before Senate by unanimous consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-08",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [
+        {
+          "reference": "CR S6055",
+          "type": "text of amendment in the nature of a substitute"
+        }
+      ],
+      "result": "pass",
+      "status": "PASS_OVER:SENATE",
+      "text": "Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "s"
+    },
+    {
+      "acted_at": "2026-12-09",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T10:00:59-05:00",
+      "action_code": "H14000",
+      "references": [],
+      "text": "Received in the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T10:45:33-05:00",
+      "action_code": "H15000",
+      "references": [],
+      "text": "Held at the desk.",
+      "type": "action"
     }
   ],
-  "amendments": [],
+  "amendments": [
+    {
+      "amendment_id": "samdt7048-119",
+      "amendment_type": "samdt",
+      "chamber": "s",
+      "number": "7048"
+    },
+    {
+      "amendment_id": "samdt7047-119",
+      "amendment_type": "samdt",
+      "chamber": "s",
+      "number": "7047"
+    }
+  ],
   "bill_id": "s5691-119",
   "bill_type": "s",
   "by_request": false,
@@ -27,6 +100,7 @@
   "committees": [
     {
       "activity": [
+        "Discharged From",
         "Referred To"
       ],
       "committee": "Senate Foreign Relations",
@@ -48,14 +122,17 @@
   ],
   "enacted_as": null,
   "history": {
-    "active": false,
+    "active": true,
+    "active_at": "2026-12-08",
     "awaiting_signature": false,
     "enacted": false,
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-08",
     "vetoed": false
   },
   "introduced_at": "2026-11-09",
   "number": "5691",
-  "official_title": "A bill to authorize certain death-related commemorative uses of the Peace Corps seal, emblem, logo, and name.",
+  "official_title": "A bill to authorize certain death-related commemorative uses of the Peace Corps logo and name.",
   "popular_title": null,
   "related_bills": [],
   "short_title": "Memorializing Peace Corps Service Act",
@@ -67,8 +144,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "REFERRED",
-  "status_at": "2026-11-09",
+  "status": "PASS_OVER:SENATE",
+  "status_at": "2026-12-08",
   "subjects": [
     "International affairs"
   ],
@@ -86,17 +163,31 @@
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
-      "title": "Memorializing Peace Corps Service Act",
-      "type": "short"
+      "title": "A bill to authorize certain death-related commemorative uses of the Peace Corps seal, emblem, logo, and name.",
+      "type": "official"
+    },
+    {
+      "as": "amended by senate",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "A bill to authorize certain death-related commemorative uses of the Peace Corps logo and name.",
+      "type": "official"
     },
     {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
-      "title": "A bill to authorize certain death-related commemorative uses of the Peace Corps seal, emblem, logo, and name.",
-      "type": "official"
+      "title": "Memorializing Peace Corps Service Act",
+      "type": "short"
+    },
+    {
+      "as": "passed senate",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Memorializing Peace Corps Service Act",
+      "type": "short"
     }
   ],
-  "updated_at": "2026-11-17T19:13:18Z",
+  "updated_at": "2026-12-10T12:45:04Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5691.xml"
 }

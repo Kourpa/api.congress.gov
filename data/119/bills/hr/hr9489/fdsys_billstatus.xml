@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>9489</number>
-    <updateDate>2026-12-04T17:49:51Z</updateDate>
-    <updateDateIncludingText>2026-12-04T17:49:51Z</updateDateIncludingText>
+    <updateDate>2026-12-10T11:56:33Z</updateDate>
+    <updateDateIncludingText>2026-12-10T16:52:50Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -45,6 +45,80 @@
       </item>
     </relatedBills>
     <actions>
+      <item>
+        <actionDate>2026-12-09</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Received in the Senate.</text>
+        <type>IntroReferral</type>
+      </item>
+      <item>
+        <actionDate>2026-12-08</actionDate>
+        <actionTime>17:58:16</actionTime>
+        <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+        <type>Floor</type>
+        <actionCode>H38310</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-08</actionDate>
+        <actionTime>17:58:12</actionTime>
+        <text>On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6591-6592)</text>
+        <type>Floor</type>
+        <actionCode>H37300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-08</actionDate>
+        <actionTime>17:58:12</actionTime>
+        <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6591-6592)</text>
+        <type>Floor</type>
+        <actionCode>8000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-08</actionDate>
+        <actionTime>17:47:40</actionTime>
+        <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 9489.</text>
+        <type>Floor</type>
+        <actionCode>H8D000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-08</actionDate>
+        <actionTime>17:47:38</actionTime>
+        <text>Considered under suspension of the rules. (consideration: CR H6591-6593)</text>
+        <type>Floor</type>
+        <actionCode>H30000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-08</actionDate>
+        <actionTime>17:47:23</actionTime>
+        <text>Mr. Smith (MO) moved to suspend the rules and pass the bill, as amended.</text>
+        <type>Floor</type>
+        <actionCode>H30300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
       <item>
         <actionDate>2026-06-25</actionDate>
         <text>Referred to the House Committee on Ways and Means.</text>
@@ -1361,6 +1435,26 @@
     <title>GRACE for Military Survivors Act</title>
     <titles>
       <item>
+        <titleType>Short Title(s) as Passed House</titleType>
+        <titleTypeCode>104</titleTypeCode>
+        <title>GRACE for Military Survivors Act</title>
+        <updateDate>2026-12-10T06:08:23Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Engrossed in House</billTextVersionName>
+        <billTextVersionCode>EH</billTextVersionCode>
+      </item>
+      <item>
+        <titleType>Official Title from EH (Engrossed in House) bill text</titleType>
+        <titleTypeCode>259</titleTypeCode>
+        <title>To amend the Internal Revenue Code of 1986 to extend the time period for the contribution of military death benefits to Roth IRAs and Coverdell education savings accounts.</title>
+        <updateDate>2026-12-10T06:08:23Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Engrossed in House</billTextVersionName>
+        <billTextVersionCode>EH</billTextVersionCode>
+      </item>
+      <item>
         <titleType>Display Title</titleType>
         <titleTypeCode>45</titleTypeCode>
         <title>GRACE for Military Survivors Act</title>
@@ -1385,6 +1479,15 @@
     </titles>
     <textVersions>
       <item>
+        <type>Engrossed in House</type>
+        <date>2026-12-08T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr9489eh/xml/BILLS-119hr9489eh.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
         <type>Introduced in House</type>
         <date>2026-06-25T04:00:00Z</date>
         <formats>
@@ -1395,8 +1498,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-06-25</actionDate>
-      <text>Referred to the House Committee on Ways and Means.</text>
+      <actionDate>2026-12-09</actionDate>
+      <text>Received in the Senate.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

@@ -49,9 +49,73 @@
       "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 722.",
       "type": "calendar",
       "under": "General Orders"
+    },
+    {
+      "acted_at": "2026-12-07",
+      "action_code": "",
+      "references": [
+        {
+          "reference": "CR S6012-6015",
+          "type": "consideration"
+        }
+      ],
+      "text": "Measure laid before Senate by unanimous consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-07",
+      "action_code": "",
+      "references": [],
+      "text": "The committee substitute withdrawn by Unanimous Consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-07",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [
+        {
+          "reference": "CR S6013-6015",
+          "type": "text of amendment in the nature of a substitute"
+        }
+      ],
+      "result": "pass",
+      "status": "PASS_OVER:SENATE",
+      "text": "Passed Senate with an amendment by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "s"
+    },
+    {
+      "acted_at": "2026-12-08",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-08T14:06:45-05:00",
+      "action_code": "H14000",
+      "references": [],
+      "text": "Received in the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-08T14:18:44-05:00",
+      "action_code": "H15000",
+      "references": [],
+      "text": "Held at the desk.",
+      "type": "action"
     }
   ],
-  "amendments": [],
+  "amendments": [
+    {
+      "amendment_id": "samdt7044-119",
+      "amendment_type": "samdt",
+      "chamber": "s",
+      "number": "7044"
+    }
+  ],
   "bill_id": "s3885-119",
   "bill_type": "s",
   "by_request": false,
@@ -188,6 +252,8 @@
     "active_at": "2026-07-22",
     "awaiting_signature": false,
     "enacted": false,
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-07",
     "vetoed": false
   },
   "introduced_at": "2026-02-12",
@@ -217,8 +283,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "REPORTED",
-  "status_at": "2026-07-22",
+  "status": "PASS_OVER:SENATE",
+  "status_at": "2026-12-07",
   "subjects": [
     "Administrative law and regulatory procedures",
     "Advanced technology and technological innovations",
@@ -234,6 +300,13 @@
   "summary": null,
   "titles": [
     {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Aviation Innovation and Global Competitiveness Act",
+      "type": "display"
+    },
+    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -248,11 +321,11 @@
       "type": "short"
     },
     {
-      "as": null,
+      "as": "passed senate",
       "is_for_portion": false,
       "textVersionCode": null,
       "title": "Aviation Innovation and Global Competitiveness Act",
-      "type": "display"
+      "type": "short"
     },
     {
       "as": "introduced",
@@ -262,6 +335,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-04T22:29:23Z",
+  "updated_at": "2026-12-09T12:28:57Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3885.xml"
 }

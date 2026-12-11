@@ -1,7 +1,7 @@
-<bill session="119" type="s" number="4830" updated="2026-11-06T20:43:01Z">
-  <state datetime="2026-08-06">REPORTED</state>
+<bill session="119" type="s" number="4830" updated="2026-12-10T12:45:49Z">
+  <state datetime="2026-12-08">PASS_OVER:SENATE</state>
   <status>
-    <unknown datetime="2026-08-06"/>
+    <unknown datetime="2026-12-08"/>
   </status>
   <introduced datetime="2026-06-18"/>
   <titles>
@@ -28,6 +28,20 @@
     <calendar datetime="2026-09-14" calendar="Senate Legislative" under="General Orders" number="590">
       <text>Placed on Senate Legislative Calendar under General Orders. Calendar No. 590.</text>
     </calendar>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-08" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate without amendment by Unanimous Consent.</text>
+      <reference ref="CR S6051" label="consideration"/>
+      <reference ref="CR S6051" label="text"/>
+    </vote>
+    <action datetime="2026-12-09">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
+    <action datetime="2026-12-09T10:00:58-05:00">
+      <text>Received in the House.</text>
+    </action>
+    <action datetime="2026-12-09T10:45:25-05:00">
+      <text>Held at the desk.</text>
+    </action>
   </actions>
   <committees>
     <committee code="SSGA" name="Senate Homeland Security and Governmental Affairs" subcommittee="" activity="Reported By, Markup By, Referred To"/>

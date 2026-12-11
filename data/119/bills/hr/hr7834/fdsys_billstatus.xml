@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>7834</number>
-    <updateDate>2026-12-04T15:12:21Z</updateDate>
-    <updateDateIncludingText>2026-12-04T15:12:21Z</updateDateIncludingText>
+    <updateDate>2026-12-10T14:49:27Z</updateDate>
+    <updateDateIncludingText>2026-12-10T14:49:27Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -58,6 +58,14 @@
           <item>
             <type>Related bill</type>
             <identifiedBy>CRS</identifiedBy>
+          </item>
+          <item>
+            <type>Companion bill (primary)</type>
+            <identifiedBy>NARA</identifiedBy>
+          </item>
+          <item>
+            <type>Companion bill (secondary)</type>
+            <identifiedBy>NARA</identifiedBy>
           </item>
           <item>
             <type>Public law contains the text</type>
@@ -598,7 +606,12 @@
       </item>
       <item>
         <date>2026-12-03T04:59:59Z</date>
-        <formats/>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/PLAW-119publ153/uslm/PLAW-119publ153.xml</url>
+            <type>United States Legislative Markup</type>
+          </item>
+        </formats>
         <type>Public Law</type>
       </item>
     </textVersions>

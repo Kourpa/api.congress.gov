@@ -1,7 +1,7 @@
-<bill session="119" type="h" number="11236" updated="2026-12-07T14:31:43Z">
-  <state datetime="2026-12-04">REFERRED</state>
+<bill session="119" type="h" number="11236" updated="2026-12-10T09:06:41Z">
+  <state datetime="2026-12-09T17:42:44-05:00">PROV_KILL:SUSPENSIONFAILED</state>
   <status>
-    <introduced datetime="2026-12-04"/>
+    <unknown datetime="2026-12-09T17:42:44-05:00"/>
   </status>
   <introduced datetime="2026-12-04"/>
   <titles>
@@ -15,6 +15,9 @@
     <cosponsor bioguide_id="B001309" joined="2026-12-04"/>
     <cosponsor bioguide_id="C001039" joined="2026-12-04"/>
     <cosponsor bioguide_id="F000466" joined="2026-12-04"/>
+    <cosponsor bioguide_id="G000604" joined="2026-12-08"/>
+    <cosponsor bioguide_id="M000194" joined="2026-12-08"/>
+    <cosponsor bioguide_id="R000614" joined="2026-12-09"/>
   </cosponsors>
   <actions>
     <action datetime="2026-12-04">
@@ -29,6 +32,24 @@
     <action datetime="2026-12-04">
       <text>Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on House Administration, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text>
     </action>
+    <action datetime="2026-12-09T13:56:20-05:00">
+      <text>Mrs. Luna moved to suspend the rules and pass the bill.</text>
+    </action>
+    <action datetime="2026-12-09T13:56:35-05:00">
+      <text>Considered under suspension of the rules.</text>
+    </action>
+    <action datetime="2026-12-09T13:56:37-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 11236.</text>
+    </action>
+    <action datetime="2026-12-09T14:35:26-05:00">
+      <text>At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.</text>
+    </action>
+    <action datetime="2026-12-09T17:35:47-05:00">
+      <text>Considered as unfinished business.</text>
+    </action>
+    <vote how="roll" type="vote" roll="345" datetime="2026-12-09T17:42:44-05:00" where="h" result="fail" suspension="1" state="PROV_KILL:SUSPENSIONFAILED">
+      <text>On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 242 - 177, 1 Present (Roll no. 345).</text>
+    </vote>
   </actions>
   <committees>
     <committee code="HSJU" name="House Judiciary" subcommittee="" activity="Referred To"/>
@@ -40,4 +61,17 @@
     <term name="Government operations and politics"/>
   </subjects>
   <amendments/>
+  <summary date="2026-12-07T20:42:23Z" status="Introduced in House">Banning Congressional, Presidential and Judicial Stock Trading Act
+
+This bill generally prohibits Members of Congress, Supreme Court Justices and federal judges, the President and the Vice President, and their spouses and dependent children, as well as Cabinet and other senior&#160;federal officials, from purchasing covered investments (e.g., stocks and&#160;cryptocurrencies).
+
+Specifically, these individuals may not (1) purchase a covered investment; or (2) enter into, or offer to enter into, an agreement that provides for any purchase, sale, payment, or delivery of an excluded commodity that is dependent on a specific event or contingency.&#160;
+
+An individual may only sell a covered investment if the individual (1) requests a waiver due to a qualifying life event, as specified; and (2) files a public notice of the intent to sell with the applicable supervising ethics office between 7 to 14 days before the sale. The supervising ethics office must publish this notice online, and any notice must be withdrawn if the sale does not occur.
+
+A covered investment is an investment in a cryptocurrency, digital asset, security, commodity, future,&#160;or&#160;comparable economic interest. Certain investments, such as widely held investment funds, are exempt.
+
+Individuals who violate this bill are subject to penalties of (1) a fine equal to 10% of the investment value, and (2) turning over any profits earned from the prohibited transaction to the federal government. The penalty may not be paid using campaign donations or Members&#8217; official allowances.
+
+Each supervising&#160;ethics office must publish information online about assessed fines.</summary>
 </bill>

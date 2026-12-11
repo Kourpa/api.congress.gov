@@ -60,9 +60,42 @@
       "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 654.",
       "type": "calendar",
       "under": "General Orders"
+    },
+    {
+      "acted_at": "2026-12-09",
+      "action_code": "",
+      "references": [],
+      "text": "Measure laid before Senate by unanimous consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09",
+      "action_code": "",
+      "references": [],
+      "text": "The committee amendments withdrawn by Unanimous Consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [],
+      "result": "pass",
+      "status": "PASS_OVER:SENATE",
+      "text": "Passed Senate with an amendment by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "s"
     }
   ],
-  "amendments": [],
+  "amendments": [
+    {
+      "amendment_id": "samdt7056-119",
+      "amendment_type": "samdt",
+      "chamber": "s",
+      "number": "7056"
+    }
+  ],
   "bill_id": "s3792-119",
   "bill_type": "s",
   "by_request": false,
@@ -106,6 +139,8 @@
     "active_at": "2026-03-17",
     "awaiting_signature": false,
     "enacted": false,
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-09",
     "vetoed": false
   },
   "introduced_at": "2026-02-05",
@@ -129,8 +164,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "REPORTED",
-  "status_at": "2026-06-10",
+  "status": "PASS_OVER:SENATE",
+  "status_at": "2026-12-09",
   "subjects": [
     "Congressional oversight",
     "Economic development",
@@ -149,6 +184,13 @@
   "summary": null,
   "titles": [
     {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Water Project Navigators Act",
+      "type": "display"
+    },
+    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -163,11 +205,11 @@
       "type": "short"
     },
     {
-      "as": null,
+      "as": "passed senate",
       "is_for_portion": false,
       "textVersionCode": null,
       "title": "Water Project Navigators Act",
-      "type": "display"
+      "type": "short"
     },
     {
       "as": "introduced",
@@ -177,6 +219,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-09-30T20:02:24Z",
+  "updated_at": "2026-12-10T12:08:33Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3792.xml"
 }

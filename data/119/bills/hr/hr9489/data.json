@@ -17,6 +17,64 @@
       "status": "REFERRED",
       "text": "Referred to the House Committee on Ways and Means.",
       "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-08T17:47:23-05:00",
+      "action_code": "H30300",
+      "references": [],
+      "text": "Mr. Smith (MO) moved to suspend the rules and pass the bill, as amended.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-08T17:47:38-05:00",
+      "action_code": "H30000",
+      "references": [
+        {
+          "reference": "CR H6591-6593",
+          "type": "consideration"
+        }
+      ],
+      "text": "Considered under suspension of the rules.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-08T17:47:40-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 9489.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-08T17:58:12-05:00",
+      "action_code": "H37300",
+      "how": "by voice vote",
+      "references": [
+        {
+          "reference": "CR H6591-6592",
+          "type": "text"
+        }
+      ],
+      "result": "pass",
+      "status": "PASS_OVER:HOUSE",
+      "suspension": null,
+      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-08T17:58:16-05:00",
+      "action_code": "H38310",
+      "references": [],
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09",
+      "action_code": "",
+      "references": [],
+      "text": "Received in the Senate.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -1128,9 +1186,12 @@
   ],
   "enacted_as": null,
   "history": {
-    "active": false,
+    "active": true,
+    "active_at": "2026-12-08T17:47:23-05:00",
     "awaiting_signature": false,
     "enacted": false,
+    "house_passage_result": "pass",
+    "house_passage_result_at": "2026-12-08T17:58:12-05:00",
     "vetoed": false
   },
   "introduced_at": "2026-06-25",
@@ -1154,8 +1215,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "REFERRED",
-  "status_at": "2026-06-25",
+  "status": "PASS_OVER:HOUSE",
+  "status_at": "2026-12-08T17:58:12-05:00",
   "subjects": [
     "Taxation"
   ],
@@ -1168,14 +1229,14 @@
   },
   "titles": [
     {
-      "as": null,
+      "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
       "title": "GRACE for Military Survivors Act",
-      "type": "display"
+      "type": "short"
     },
     {
-      "as": "introduced",
+      "as": "passed house",
       "is_for_portion": false,
       "textVersionCode": null,
       "title": "GRACE for Military Survivors Act",
@@ -1187,8 +1248,22 @@
       "textVersionCode": null,
       "title": "To amend the Internal Revenue Code of 1986 to extend the time period for the contribution of military death benefits to Roth IRAs and Coverdell education savings accounts.",
       "type": "official"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "To amend the Internal Revenue Code of 1986 to extend the time period for the contribution of military death benefits to Roth IRAs and Coverdell education savings accounts.",
+      "type": "official"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "GRACE for Military Survivors Act",
+      "type": "display"
     }
   ],
-  "updated_at": "2026-12-04T17:49:51Z",
+  "updated_at": "2026-12-10T11:56:33Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9489.xml"
 }

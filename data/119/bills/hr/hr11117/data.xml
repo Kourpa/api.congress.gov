@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="11117" updated="2026-12-01T15:59:21Z">
+<bill session="119" type="h" number="11117" updated="2026-12-08T16:33:41Z">
   <state datetime="2026-11-19">REFERRED</state>
   <status>
     <introduced datetime="2026-11-19"/>
@@ -72,7 +72,9 @@
     <committee code="HSJU" name="House Judiciary" subcommittee="" activity="Referred To"/>
     <committee code="HSIF" name="House Energy and Commerce" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="119" type="s" number="5795" relation="identical"/>
+  </relatedbills>
   <subjects>
     <term name="Health"/>
   </subjects>

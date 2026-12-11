@@ -27,6 +27,68 @@
       "type": "vote",
       "vote_type": "vote",
       "where": "s"
+    },
+    {
+      "acted_at": "2026-12-08",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-08T14:06:46-05:00",
+      "action_code": "H14000",
+      "references": [],
+      "text": "Received in the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-08T14:18:49-05:00",
+      "action_code": "H15000",
+      "references": [],
+      "text": "Held at the desk.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T18:26:01-05:00",
+      "action_code": "H30300",
+      "references": [],
+      "text": "Mr. Bilirakis moved to suspend the rules and pass the bill.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T18:26:15-05:00",
+      "action_code": "H30000",
+      "references": [],
+      "text": "Considered under suspension of the rules.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T18:26:16-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with forty minutes of debate on S. 5848.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T18:39:18-05:00",
+      "action_code": "H37300",
+      "how": "by voice vote",
+      "references": [],
+      "result": "pass",
+      "status": "PASSED:BILL",
+      "suspension": null,
+      "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+      "type": "vote",
+      "vote_type": "vote2",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-09T18:39:21-05:00",
+      "action_code": "H38310",
+      "references": [],
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -174,6 +236,8 @@
     "active_at": "2026-12-03",
     "awaiting_signature": false,
     "enacted": false,
+    "house_passage_result": "pass",
+    "house_passage_result_at": "2026-12-09T18:39:18-05:00",
     "senate_passage_result": "pass",
     "senate_passage_result_at": "2026-12-03",
     "vetoed": false
@@ -182,7 +246,14 @@
   "number": "5848",
   "official_title": "A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.",
   "popular_title": null,
-  "related_bills": [],
+  "related_bills": [
+    {
+      "bill_id": "hr11213-119",
+      "identified_by": "CRS",
+      "reason": "identical",
+      "type": "bill"
+    }
+  ],
   "short_title": null,
   "sponsor": {
     "bioguide_id": "S001194",
@@ -192,13 +263,18 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "PASS_OVER:SENATE",
-  "status_at": "2026-12-03",
+  "status": "PASSED:BILL",
+  "status_at": "2026-12-09T18:39:18-05:00",
   "subjects": [
     "Environmental protection"
   ],
   "subjects_top_term": "Environmental protection",
-  "summary": null,
+  "summary": {
+    "as": "Passed Senate",
+    "asOf": "2026-12-04",
+    "date": "2026-12-09T16:57:11Z",
+    "text": "This bill makes a variety of changes to permitting requirements under the\u00a0Bipartisan American Affordability and Jobs Act of 2026, including by exempting certain services from provisions designed to make large computational load sites (e.g., data centers)\u00a0pay more for electricity infrastructure.\n\nThe bill exempts facilities or equipment that are primarily used to provide certain internet access, cable access, or telecommunications services from ratepayer protections that require large computational load sites (rather than consumers) to pay for grid infrastructure.\n\nThe bill also (1) allows the Federal Energy Regulatory Commission (FERC) to\u00a0condition permits for constructing electric transmission facilities on permit holders restoring land following construction; (2) directs FERC to require corrective action if permit holders fail to comply with land preservation, restoration, or mitigation requirements or conditions; and (3) establishes standards of conduct that permit applicants must follow when communicating with affected landowners, including holding public meetings.\n\nThe bill requires federal authorizations or permits under the National Environmental Policy Act (NEPA) to be made public.\n\nFinally, the bill\u00a0aligns the standards for what triggers review under NEPA and the National Historic Preservation Act (NHPA) by further narrowing the types of actions or projects subject to review under NHPA to those within an agency's control."
+  },
   "titles": [
     {
       "as": null,
@@ -215,6 +291,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-04T19:36:44Z",
+  "updated_at": "2026-12-10T09:06:42Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5848.xml"
 }

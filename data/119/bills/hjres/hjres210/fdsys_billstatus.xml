@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>210</number>
-    <updateDate>2026-12-04T15:41:45Z</updateDate>
-    <updateDateIncludingText>2026-12-04T15:41:45Z</updateDateIncludingText>
+    <updateDate>2026-12-09T11:56:30Z</updateDate>
+    <updateDateIncludingText>2026-12-09T11:56:30Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HJRES</type>
@@ -70,6 +70,14 @@
       </item>
     </relatedBills>
     <actions>
+      <item>
+        <actionDate>2026-12-08</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Message on Senate action sent to the House.</text>
+        <type>Floor</type>
+      </item>
       <item>
         <actionDate>2026-12-03</actionDate>
         <sourceSystem>
@@ -468,6 +476,28 @@
     </titles>
     <textVersions>
       <item>
+        <type>Enrolled Bill</type>
+        <date/>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hjres210enr/uslm/BILLS-119hjres210enr.xml</url>
+            <type>United States Legislative Markup</type>
+          </item>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hjres210enr/xml/BILLS-119hjres210enr.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
+        <type>Received in Senate</type>
+        <date>2026-09-16T04:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hjres210rds/xml/BILLS-119hjres210rds.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
         <type>Engrossed in House</type>
         <date>2026-09-15T04:00:00Z</date>
         <formats>
@@ -487,8 +517,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-12-03</actionDate>
-      <text>Passed Senate without amendment by Yea-Nay Vote. 51 - 46. Record Vote Number: 288. (consideration: CR S5939)</text>
+      <actionDate>2026-12-08</actionDate>
+      <text>Message on Senate action sent to the House.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

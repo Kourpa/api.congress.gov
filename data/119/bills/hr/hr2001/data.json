@@ -153,6 +153,47 @@
       "type": "vote",
       "vote_type": "vote2",
       "where": "s"
+    },
+    {
+      "acted_at": "2026-12-09",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T17:56:10-05:00",
+      "action_code": "H40140",
+      "references": [],
+      "text": "Mr. Bilirakis moved that the House suspend the rules and agree to the Senate amendment.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T17:56:23-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with forty minutes of debate on the motion to suspend the rules and agree to the Senate amendment to H.R. 2001.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T18:04:13-05:00",
+      "action_code": "H41610",
+      "how": "by voice vote",
+      "references": [],
+      "result": "pass",
+      "status": "PASSED:BILL",
+      "suspension": null,
+      "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+      "type": "vote",
+      "vote_type": "pingpong",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-09T18:04:14-05:00",
+      "action_code": "H41931",
+      "references": [],
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
     }
   ],
   "amendments": [
@@ -288,7 +329,7 @@
     "awaiting_signature": false,
     "enacted": false,
     "house_passage_result": "pass",
-    "house_passage_result_at": "2026-07-20T15:38:41-04:00",
+    "house_passage_result_at": "2026-12-09T18:04:13-05:00",
     "senate_passage_result": "pass",
     "senate_passage_result_at": "2026-12-03",
     "vetoed": false
@@ -307,8 +348,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "PASS_BACK:SENATE",
-  "status_at": "2026-12-03",
+  "status": "PASSED:BILL",
+  "status_at": "2026-12-09T18:04:13-05:00",
   "subjects": [
     "Dental care",
     "Employee hiring",
@@ -328,13 +369,6 @@
     "text": "Action for Dental Health Act\n\nThis bill reauthorizes through FY2031 grants to states for developing the dental workforce and increasing access to oral health services in designated dental health professional shortage areas. This program is administered by the Bureau of Health Workforce within the Health Resources and Services Administration."
   },
   "titles": [
-    {
-      "as": null,
-      "is_for_portion": false,
-      "textVersionCode": null,
-      "title": "Action for Dental Health Act",
-      "type": "display"
-    },
     {
       "as": "reported to house",
       "is_for_portion": false,
@@ -357,6 +391,20 @@
       "type": "short"
     },
     {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Action for Dental Health Act",
+      "type": "short"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Action for Dental Health Act",
+      "type": "display"
+    },
+    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -371,6 +419,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-05T12:08:28Z",
+  "updated_at": "2026-12-11T04:13:38Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2001.xml"
 }

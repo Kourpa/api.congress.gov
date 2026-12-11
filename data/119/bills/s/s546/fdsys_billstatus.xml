@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>546</number>
-    <updateDate>2026-12-04T22:24:33Z</updateDate>
-    <updateDateIncludingText>2026-12-04T22:24:33Z</updateDateIncludingText>
+    <updateDate>2026-12-10T11:58:31Z</updateDate>
+    <updateDateIncludingText>2026-12-10T17:07:03Z</updateDateIncludingText>
     <originChamber>Senate</originChamber>
     <originChamberCode>S</originChamberCode>
     <type>S</type>
@@ -94,6 +94,80 @@
       </item>
     </relatedBills>
     <actions>
+      <item>
+        <actionDate>2026-12-09</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Message on House action received in Senate and at desk: House amendment to Senate bill.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-08</actionDate>
+        <actionTime>17:00:52</actionTime>
+        <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+        <type>Floor</type>
+        <actionCode>H38310</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-08</actionDate>
+        <actionTime>17:00:50</actionTime>
+        <text>On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6584)</text>
+        <type>Floor</type>
+        <actionCode>H37300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-08</actionDate>
+        <actionTime>17:00:50</actionTime>
+        <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6584)</text>
+        <type>Floor</type>
+        <actionCode>8000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-08</actionDate>
+        <actionTime>16:56:32</actionTime>
+        <text>DEBATE - The House proceeded with forty minutes of debate on S. 546.</text>
+        <type>Floor</type>
+        <actionCode>H8D000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-08</actionDate>
+        <actionTime>16:56:29</actionTime>
+        <text>Considered under suspension of the rules. (consideration: CR H6583-6584)</text>
+        <type>Floor</type>
+        <actionCode>H30000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-08</actionDate>
+        <actionTime>16:56:16</actionTime>
+        <text>Mr. Westerman moved to suspend the rules and pass the bill, as amended.</text>
+        <type>Floor</type>
+        <actionCode>H30300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
       <item>
         <actionDate>2025-12-15</actionDate>
         <actionTime>16:18:19</actionTime>
@@ -336,7 +410,15 @@
         <titleType>Display Title</titleType>
         <titleTypeCode>45</titleTypeCode>
         <title>Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2025</title>
-        <updateDate>2025-12-16T12:03:15Z</updateDate>
+        <updateDate>2026-12-10T11:58:31Z</updateDate>
+      </item>
+      <item>
+        <titleType>Short Title(s) from Engrossed Amendment House bill text</titleType>
+        <titleTypeCode>252</titleTypeCode>
+        <title>Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2025</title>
+        <updateDate>2026-12-10T06:23:26Z</updateDate>
+        <billTextVersionName>Engrossed Amendment House</billTextVersionName>
+        <billTextVersionCode>EAH</billTextVersionCode>
       </item>
       <item>
         <titleType>Short Title(s) as Passed Senate</titleType>
@@ -377,6 +459,15 @@
     </titles>
     <textVersions>
       <item>
+        <type>Engrossed Amendment House</type>
+        <date>2026-12-08T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119s546eah/xml/BILLS-119s546eah.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
         <type>Engrossed in Senate</type>
         <date>2025-12-11T05:00:00Z</date>
         <formats>
@@ -405,9 +496,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2025-12-15</actionDate>
-      <text>Held at the desk.</text>
-      <actionTime>16:18:19</actionTime>
+      <actionDate>2026-12-09</actionDate>
+      <text>Message on House action received in Senate and at desk: House amendment to Senate bill.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

@@ -1,13 +1,16 @@
-<bill session="119" type="h" number="3286" updated="2026-12-03T23:12:51Z">
-  <state datetime="2026-11-18">REPORTED</state>
+<bill session="119" type="h" number="3286" updated="2026-12-11T03:23:25Z">
+  <state datetime="2026-12-09T19:53:58-05:00">PASS_OVER:HOUSE</state>
   <status>
-    <unknown datetime="2026-11-18"/>
+    <unknown datetime="2026-12-09T19:53:58-05:00"/>
   </status>
   <introduced datetime="2025-05-08"/>
   <titles>
-    <title type="display">Mammoth Cave National Park Boundary Adjustment Act of 2025</title>
     <title type="short" as="introduced">Mammoth Cave National Park Boundary Adjustment Act of 2025</title>
+    <title type="short" as="reported to house">Mammoth Cave National Park Boundary Adjustment Act of 2026</title>
+    <title type="short" as="passed house">Mammoth Cave National Park Boundary Adjustment Act of 2026</title>
     <title type="official" as="introduced">To modify the boundary of the Mammoth Cave National Park in the State of Kentucky, and for other purposes.</title>
+    <title type="official">To modify the boundary of the Mammoth Cave National Park in the State of Kentucky, and for other purposes.</title>
+    <title type="display">Mammoth Cave National Park Boundary Adjustment Act of 2026</title>
   </titles>
   <sponsor bioguide_id="G000558"/>
   <cosponsors>
@@ -39,9 +42,30 @@
     <action datetime="2026-11-18" state="REPORTED">
       <text>Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.</text>
     </action>
+    <action datetime="2026-12-08">
+      <text>Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-911.</text>
+    </action>
+    <calendar datetime="2026-12-08" calendar="Union" number="799">
+      <text>Placed on the Union Calendar, Calendar No. 799.</text>
+    </calendar>
+    <action datetime="2026-12-09T19:45:02-05:00">
+      <text>Mr. Westerman moved to suspend the rules and pass the bill, as amended.</text>
+    </action>
+    <action datetime="2026-12-09T19:45:11-05:00">
+      <text>Considered under suspension of the rules.</text>
+    </action>
+    <action datetime="2026-12-09T19:45:12-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 3286.</text>
+    </action>
+    <vote how="by voice vote" type="vote" datetime="2026-12-09T19:53:58-05:00" where="h" result="pass" state="PASS_OVER:HOUSE">
+      <text>On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.</text>
+    </vote>
+    <action datetime="2026-12-09T19:54:02-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
   </actions>
   <committees>
-    <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Markup By, Referred To"/>
+    <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Reported By, Markup By, Referred To"/>
     <committee code="HSII10" name="House Natural Resources" subcommittee="Federal Lands" activity="Discharged, Hearings By (Subcommittee), Referral"/>
   </committees>
   <relatedbills>

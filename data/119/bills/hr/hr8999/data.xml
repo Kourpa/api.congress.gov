@@ -1,12 +1,13 @@
-<bill session="119" type="h" number="8999" updated="2026-08-04T15:35:19Z">
-  <state datetime="2026-07-22">REPORTED</state>
+<bill session="119" type="h" number="8999" updated="2026-12-10T11:56:34Z">
+  <state datetime="2026-12-08T15:06:10-05:00">PASS_OVER:HOUSE</state>
   <status>
-    <unknown datetime="2026-07-22"/>
+    <unknown datetime="2026-12-08T15:06:10-05:00"/>
   </status>
   <introduced datetime="2026-05-21"/>
   <titles>
-    <title type="official" as="introduced">To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the "Ell Thomas Simantz Post Office Building".</title>
     <title type="display">To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the "Ell Thomas Simantz Post Office Building".</title>
+    <title type="official" as="introduced">To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the "Ell Thomas Simantz Post Office Building".</title>
+    <title type="official">To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the "Ell Thomas Simantz Post Office Building".</title>
   </titles>
   <sponsor bioguide_id="S001221"/>
   <cosponsors>
@@ -35,6 +36,26 @@
     </action>
     <action datetime="2026-07-22" state="REPORTED">
       <text>Ordered to be Reported by Voice Vote.</text>
+    </action>
+    <action datetime="2026-12-08T15:00:26-05:00">
+      <text>Mr. Sessions moved to suspend the rules and pass the bill.</text>
+    </action>
+    <action datetime="2026-12-08T15:00:38-05:00">
+      <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H6565-6566" label="consideration"/>
+    </action>
+    <action datetime="2026-12-08T15:00:40-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 8999.</text>
+    </action>
+    <vote how="by voice vote" type="vote" datetime="2026-12-08T15:06:10-05:00" where="h" result="pass" state="PASS_OVER:HOUSE">
+      <text>On motion to suspend the rules and pass the bill Agreed to by voice vote.</text>
+      <reference ref="CR H6565" label="text"/>
+    </vote>
+    <action datetime="2026-12-08T15:06:15-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
+    <action datetime="2026-12-09">
+      <text>Received in the Senate.</text>
     </action>
   </actions>
   <committees>

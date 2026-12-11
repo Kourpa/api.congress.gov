@@ -1,7 +1,7 @@
-<bill session="119" type="s" number="5848" updated="2026-12-04T19:36:44Z">
-  <state datetime="2026-12-03">PASS_OVER:SENATE</state>
+<bill session="119" type="s" number="5848" updated="2026-12-10T09:06:42Z">
+  <state datetime="2026-12-09T18:39:18-05:00">PASSED:BILL</state>
   <status>
-    <unknown datetime="2026-12-03"/>
+    <unknown datetime="2026-12-09T18:39:18-05:00"/>
   </status>
   <introduced datetime="2026-12-03"/>
   <titles>
@@ -33,11 +33,46 @@
       <reference ref="CR S5932-5934" label="consideration"/>
       <reference ref="CR S5933-5934" label="text"/>
     </vote>
+    <action datetime="2026-12-08">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
+    <action datetime="2026-12-08T14:06:46-05:00">
+      <text>Received in the House.</text>
+    </action>
+    <action datetime="2026-12-08T14:18:49-05:00">
+      <text>Held at the desk.</text>
+    </action>
+    <action datetime="2026-12-09T18:26:01-05:00">
+      <text>Mr. Bilirakis moved to suspend the rules and pass the bill.</text>
+    </action>
+    <action datetime="2026-12-09T18:26:15-05:00">
+      <text>Considered under suspension of the rules.</text>
+    </action>
+    <action datetime="2026-12-09T18:26:16-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on S. 5848.</text>
+    </action>
+    <vote how="by voice vote" type="vote2" datetime="2026-12-09T18:39:18-05:00" where="h" result="pass" state="PASSED:BILL">
+      <text>On motion to suspend the rules and pass the bill Agreed to by voice vote.</text>
+    </vote>
+    <action datetime="2026-12-09T18:39:21-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
   </actions>
   <committees/>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="119" type="h" number="11213" relation="identical"/>
+  </relatedbills>
   <subjects>
     <term name="Environmental protection"/>
   </subjects>
   <amendments/>
+  <summary date="2026-12-09T16:57:11Z" status="Passed Senate">This bill makes a variety of changes to permitting requirements under the&#160;Bipartisan American Affordability and Jobs Act of 2026, including by exempting certain services from provisions designed to make large computational load sites (e.g., data centers)&#160;pay more for electricity infrastructure.
+
+The bill exempts facilities or equipment that are primarily used to provide certain internet access, cable access, or telecommunications services from ratepayer protections that require large computational load sites (rather than consumers) to pay for grid infrastructure.
+
+The bill also (1) allows the Federal Energy Regulatory Commission (FERC) to&#160;condition permits for constructing electric transmission facilities on permit holders restoring land following construction; (2) directs FERC to require corrective action if permit holders fail to comply with land preservation, restoration, or mitigation requirements or conditions; and (3) establishes standards of conduct that permit applicants must follow when communicating with affected landowners, including holding public meetings.
+
+The bill requires federal authorizations or permits under the National Environmental Policy Act (NEPA) to be made public.
+
+Finally, the bill&#160;aligns the standards for what triggers review under NEPA and the National Historic Preservation Act (NHPA) by further narrowing the types of actions or projects subject to review under NHPA to those within an agency's control.</summary>
 </bill>

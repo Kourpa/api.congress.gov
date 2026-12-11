@@ -60,6 +60,18 @@
       "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 474.",
       "type": "calendar",
       "under": "General Orders"
+    },
+    {
+      "acted_at": "2026-12-09",
+      "action_code": "",
+      "how": "by Voice Vote",
+      "references": [],
+      "result": "pass",
+      "status": "PASS_OVER:SENATE",
+      "text": "Passed Senate with an amendment by Voice Vote.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "s"
     }
   ],
   "amendments": [],
@@ -177,6 +189,8 @@
     "active_at": "2025-12-02",
     "awaiting_signature": false,
     "enacted": false,
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-09",
     "vetoed": false
   },
   "introduced_at": "2025-03-27",
@@ -200,8 +214,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "REPORTED",
-  "status_at": "2026-07-16",
+  "status": "PASS_OVER:SENATE",
+  "status_at": "2026-12-09",
   "subjects": [
     "Property tax",
     "Public lands and natural resources",
@@ -233,6 +247,13 @@
       "type": "short"
     },
     {
+      "as": "passed senate",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Small County PILT Parity Act",
+      "type": "short"
+    },
+    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -240,6 +261,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-09-08T18:09:59Z",
+  "updated_at": "2026-12-10T11:58:32Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1175.xml"
 }

@@ -27,6 +27,67 @@
       "references": [],
       "text": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-08T15:13:12-05:00",
+      "action_code": "H30300",
+      "references": [],
+      "text": "Mr. Sessions moved to suspend the rules and pass the bill.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-08T15:13:40-05:00",
+      "action_code": "H30000",
+      "references": [
+        {
+          "reference": "CR H6566-6572",
+          "type": "consideration"
+        }
+      ],
+      "text": "Considered under suspension of the rules.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-08T15:13:41-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 10443.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-08T15:39:20-05:00",
+      "action_code": "H37300",
+      "how": "by voice vote",
+      "references": [
+        {
+          "reference": "CR H6567-6569",
+          "type": "text"
+        }
+      ],
+      "result": "pass",
+      "status": "PASS_OVER:HOUSE",
+      "suspension": null,
+      "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-08T15:39:23-05:00",
+      "action_code": "H38310",
+      "references": [],
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09",
+      "action_code": "",
+      "committees": [
+        "SSGA"
+      ],
+      "references": [],
+      "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "type": "referral"
     }
   ],
   "amendments": [],
@@ -35,6 +96,13 @@
   "by_request": false,
   "committee_reports": [],
   "committees": [
+    {
+      "activity": [
+        "Referred To"
+      ],
+      "committee": "Senate Homeland Security and Governmental Affairs",
+      "committee_id": "SSGA"
+    },
     {
       "activity": [
         "Referred To"
@@ -165,9 +233,12 @@
   ],
   "enacted_as": null,
   "history": {
-    "active": false,
+    "active": true,
+    "active_at": "2026-12-08T15:13:12-05:00",
     "awaiting_signature": false,
     "enacted": false,
+    "house_passage_result": "pass",
+    "house_passage_result_at": "2026-12-08T15:39:20-05:00",
     "vetoed": false
   },
   "introduced_at": "2026-09-16",
@@ -184,8 +255,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "REFERRED",
-  "status_at": "2026-09-16",
+  "status": "PASS_OVER:HOUSE",
+  "status_at": "2026-12-08T15:39:20-05:00",
   "subjects": [
     "Government operations and politics"
   ],
@@ -198,14 +269,14 @@
   },
   "titles": [
     {
-      "as": null,
+      "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
       "title": "American Procurement Improvement Act of 2026",
-      "type": "display"
+      "type": "short"
     },
     {
-      "as": "introduced",
+      "as": "passed house",
       "is_for_portion": false,
       "textVersionCode": null,
       "title": "American Procurement Improvement Act of 2026",
@@ -217,8 +288,22 @@
       "textVersionCode": null,
       "title": "To amend title 41, United States Code, to build upon and strengthen the Committee for Purchase From People Who Are Blind or Severely Disabled to ensure it continues as an essential procurement and employment program, and for other purposes.",
       "type": "official"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "To amend title 41, United States Code, to build upon and strengthen the Committee for Purchase From People Who Are Blind or Severely Disabled to ensure it continues as an essential procurement and employment program, and for other purposes.",
+      "type": "official"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "American Procurement Improvement Act of 2026",
+      "type": "display"
     }
   ],
-  "updated_at": "2026-12-07T16:24:44Z",
+  "updated_at": "2026-12-10T11:56:33Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10443.xml"
 }

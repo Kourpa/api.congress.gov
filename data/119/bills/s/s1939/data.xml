@@ -1,13 +1,15 @@
-<bill session="119" type="s" number="1939" updated="2026-08-10T11:51:27Z">
-  <state datetime="2025-06-04">REFERRED</state>
+<bill session="119" type="s" number="1939" updated="2026-12-10T14:00:40Z">
+  <state datetime="2026-12-08">PASS_OVER:SENATE</state>
   <status>
-    <introduced datetime="2025-06-04"/>
+    <unknown datetime="2026-12-08"/>
   </status>
   <introduced datetime="2025-06-04"/>
   <titles>
     <title type="display">BARK Act of 2025</title>
     <title type="short" as="introduced">BARK Act of 2025</title>
     <title type="short" as="introduced">Bring Animals Relief and Kibble Act of 2025</title>
+    <title type="short" as="passed senate">BARK Act of 2025</title>
+    <title type="short" as="passed senate">Bring Animals Relief and Kibble Act of 2025</title>
     <title type="official" as="introduced">A bill to provide protections for good faith donations of pet food and supplies.</title>
   </titles>
   <sponsor bioguide_id="W000790"/>
@@ -24,9 +26,26 @@
     <action datetime="2025-06-04" state="REFERRED">
       <text>Read twice and referred to the Committee on the Judiciary.</text>
     </action>
+    <action datetime="2026-12-08">
+      <text>Senate Committee on the Judiciary discharged by Unanimous Consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-08" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate without amendment by Unanimous Consent.</text>
+      <reference ref="CR S6054-6055" label="consideration"/>
+      <reference ref="CR S6054-6055" label="text"/>
+    </vote>
+    <action datetime="2026-12-09">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
+    <action datetime="2026-12-09T10:01:02-05:00">
+      <text>Received in the House.</text>
+    </action>
+    <action datetime="2026-12-09T10:43:25-05:00">
+      <text>Held at the desk.</text>
+    </action>
   </actions>
   <committees>
-    <committee code="SSJU" name="Senate Judiciary" subcommittee="" activity="Referred To, Referred To"/>
+    <committee code="SSJU" name="Senate Judiciary" subcommittee="" activity="Discharged From, Referred To, Referred To"/>
   </committees>
   <relatedbills/>
   <subjects>

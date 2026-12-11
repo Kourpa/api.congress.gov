@@ -37,6 +37,55 @@
       "references": [],
       "text": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on House Administration, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-09T13:56:20-05:00",
+      "action_code": "H30300",
+      "references": [],
+      "text": "Mrs. Luna moved to suspend the rules and pass the bill.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T13:56:35-05:00",
+      "action_code": "H30000",
+      "references": [],
+      "text": "Considered under suspension of the rules.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T13:56:37-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 11236.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T14:35:26-05:00",
+      "action_code": "H37220",
+      "references": [],
+      "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T17:35:47-05:00",
+      "action_code": "H30000",
+      "references": [],
+      "text": "Considered as unfinished business.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T17:42:44-05:00",
+      "action_code": "H37300",
+      "how": "roll",
+      "references": [],
+      "result": "fail",
+      "roll": "345",
+      "status": "PROV_KILL:SUSPENSIONFAILED",
+      "suspension": true,
+      "text": "On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 242 - 177, 1 Present (Roll no. 345).",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "h"
     }
   ],
   "amendments": [],
@@ -108,13 +157,46 @@
       "state": "PA",
       "title": "Rep.",
       "withdrawn_at": null
+    },
+    {
+      "bioguide_id": "G000604",
+      "district": "2",
+      "name": "Goodlander, Maggie",
+      "original_cosponsor": false,
+      "sponsored_at": "2026-12-08",
+      "state": "NH",
+      "title": "Rep.",
+      "withdrawn_at": null
+    },
+    {
+      "bioguide_id": "M000194",
+      "district": "1",
+      "name": "Mace, Nancy",
+      "original_cosponsor": false,
+      "sponsored_at": "2026-12-08",
+      "state": "SC",
+      "title": "Rep.",
+      "withdrawn_at": null
+    },
+    {
+      "bioguide_id": "R000614",
+      "district": "21",
+      "name": "Roy, Chip",
+      "original_cosponsor": false,
+      "sponsored_at": "2026-12-09",
+      "state": "TX",
+      "title": "Rep.",
+      "withdrawn_at": null
     }
   ],
   "enacted_as": null,
   "history": {
-    "active": false,
+    "active": true,
+    "active_at": "2026-12-09T13:56:20-05:00",
     "awaiting_signature": false,
     "enacted": false,
+    "house_passage_result": "fail",
+    "house_passage_result_at": "2026-12-09T17:42:44-05:00",
     "vetoed": false
   },
   "introduced_at": "2026-12-04",
@@ -131,13 +213,18 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "REFERRED",
-  "status_at": "2026-12-04",
+  "status": "PROV_KILL:SUSPENSIONFAILED",
+  "status_at": "2026-12-09T17:42:44-05:00",
   "subjects": [
     "Government operations and politics"
   ],
   "subjects_top_term": "Government operations and politics",
-  "summary": null,
+  "summary": {
+    "as": "Introduced in House",
+    "asOf": "2026-12-04",
+    "date": "2026-12-07T20:42:23Z",
+    "text": "Banning Congressional, Presidential and Judicial Stock Trading Act\n\nThis bill generally prohibits Members of Congress, Supreme Court Justices and federal judges, the President and the Vice President, and their spouses and dependent children, as well as Cabinet and other senior\u00a0federal officials, from purchasing covered investments (e.g., stocks and\u00a0cryptocurrencies).\n\nSpecifically, these individuals may not (1) purchase a covered investment; or (2) enter into, or offer to enter into, an agreement that provides for any purchase, sale, payment, or delivery of an excluded commodity that is dependent on a specific event or contingency.\u00a0\n\nAn individual may only sell a covered investment if the individual (1) requests a waiver due to a qualifying life event, as specified; and (2) files a public notice of the intent to sell with the applicable supervising ethics office between 7 to 14 days before the sale. The supervising ethics office must publish this notice online, and any notice must be withdrawn if the sale does not occur.\n\nA covered investment is an investment in a cryptocurrency, digital asset, security, commodity, future,\u00a0or\u00a0comparable economic interest. Certain investments, such as widely held investment funds, are exempt.\n\nIndividuals who violate this bill are subject to penalties of (1) a fine equal to 10% of the investment value, and (2) turning over any profits earned from the prohibited transaction to the federal government. The penalty may not be paid using campaign donations or Members\u2019 official allowances.\n\nEach supervising\u00a0ethics office must publish information online about assessed fines."
+  },
   "titles": [
     {
       "as": null,
@@ -161,6 +248,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-07T14:31:43Z",
+  "updated_at": "2026-12-10T09:06:41Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11236.xml"
 }

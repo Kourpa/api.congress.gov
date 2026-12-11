@@ -1,12 +1,13 @@
-<bill session="119" type="h" number="8359" updated="2026-12-03T17:35:30Z">
-  <state datetime="2026-07-22">REPORTED</state>
+<bill session="119" type="h" number="8359" updated="2026-12-10T11:56:35Z">
+  <state datetime="2026-12-08T14:41:01-05:00">PASS_OVER:HOUSE</state>
   <status>
-    <unknown datetime="2026-07-22"/>
+    <unknown datetime="2026-12-08T14:41:01-05:00"/>
   </status>
   <introduced datetime="2026-04-16"/>
   <titles>
     <title type="display">To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.</title>
     <title type="official" as="introduced">To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.</title>
+    <title type="official">To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.</title>
   </titles>
   <sponsor bioguide_id="W000812"/>
   <cosponsors>
@@ -30,6 +31,26 @@
     </action>
     <action datetime="2026-07-22" state="REPORTED">
       <text>Ordered to be Reported by Voice Vote.</text>
+    </action>
+    <action datetime="2026-12-08T14:36:29-05:00">
+      <text>Mr. Sessions moved to suspend the rules and pass the bill.</text>
+    </action>
+    <action datetime="2026-12-08T14:36:40-05:00">
+      <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H6561-6562" label="consideration"/>
+    </action>
+    <action datetime="2026-12-08T14:36:43-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 8359.</text>
+    </action>
+    <vote how="by voice vote" type="vote" datetime="2026-12-08T14:41:01-05:00" where="h" result="pass" state="PASS_OVER:HOUSE">
+      <text>On motion to suspend the rules and pass the bill Agreed to by voice vote.</text>
+      <reference ref="CR H6561" label="text"/>
+    </vote>
+    <action datetime="2026-12-08T14:41:06-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
+    <action datetime="2026-12-09">
+      <text>Received in the Senate.</text>
     </action>
   </actions>
   <committees>

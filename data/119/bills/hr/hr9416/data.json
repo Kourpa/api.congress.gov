@@ -68,6 +68,67 @@
       "status": "REPORTED",
       "text": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.",
       "type": "ordered-reported"
+    },
+    {
+      "acted_at": "2026-12-08",
+      "action_code": "H12200",
+      "committees": [
+        "HSII"
+      ],
+      "references": [],
+      "text": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-922.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-08",
+      "action_code": "H12410",
+      "calendar": "Union",
+      "number": "810",
+      "references": [],
+      "text": "Placed on the Union Calendar, Calendar No. 810.",
+      "type": "calendar",
+      "under": null
+    },
+    {
+      "acted_at": "2026-12-09T20:09:44-05:00",
+      "action_code": "H30300",
+      "references": [],
+      "text": "Mr. Westerman moved to suspend the rules and pass the bill, as amended.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T20:09:55-05:00",
+      "action_code": "H30000",
+      "references": [],
+      "text": "Considered under suspension of the rules.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T20:09:56-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 9416.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T20:16:48-05:00",
+      "action_code": "H37300",
+      "how": "by voice vote",
+      "references": [],
+      "result": "pass",
+      "status": "PASS_OVER:HOUSE",
+      "suspension": null,
+      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-09T20:16:52-05:00",
+      "action_code": "H38310",
+      "references": [],
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -78,6 +139,7 @@
   "committees": [
     {
       "activity": [
+        "Reported By",
         "Markup By",
         "Referred To"
       ],
@@ -215,6 +277,8 @@
     "active_at": "2026-07-01",
     "awaiting_signature": false,
     "enacted": false,
+    "house_passage_result": "pass",
+    "house_passage_result_at": "2026-12-09T20:16:48-05:00",
     "vetoed": false
   },
   "introduced_at": "2026-06-24",
@@ -231,8 +295,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "REPORTED",
-  "status_at": "2026-11-18",
+  "status": "PASS_OVER:HOUSE",
+  "status_at": "2026-12-09T20:16:48-05:00",
   "subjects": [
     "Geography and mapping",
     "Georgia",
@@ -251,14 +315,21 @@
   },
   "titles": [
     {
-      "as": null,
+      "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
       "title": "Ocmulgee Mounds National Park Redesignation Act",
-      "type": "display"
+      "type": "short"
     },
     {
-      "as": "introduced",
+      "as": "reported to house",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Ocmulgee Mounds National Park Redesignation Act",
+      "type": "short"
+    },
+    {
+      "as": "passed house",
       "is_for_portion": false,
       "textVersionCode": null,
       "title": "Ocmulgee Mounds National Park Redesignation Act",
@@ -270,8 +341,22 @@
       "textVersionCode": null,
       "title": "To redesignate the Ocmulgee Mounds National Historical Park as the \"Ocmulgee Mounds National Park\", and for other purposes.",
       "type": "official"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "To redesignate the Ocmulgee Mounds National Historical Park as the \"Ocmulgee Mounds National Park\", and for other purposes.",
+      "type": "official"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Ocmulgee Mounds National Park Redesignation Act",
+      "type": "display"
     }
   ],
-  "updated_at": "2026-12-04T16:47:24Z",
+  "updated_at": "2026-12-11T03:23:26Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9416.xml"
 }

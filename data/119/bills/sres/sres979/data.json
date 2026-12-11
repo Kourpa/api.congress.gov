@@ -89,6 +89,31 @@
       "references": [],
       "text": "By unanimous consent agreement, vote 12/7/2026.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-07",
+      "action_code": "",
+      "references": [
+        {
+          "reference": "CR S6012",
+          "type": "consideration"
+        }
+      ],
+      "text": "Considered by Senate.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-07",
+      "action_code": "",
+      "how": "roll",
+      "references": [],
+      "result": "pass",
+      "roll": "294",
+      "status": "PASSED:SIMPLERES",
+      "text": "Resolution agreed to in Senate without amendment by Yea-Nay Vote. 51 - 43. Record Vote Number: 294.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "s"
     }
   ],
   "amendments": [
@@ -118,6 +143,8 @@
     "active_at": "2026-12-01",
     "awaiting_signature": false,
     "enacted": false,
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-07",
     "vetoed": false
   },
   "introduced_at": "2026-12-01",
@@ -134,8 +161,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "INTRODUCED",
-  "status_at": "2026-12-01",
+  "status": "PASSED:SIMPLERES",
+  "status_at": "2026-12-07",
   "subjects": [],
   "subjects_top_term": null,
   "summary": null,
@@ -155,6 +182,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-04T15:47:27Z",
+  "updated_at": "2026-12-08T19:35:18Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sres/BILLSTATUS-119sres979.xml"
 }

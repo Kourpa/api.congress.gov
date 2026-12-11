@@ -200,9 +200,36 @@
       ],
       "text": "Cloture motion on the motion to proceed to the measure presented in Senate.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09",
+      "action_code": "",
+      "how": "roll",
+      "references": [],
+      "result": "fail",
+      "roll": "300",
+      "status": "PROV_KILL:CLOTUREFAILED",
+      "text": "Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 45 - 50. Record Vote Number: 300.",
+      "type": "vote-aux",
+      "vote_type": "cloture",
+      "where": "s"
+    },
+    {
+      "acted_at": "2026-12-09",
+      "action_code": "",
+      "references": [],
+      "text": "Motion by Senator Thune to reconsider the vote by which cloture on the motion to proceed to the measure was not invoked (Record Vote No. 300) entered in Senate.",
+      "type": "action"
     }
   ],
-  "amendments": [],
+  "amendments": [
+    {
+      "amendment_id": "samdt7050-119",
+      "amendment_type": "samdt",
+      "chamber": "s",
+      "number": "7050"
+    }
+  ],
   "bill_id": "hr2913-119",
   "bill_type": "hr",
   "by_request": false,
@@ -713,6 +740,8 @@
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-06-04T20:09:08-04:00",
+    "senate_cloture_result": "fail",
+    "senate_cloture_result_at": "2026-12-09",
     "vetoed": false
   },
   "introduced_at": "2025-04-14",
@@ -754,8 +783,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "PASS_OVER:HOUSE",
-  "status_at": "2026-06-04T20:09:08-04:00",
+  "status": "PROV_KILL:CLOTUREFAILED",
+  "status_at": "2026-12-09",
   "subjects": [
     "Alliances",
     "Broadcasting, cable, digital technologies",
@@ -843,6 +872,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-04T15:38:29Z",
+  "updated_at": "2026-12-10T12:08:32Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2913.xml"
 }

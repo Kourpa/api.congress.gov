@@ -1,13 +1,14 @@
-<bill session="119" type="h" number="4931" updated="2026-10-31T02:42:10Z">
-  <state datetime="2026-09-14T15:54:10-04:00">PASS_OVER:HOUSE</state>
+<bill session="119" type="h" number="4931" updated="2026-12-10T11:56:39Z">
+  <state datetime="2026-12-07">PASS_BACK:SENATE</state>
   <status>
-    <unknown datetime="2026-09-14T15:54:10-04:00"/>
+    <unknown datetime="2026-12-07"/>
   </status>
   <introduced datetime="2025-08-08"/>
   <titles>
     <title type="short" as="introduced">National Park System Long-Term Lease Investment Act</title>
     <title type="short" as="reported to house">National Park System Long-Term Lease Investment Act</title>
     <title type="short" as="passed house">National Park System Long-Term Lease Investment Act</title>
+    <title type="short">National Park System Long-Term Lease Investment Act</title>
     <title type="official" as="introduced">To authorize the Secretary of the Interior to extend certain leases within units of the National Park System without opening the lease to bidding.</title>
     <title type="official">To authorize the Secretary of the Interior to extend certain leases within units of the National Park System without opening the lease to bidding.</title>
     <title type="display">National Park System Long-Term Lease Investment Act</title>
@@ -60,7 +61,18 @@
       <text>Motion to reconsider laid on the table Agreed to without objection.</text>
     </action>
     <action datetime="2026-09-15">
-      <text>Received in the Senate.</text>
+      <text>Received in the Senate, read twice.</text>
+    </action>
+    <action datetime="2026-12-07">
+      <text>Measure laid before Senate by unanimous consent.</text>
+      <reference ref="CR S6015-6016" label="consideration"/>
+    </action>
+    <vote how="by Unanimous Consent" type="vote2" datetime="2026-12-07" where="s" result="pass" state="PASS_BACK:SENATE">
+      <text>Passed Senate with an amendment by Unanimous Consent.</text>
+      <reference ref="CR S6015-6016" label="text of amendment in the nature of a substitute"/>
+    </vote>
+    <action datetime="2026-12-09">
+      <text>Message on Senate action sent to the House.</text>
     </action>
   </actions>
   <committees>
@@ -75,7 +87,9 @@
     <term name="Land use and conservation"/>
     <term name="Parks, recreation areas, trails"/>
   </subjects>
-  <amendments/>
+  <amendments>
+    <amendment number="s7046"/>
+  </amendments>
   <summary date="2026-09-11T19:48:59Z" status="Introduced in House">National Park System Long-Term Lease Investment Act
 
 This bill allows the National Park Service (NPS) to extend long-term leases of federal property within the national parks without complying with competitive bidding requirements if

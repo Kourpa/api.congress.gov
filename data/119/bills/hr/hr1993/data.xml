@@ -1,13 +1,14 @@
-<bill session="119" type="h" number="1993" updated="2026-09-19T23:40:38Z">
-  <state datetime="2026-05-20T17:08:17-04:00">PASS_OVER:HOUSE</state>
+<bill session="119" type="h" number="1993" updated="2026-12-10T11:56:42Z">
+  <state datetime="2026-12-08">PASSED:BILL</state>
   <status>
-    <unknown datetime="2026-05-20T17:08:17-04:00"/>
+    <unknown datetime="2026-12-08"/>
   </status>
   <introduced datetime="2025-03-10"/>
   <titles>
-    <title type="display">25th Anniversary of 9/11 Commemorative Coin Act</title>
     <title type="short" as="introduced">25th Anniversary of 9/11 Commemorative Coin Act</title>
     <title type="short" as="passed house">25th Anniversary of 9/11 Commemorative Coin Act</title>
+    <title type="short">25th Anniversary of 9/11 Commemorative Coin Act</title>
+    <title type="display">25th Anniversary of 9/11 Commemorative Coin Act</title>
     <title type="official" as="introduced">To require the Secretary of the Treasury to mint coins in commemoration of the 25th anniversary of the September 11, 2001, terrorist attacks on the United States and to support programs at the National September 11 Memorial and Museum at the World Trade Center.</title>
     <title type="official">To require the Secretary of the Treasury to mint coins in commemoration of the 25th anniversary of the September 11, 2001, terrorist attacks on the United States and to support programs at the National September 11 Memorial and Museum at the World Trade Center.</title>
   </titles>
@@ -348,7 +349,14 @@
       <text>Motion to reconsider laid on the table Agreed to without objection.</text>
     </action>
     <action datetime="2026-05-21">
-      <text>Received in the Senate.</text>
+      <text>Received in the Senate, read twice.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote2" datetime="2026-12-08" where="s" result="pass" state="PASSED:BILL">
+      <text>Passed Senate without amendment by Unanimous Consent.</text>
+      <reference ref="CR S6054" label="consideration"/>
+    </vote>
+    <action datetime="2026-12-09">
+      <text>Message on Senate action sent to the House.</text>
     </action>
   </actions>
   <committees>

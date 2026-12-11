@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="11149" updated="2026-11-25T10:08:37Z">
+<bill session="119" type="h" number="11149" updated="2026-12-07T20:35:47Z">
   <state datetime="2026-11-24">REFERRED</state>
   <status>
     <introduced datetime="2026-11-24"/>
@@ -32,7 +32,13 @@
     <committee code="HSJU" name="House Judiciary" subcommittee="" activity="Referred To"/>
     <committee code="HSED" name="House Education and Workforce" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
-  <subjects/>
+  <relatedbills>
+    <bill session="119" type="s" number="5801" relation="identical"/>
+    <bill session="118" type="s" number="518" relation="cross-congress related"/>
+    <bill session="118" type="h" number="3220" relation="cross-congress related"/>
+  </relatedbills>
+  <subjects>
+    <term name="Labor and employment"/>
+  </subjects>
   <amendments/>
 </bill>

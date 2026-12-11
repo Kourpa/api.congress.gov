@@ -1,13 +1,16 @@
-<bill session="119" type="h" number="5645" updated="2026-12-03T19:58:26Z">
-  <state datetime="2026-09-15">REPORTED</state>
+<bill session="119" type="h" number="5645" updated="2026-12-11T03:23:25Z">
+  <state datetime="2026-12-09T19:19:48-05:00">PASS_OVER:HOUSE</state>
   <status>
-    <unknown datetime="2026-09-15"/>
+    <unknown datetime="2026-12-09T19:19:48-05:00"/>
   </status>
   <introduced datetime="2025-09-30"/>
   <titles>
-    <title type="display">Pray Safe Act of 2025</title>
     <title type="short" as="introduced">Pray Safe Act of 2025</title>
+    <title type="short" as="reported to house">Pray Safe Act of 2025</title>
+    <title type="short" as="passed house">Pray Safe Act of 2025</title>
     <title type="official" as="introduced">To establish a Federal Clearinghouse on Safety and Best Practices for Nonprofit Organizations, Faith-based Organizations, and Houses of Worship within the Department of Homeland Security, and for other purposes.</title>
+    <title type="official">To establish a Federal Clearinghouse on Safety and Best Practices for Nonprofit Organizations, Faith-based Organizations, and Houses of Worship within the Department of Homeland Security, and for other purposes.</title>
+    <title type="display">Pray Safe Act of 2025</title>
   </titles>
   <sponsor bioguide_id="M001188"/>
   <cosponsors>
@@ -88,12 +91,36 @@
     <action datetime="2026-09-15" state="REPORTED">
       <text>Ordered to be Reported (Amended) by Voice Vote.</text>
     </action>
+    <action datetime="2026-12-08">
+      <text>Reported (Amended) by the Committee on Transportation and Infrastructure. H. Rept. 119-905, Part I.</text>
+    </action>
+    <action datetime="2026-12-08">
+      <text>Committee on Homeland Security discharged.</text>
+    </action>
+    <calendar datetime="2026-12-08" calendar="Union" number="793">
+      <text>Placed on the Union Calendar, Calendar No. 793.</text>
+    </calendar>
+    <action datetime="2026-12-09T19:08:59-05:00">
+      <text>Mr. Gallagher moved to suspend the rules and pass the bill, as amended.</text>
+    </action>
+    <action datetime="2026-12-09T19:09:09-05:00">
+      <text>Considered under suspension of the rules.</text>
+    </action>
+    <action datetime="2026-12-09T19:09:11-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 5645.</text>
+    </action>
+    <vote how="by voice vote" type="vote" datetime="2026-12-09T19:19:48-05:00" where="h" result="pass" state="PASS_OVER:HOUSE">
+      <text>On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.</text>
+    </vote>
+    <action datetime="2026-12-09T19:19:53-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
   </actions>
   <committees>
-    <committee code="HSPW" name="House Transportation and Infrastructure" subcommittee="" activity="Markup By, Referred To"/>
-    <committee code="HSPW13" name="House Transportation and Infrastructure" subcommittee="Economic Development, Public Buildings, and Emergency Management" activity="Discharged, Referral"/>
-    <committee code="HSHM" name="House Homeland Security" subcommittee="" activity="Referred To"/>
+    <committee code="HSHM" name="House Homeland Security" subcommittee="" activity="Discharged From, Referred To"/>
     <committee code="HSHM12" name="House Homeland Security" subcommittee="Emergency Management and Technology" activity="Referral"/>
+    <committee code="HSPW" name="House Transportation and Infrastructure" subcommittee="" activity="Reported By, Markup By, Referred To"/>
+    <committee code="HSPW13" name="House Transportation and Infrastructure" subcommittee="Economic Development, Public Buildings, and Emergency Management" activity="Discharged, Referral"/>
   </committees>
   <relatedbills>
     <bill session="119" type="s" number="2947" relation="identical"/>

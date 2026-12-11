@@ -1,4 +1,4 @@
-<bill session="119" type="s" number="5076" updated="2026-08-10T11:51:27Z">
+<bill session="119" type="s" number="5076" updated="2026-12-08T12:03:30Z">
   <state datetime="2026-07-22">REFERRED</state>
   <status>
     <introduced datetime="2026-07-22"/>
@@ -13,6 +13,7 @@
   <cosponsors>
     <cosponsor bioguide_id="B001277" joined="2026-07-22"/>
     <cosponsor bioguide_id="B001288" joined="2026-07-22"/>
+    <cosponsor bioguide_id="C001088" joined="2026-12-07"/>
     <cosponsor bioguide_id="G000555" joined="2026-07-22"/>
     <cosponsor bioguide_id="H001042" joined="2026-07-22"/>
     <cosponsor bioguide_id="M001176" joined="2026-07-22"/>
@@ -33,7 +34,9 @@
   <committees>
     <committee code="SSJU" name="Senate Judiciary" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="118" type="s" number="3096" relation="cross-congress related"/>
+  </relatedbills>
   <subjects>
     <term name="Law"/>
   </subjects>

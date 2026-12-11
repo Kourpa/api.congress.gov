@@ -68,6 +68,67 @@
       "status": "REPORTED",
       "text": "Ordered to be Reported by Unanimous Consent.",
       "type": "ordered-reported"
+    },
+    {
+      "acted_at": "2026-12-08",
+      "action_code": "H12200",
+      "committees": [
+        "HSII"
+      ],
+      "references": [],
+      "text": "Reported by the Committee on Natural Resources. H. Rept. 119-919.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-08",
+      "action_code": "H12410",
+      "calendar": "Union",
+      "number": "807",
+      "references": [],
+      "text": "Placed on the Union Calendar, Calendar No. 807.",
+      "type": "calendar",
+      "under": null
+    },
+    {
+      "acted_at": "2026-12-09T19:58:04-05:00",
+      "action_code": "H30300",
+      "references": [],
+      "text": "Mr. Westerman moved to suspend the rules and pass the bill.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T19:58:17-05:00",
+      "action_code": "H30000",
+      "references": [],
+      "text": "Considered under suspension of the rules.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T19:58:20-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 8674.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T20:03:19-05:00",
+      "action_code": "H37300",
+      "how": "by voice vote",
+      "references": [],
+      "result": "pass",
+      "status": "PASS_OVER:HOUSE",
+      "suspension": null,
+      "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-09T20:03:22-05:00",
+      "action_code": "H38310",
+      "references": [],
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -78,6 +139,7 @@
   "committees": [
     {
       "activity": [
+        "Reported By",
         "Markup By",
         "Referred To"
       ],
@@ -104,6 +166,8 @@
     "active_at": "2026-09-17",
     "awaiting_signature": false,
     "enacted": false,
+    "house_passage_result": "pass",
+    "house_passage_result_at": "2026-12-09T20:03:19-05:00",
     "vetoed": false
   },
   "introduced_at": "2026-05-07",
@@ -127,9 +191,14 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "REPORTED",
-  "status_at": "2026-11-18",
+  "status": "PASS_OVER:HOUSE",
+  "status_at": "2026-12-09T20:03:19-05:00",
   "subjects": [
+    "Alaska",
+    "Alaska Natives and Hawaiians",
+    "Geography and mapping",
+    "Land transfers",
+    "Land use and conservation",
     "Native Americans"
   ],
   "subjects_top_term": "Native Americans",
@@ -141,11 +210,25 @@
   },
   "titles": [
     {
-      "as": null,
+      "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
       "title": "Geese House Site Conveyance Act",
-      "type": "display"
+      "type": "short"
+    },
+    {
+      "as": "reported to house",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Geese House Site Conveyance Act",
+      "type": "short"
+    },
+    {
+      "as": "passed house",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Geese House Site Conveyance Act",
+      "type": "short"
     },
     {
       "as": "introduced",
@@ -155,13 +238,20 @@
       "type": "official"
     },
     {
-      "as": "introduced",
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "To provide for certain conveyances under the Alaska Native Claims Settlement Act, and for other purposes.",
+      "type": "official"
+    },
+    {
+      "as": null,
       "is_for_portion": false,
       "textVersionCode": null,
       "title": "Geese House Site Conveyance Act",
-      "type": "short"
+      "type": "display"
     }
   ],
-  "updated_at": "2026-12-04T14:40:16Z",
+  "updated_at": "2026-12-11T03:23:26Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8674.xml"
 }

@@ -1,4 +1,4 @@
-<bill session="119" type="s" number="5710" updated="2026-11-17T06:23:36Z">
+<bill session="119" type="s" number="5710" updated="2026-12-08T13:23:39Z">
   <state datetime="2026-11-10">REFERRED</state>
   <status>
     <introduced datetime="2026-11-10"/>
@@ -28,7 +28,11 @@
   <committees>
     <committee code="SSHR" name="Senate Health, Education, Labor, and Pensions" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
-  <subjects/>
+  <relatedbills>
+    <bill session="118" type="s" number="4041" relation="cross-congress related"/>
+  </relatedbills>
+  <subjects>
+    <term name="Education"/>
+  </subjects>
   <amendments/>
 </bill>

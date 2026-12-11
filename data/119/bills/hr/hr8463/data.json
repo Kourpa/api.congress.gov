@@ -160,6 +160,47 @@
       "type": "vote",
       "vote_type": "vote2",
       "where": "s"
+    },
+    {
+      "acted_at": "2026-12-09",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T13:47:34-05:00",
+      "action_code": "H40140",
+      "references": [],
+      "text": "Mrs. Luna moved that the House suspend the rules and agree to the Senate amendment.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T13:47:55-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with 40 minutes of debate on the motion to suspend the rules and agree to the Senate amendment to H.R. 8463.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T13:55:57-05:00",
+      "action_code": "H41610",
+      "how": "by voice vote",
+      "references": [],
+      "result": "pass",
+      "status": "PASSED:BILL",
+      "suspension": null,
+      "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+      "type": "vote",
+      "vote_type": "pingpong",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-09T13:55:58-05:00",
+      "action_code": "H41931",
+      "references": [],
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
     }
   ],
   "amendments": [
@@ -235,7 +276,7 @@
     "awaiting_signature": false,
     "enacted": false,
     "house_passage_result": "pass",
-    "house_passage_result_at": "2026-06-08T14:39:08-04:00",
+    "house_passage_result_at": "2026-12-09T13:55:57-05:00",
     "senate_passage_result": "pass",
     "senate_passage_result_at": "2026-12-03",
     "vetoed": false
@@ -244,7 +285,14 @@
   "number": "8463",
   "official_title": "To establish governmentwide requirements for pre-payment fraud prevention actions, to provide the U.S. Treasury appropriate data resources, to facilitate participation in governmentwide anti-fraud data sharing, and for other purposes.",
   "popular_title": null,
-  "related_bills": [],
+  "related_bills": [
+    {
+      "bill_id": "s5820-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    }
+  ],
   "short_title": "Pre-Payment Fraud Prevention and Treasury Data Access Act",
   "sponsor": {
     "bioguide_id": "C001108",
@@ -254,8 +302,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "PASS_BACK:SENATE",
-  "status_at": "2026-12-03",
+  "status": "PASSED:BILL",
+  "status_at": "2026-12-09T13:55:57-05:00",
   "subjects": [
     "Administrative law and regulatory procedures",
     "Congressional oversight",
@@ -273,10 +321,10 @@
   ],
   "subjects_top_term": "Government operations and politics",
   "summary": {
-    "as": "Introduced in House",
-    "asOf": "2026-04-23",
-    "date": "2026-06-05T16:04:09Z",
-    "text": "Pre-Payment Fraud Prevention and Treasury Data Access Act\n\nThis bill expands efforts to identify, prevent, and recover improper payments of federal funds (e.g., overpayments, underpayments, payments to ineligible recipients).\n\nSpecifically, the Department of the Treasury must establish certain requirements that agencies must meet before directing Treasury to make a payment of federal funds. These pre-payment requirements must include verification of payee information, payment details, and fund availability. Further, agencies must, to the extent practicable, verify the accuracy of payee bank account information before directing Treasury to make a payment.\n\nThe bill also expands the Do Not Pay system, which provides agencies with access to centralized data for the purpose of verifying payee eligibility, and provides statutory authority for Treasury\u2019s role as administrator of the system. The bill requires specified data assets to be added to the system and authorizes Treasury to (1) designate additional data assets for inclusion, and (2) access certain taxpayer and Social Security information for the system. The bill specifies that information obtained through the system may only be used to prevent and recover improper payments and establishes penalties for the unlawful disclosure of such information.\n\nThe bill explicitly requires executive agencies and state and local governments administering federally funded programs to screen payees against all appropriate Do Not Pay data assets and risk tools before making an award or directing a payment.\n\nFinally, the bill establishes post-award reporting requirements for certain first-time fund recipients under federal programs for awards of\u00a0$50,000 or more."
+    "as": "Passed Senate",
+    "asOf": "2026-12-04",
+    "date": "2026-12-07T22:56:34Z",
+    "text": "Pre-Payment Fraud Prevention and Treasury Data Access Act\n\nThis bill expands the Do Not Pay system and related efforts to identify, prevent, and recover improper payments of federal funds (e.g., overpayments, underpayments, and payments to ineligible recipients). The bill also establishes security protections related to the use of federal payment systems.\n\nSpecifically, the Department of the Treasury must require agencies to take certain actions\u00a0before directing Treasury to make a payment of federal funds, such as verification of payee information and fund availability. (A March 2025 executive order directs Treasury to establish similar pre-payment requirements for agencies.)\n\nThe bill also explicitly requires agencies to screen payees in the Do Not Pay system, which is administered by Treasury and provides agencies with centralized data for the purpose of verifying payee eligibility. Further, the bill grants Treasury access to specified data assets for use in the system and authorizes Treasury to add other data assets, provided the agency or entity responsible for an asset consents to its inclusion in the system.\n\nThe bill also imposes various limits on access to and use of system data. For example, the bill specifies that information obtained through the Do Not Pay system may only be used to prevent and recover improper payments\u00a0and establishes penalties for the unlawful disclosure of such information, including a fine of up to $250,000. Further, only individuals designated by Treasury\u2019s Bureau of the Fiscal Service may access federal payment systems. These individuals must complete training and individualized security screenings.\u00a0"
   },
   "titles": [
     {
@@ -329,6 +377,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-05T12:08:28Z",
+  "updated_at": "2026-12-10T11:56:35Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8463.xml"
 }

@@ -1,13 +1,15 @@
-<bill session="119" type="s" number="5691" updated="2026-11-17T19:13:18Z">
-  <state datetime="2026-11-09">REFERRED</state>
+<bill session="119" type="s" number="5691" updated="2026-12-10T12:45:04Z">
+  <state datetime="2026-12-08">PASS_OVER:SENATE</state>
   <status>
-    <introduced datetime="2026-11-09"/>
+    <unknown datetime="2026-12-08"/>
   </status>
   <introduced datetime="2026-11-09"/>
   <titles>
     <title type="display">Memorializing Peace Corps Service Act</title>
-    <title type="short" as="introduced">Memorializing Peace Corps Service Act</title>
     <title type="official" as="introduced">A bill to authorize certain death-related commemorative uses of the Peace Corps seal, emblem, logo, and name.</title>
+    <title type="official" as="amended by senate">A bill to authorize certain death-related commemorative uses of the Peace Corps logo and name.</title>
+    <title type="short" as="introduced">Memorializing Peace Corps Service Act</title>
+    <title type="short" as="passed senate">Memorializing Peace Corps Service Act</title>
   </titles>
   <sponsor bioguide_id="S001203"/>
   <cosponsors>
@@ -20,13 +22,36 @@
     <action datetime="2026-11-09" state="REFERRED">
       <text>Read twice and referred to the Committee on Foreign Relations.</text>
     </action>
+    <action datetime="2026-12-08">
+      <text>Senate Committee on Foreign Relations discharged by Unanimous Consent.</text>
+    </action>
+    <action datetime="2026-12-08">
+      <text>Measure laid before Senate by unanimous consent.</text>
+      <reference ref="CR S6055" label="consideration"/>
+    </action>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-08" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.</text>
+      <reference ref="CR S6055" label="text of amendment in the nature of a substitute"/>
+    </vote>
+    <action datetime="2026-12-09">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
+    <action datetime="2026-12-09T10:00:59-05:00">
+      <text>Received in the House.</text>
+    </action>
+    <action datetime="2026-12-09T10:45:33-05:00">
+      <text>Held at the desk.</text>
+    </action>
   </actions>
   <committees>
-    <committee code="SSFR" name="Senate Foreign Relations" subcommittee="" activity="Referred To"/>
+    <committee code="SSFR" name="Senate Foreign Relations" subcommittee="" activity="Discharged From, Referred To"/>
   </committees>
   <relatedbills/>
   <subjects>
     <term name="International affairs"/>
   </subjects>
-  <amendments/>
+  <amendments>
+    <amendment number="s7048"/>
+    <amendment number="s7047"/>
+  </amendments>
 </bill>

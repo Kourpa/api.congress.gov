@@ -1,13 +1,15 @@
-<bill session="119" type="h" number="9489" updated="2026-12-04T17:49:51Z">
-  <state datetime="2026-06-25">REFERRED</state>
+<bill session="119" type="h" number="9489" updated="2026-12-10T11:56:33Z">
+  <state datetime="2026-12-08T17:58:12-05:00">PASS_OVER:HOUSE</state>
   <status>
-    <introduced datetime="2026-06-25"/>
+    <unknown datetime="2026-12-08T17:58:12-05:00"/>
   </status>
   <introduced datetime="2026-06-25"/>
   <titles>
-    <title type="display">GRACE for Military Survivors Act</title>
     <title type="short" as="introduced">GRACE for Military Survivors Act</title>
+    <title type="short" as="passed house">GRACE for Military Survivors Act</title>
     <title type="official" as="introduced">To amend the Internal Revenue Code of 1986 to extend the time period for the contribution of military death benefits to Roth IRAs and Coverdell education savings accounts.</title>
+    <title type="official">To amend the Internal Revenue Code of 1986 to extend the time period for the contribution of military death benefits to Roth IRAs and Coverdell education savings accounts.</title>
+    <title type="display">GRACE for Military Survivors Act</title>
   </titles>
   <sponsor bioguide_id="T000460"/>
   <cosponsors>
@@ -127,6 +129,26 @@
     </action>
     <action datetime="2026-06-25" state="REFERRED">
       <text>Referred to the House Committee on Ways and Means.</text>
+    </action>
+    <action datetime="2026-12-08T17:47:23-05:00">
+      <text>Mr. Smith (MO) moved to suspend the rules and pass the bill, as amended.</text>
+    </action>
+    <action datetime="2026-12-08T17:47:38-05:00">
+      <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H6591-6593" label="consideration"/>
+    </action>
+    <action datetime="2026-12-08T17:47:40-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 9489.</text>
+    </action>
+    <vote how="by voice vote" type="vote" datetime="2026-12-08T17:58:12-05:00" where="h" result="pass" state="PASS_OVER:HOUSE">
+      <text>On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.</text>
+      <reference ref="CR H6591-6592" label="text"/>
+    </vote>
+    <action datetime="2026-12-08T17:58:16-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
+    <action datetime="2026-12-09">
+      <text>Received in the Senate.</text>
     </action>
   </actions>
   <committees>

@@ -37,6 +37,62 @@
       "references": [],
       "text": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on House Administration, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-09T14:36:22-05:00",
+      "action_code": "H30300",
+      "references": [],
+      "text": "Mr. Steil moved to suspend the rules and pass the bill.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T14:36:33-05:00",
+      "action_code": "H30000",
+      "references": [],
+      "text": "Considered under suspension of the rules.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T14:36:34-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 11235.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T15:20:11-05:00",
+      "action_code": "H37220",
+      "references": [],
+      "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T17:42:57-05:00",
+      "action_code": "H30000",
+      "references": [],
+      "text": "Considered as unfinished business.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T17:49:49-05:00",
+      "action_code": "H37300",
+      "how": "roll",
+      "references": [],
+      "result": "pass",
+      "roll": "346",
+      "status": "PASS_OVER:HOUSE",
+      "suspension": true,
+      "text": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 296 - 126 (Roll no. 346).",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-09T17:49:50-05:00",
+      "action_code": "H38310",
+      "references": [],
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -82,9 +138,12 @@
   ],
   "enacted_as": null,
   "history": {
-    "active": false,
+    "active": true,
+    "active_at": "2026-12-09T14:36:22-05:00",
     "awaiting_signature": false,
     "enacted": false,
+    "house_passage_result": "pass",
+    "house_passage_result_at": "2026-12-09T17:49:49-05:00",
     "vetoed": false
   },
   "introduced_at": "2026-12-04",
@@ -101,11 +160,27 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "REFERRED",
-  "status_at": "2026-12-04",
-  "subjects": [],
-  "subjects_top_term": null,
-  "summary": null,
+  "status": "PASS_OVER:HOUSE",
+  "status_at": "2026-12-09T17:49:49-05:00",
+  "subjects": [
+    "Congress",
+    "Family relationships",
+    "Financial services and investments",
+    "Government ethics and transparency, public corruption",
+    "Government information and archives",
+    "Judges",
+    "Members of Congress",
+    "Presidents and presidential powers, Vice Presidents",
+    "Securities",
+    "Supreme Court"
+  ],
+  "subjects_top_term": "Congress",
+  "summary": {
+    "as": "Introduced in House",
+    "asOf": "2026-12-04",
+    "date": "2026-12-10T15:12:40Z",
+    "text": "Stop Insider Trading Act\n\nThis bill generally prohibits the President, Vice President, Members of Congress, Supreme Court Justices,\u00a0their spouses, and their dependent children from purchasing stocks and requires public notice before these individuals may sell stocks.\n\nSpecifically, covered individuals may not purchase a security issued by a publicly traded company or a comparable economic interest. Some investments are exempt, including (1) interest in a widely held investment fund and certain investments held in a trust, and (2) automatic reinvestment of dividends into the same stock or interest.\n\nCovered spouses and dependents may trade covered investments if (1)\u00a0the trade is performed as part of\u00a0the individual's primary occupation, or (2) the investment is\u00a0a part of employment compensation or related to fiduciary or occupational obligations.\n\nBetween 7 and 14 days before an official or their\u00a0spouse or dependent sells a covered investment, the official must file notice of the intent to sell with a designated office (e.g., Secretary of the Senate) for publication online. If the individual decides not to sell the covered investment, the notice must be withdrawn.\n\nViolations incur a fee and, in the case of a purchase, a requirement to sell the covered investment. The fee must equal the sum of (1) the greater of $2,000 or 10% of the transaction value, and (2) any net gain realized from the transaction during\u00a0the period the individual was a covered individual. The fee may not be paid using campaign donations or official funds (e.g., congressional allowances)."
+  },
   "titles": [
     {
       "as": null,
@@ -129,6 +204,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-05T09:23:27Z",
+  "updated_at": "2026-12-10T21:07:29Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11235.xml"
 }

@@ -38,6 +38,64 @@
       "status": "REPORTED",
       "text": "Ordered to be Reported by Voice Vote.",
       "type": "ordered-reported"
+    },
+    {
+      "acted_at": "2026-12-08T14:36:29-05:00",
+      "action_code": "H30300",
+      "references": [],
+      "text": "Mr. Sessions moved to suspend the rules and pass the bill.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-08T14:36:40-05:00",
+      "action_code": "H30000",
+      "references": [
+        {
+          "reference": "CR H6561-6562",
+          "type": "consideration"
+        }
+      ],
+      "text": "Considered under suspension of the rules.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-08T14:36:43-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 8359.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-08T14:41:01-05:00",
+      "action_code": "H37300",
+      "how": "by voice vote",
+      "references": [
+        {
+          "reference": "CR H6561",
+          "type": "text"
+        }
+      ],
+      "result": "pass",
+      "status": "PASS_OVER:HOUSE",
+      "suspension": null,
+      "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-08T14:41:06-05:00",
+      "action_code": "H38310",
+      "references": [],
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09",
+      "action_code": "",
+      "references": [],
+      "text": "Received in the Senate.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -134,6 +192,8 @@
     "active_at": "2026-07-22",
     "awaiting_signature": false,
     "enacted": false,
+    "house_passage_result": "pass",
+    "house_passage_result_at": "2026-12-08T14:41:01-05:00",
     "vetoed": false
   },
   "introduced_at": "2026-04-16",
@@ -150,8 +210,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "REPORTED",
-  "status_at": "2026-07-22",
+  "status": "PASS_OVER:HOUSE",
+  "status_at": "2026-12-08T14:41:01-05:00",
   "subjects": [
     "Congressional tributes",
     "Government buildings, facilities, and property",
@@ -180,8 +240,15 @@
       "textVersionCode": null,
       "title": "To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.",
       "type": "official"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.",
+      "type": "official"
     }
   ],
-  "updated_at": "2026-12-03T17:35:30Z",
+  "updated_at": "2026-12-10T11:56:35Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8359.xml"
 }

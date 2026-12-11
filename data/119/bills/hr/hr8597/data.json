@@ -58,6 +58,74 @@
       "status": "REPORTED",
       "text": "Ordered to be Reported (Amended) by Voice Vote.",
       "type": "ordered-reported"
+    },
+    {
+      "acted_at": "2026-12-08",
+      "action_code": "H12200",
+      "committees": [
+        "HSPW"
+      ],
+      "references": [],
+      "text": "Reported (Amended) by the Committee on Transportation and Infrastructure. H. Rept. 119-907.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-08",
+      "action_code": "H12410",
+      "calendar": "Union",
+      "number": "795",
+      "references": [],
+      "text": "Placed on the Union Calendar, Calendar No. 795.",
+      "type": "calendar",
+      "under": null
+    },
+    {
+      "acted_at": "2026-12-09T18:40:16-05:00",
+      "action_code": "H30300",
+      "references": [],
+      "text": "Mr. Graves moved to suspend the rules and pass the bill, as amended.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T18:40:48-05:00",
+      "action_code": "H30000",
+      "references": [],
+      "text": "Considered under suspension of the rules.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T18:40:50-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 8597.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T18:53:11-05:00",
+      "action_code": "H37300",
+      "how": "by voice vote",
+      "references": [],
+      "result": "pass",
+      "status": "PASS_OVER:HOUSE",
+      "suspension": null,
+      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-09T18:53:16-05:00",
+      "action_code": "H38310",
+      "references": [],
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T18:53:19-05:00",
+      "action_code": "H38800",
+      "references": [],
+      "text": "The title of the measure was amended. Agreed to without objection.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -68,6 +136,7 @@
   "committees": [
     {
       "activity": [
+        "Reported By",
         "Markup By",
         "Referred To"
       ],
@@ -124,11 +193,13 @@
     "active_at": "2026-09-15",
     "awaiting_signature": false,
     "enacted": false,
+    "house_passage_result": "pass",
+    "house_passage_result_at": "2026-12-09T18:53:11-05:00",
     "vetoed": false
   },
   "introduced_at": "2026-04-30",
   "number": "8597",
-  "official_title": "To require the Administrator of the Federal Aviation Administration to acquire and install certified airborne position reference tools at air traffic control towers, and for other purposes.",
+  "official_title": "To require the Administrator of the Federal Aviation Administration to acquire and install approved airborne position reference tools at certain air traffic control towers, and for other purposes.",
   "popular_title": null,
   "related_bills": [
     {
@@ -147,8 +218,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "REPORTED",
-  "status_at": "2026-09-15",
+  "status": "PASS_OVER:HOUSE",
+  "status_at": "2026-12-09T18:53:11-05:00",
   "subjects": [
     "Aviation and airports",
     "Computers and information technology",
@@ -169,11 +240,25 @@
   },
   "titles": [
     {
-      "as": null,
+      "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
       "title": "Air Traffic Situational Awareness Enhancement Act",
-      "type": "display"
+      "type": "short"
+    },
+    {
+      "as": "reported to house",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Air Traffic Situational Awareness Enhancement Act",
+      "type": "short"
+    },
+    {
+      "as": "passed house",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Air Traffic Situational Awareness Enhancement Act",
+      "type": "short"
     },
     {
       "as": "introduced",
@@ -183,13 +268,27 @@
       "type": "official"
     },
     {
-      "as": "introduced",
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "To require the Administrator of the Federal Aviation Administration to acquire and install approved airborne position reference tools at certain air traffic control towers, and for other purposes.",
+      "type": "official"
+    },
+    {
+      "as": "amended by house",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "To require the Administrator of the Federal Aviation Administration to acquire and install approved airborne position reference tools at certain air traffic control towers, and for other purposes.",
+      "type": "official"
+    },
+    {
+      "as": null,
       "is_for_portion": false,
       "textVersionCode": null,
       "title": "Air Traffic Situational Awareness Enhancement Act",
-      "type": "short"
+      "type": "display"
     }
   ],
-  "updated_at": "2026-12-06T00:06:22Z",
+  "updated_at": "2026-12-11T03:23:26Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8597.xml"
 }

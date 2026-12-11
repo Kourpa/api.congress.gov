@@ -1,13 +1,14 @@
-<bill session="119" type="s" number="572" updated="2026-07-16T21:15:09Z">
-  <state datetime="2025-07-30">REPORTED</state>
+<bill session="119" type="s" number="572" updated="2026-12-09T12:27:57Z">
+  <state datetime="2026-12-07">PASS_OVER:SENATE</state>
   <status>
-    <unknown datetime="2025-07-30"/>
+    <unknown datetime="2026-12-07"/>
   </status>
   <introduced datetime="2025-02-13"/>
   <titles>
+    <title type="display">Shadow Wolves Improvement Act</title>
     <title type="short" as="introduced">Shadow Wolves Improvement Act</title>
     <title type="short" as="reported to senate">Shadow Wolves Improvement Act</title>
-    <title type="display">Shadow Wolves Improvement Act</title>
+    <title type="short" as="passed senate">Shadow Wolves Improvement Act</title>
     <title type="official" as="introduced">A bill to enhance the effectiveness of the Shadow Wolves Program, and for other purposes.</title>
   </titles>
   <sponsor bioguide_id="G000574"/>
@@ -32,6 +33,26 @@
     <calendar datetime="2025-11-03" calendar="Senate Legislative" under="General Orders" number="251">
       <text>Placed on Senate Legislative Calendar under General Orders. Calendar No. 251.</text>
     </calendar>
+    <action datetime="2026-12-07">
+      <text>Measure laid before Senate by unanimous consent.</text>
+      <reference ref="CR S6025-6027" label="consideration"/>
+    </action>
+    <action datetime="2026-12-07">
+      <text>The committee substitute withdrawn by Unanimous Consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-07" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate with an amendment by Unanimous Consent.</text>
+      <reference ref="CR S6026-6027" label="text of amendment in the nature of a substitute"/>
+    </vote>
+    <action datetime="2026-12-08">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
+    <action datetime="2026-12-08T14:06:42-05:00">
+      <text>Received in the House.</text>
+    </action>
+    <action datetime="2026-12-08T14:18:29-05:00">
+      <text>Held at the desk.</text>
+    </action>
   </actions>
   <committees>
     <committee code="SSGA" name="Senate Homeland Security and Governmental Affairs" subcommittee="" activity="Reported By, Markup By, Referred To"/>
@@ -51,7 +72,9 @@
     <term name="Law enforcement officers"/>
     <term name="Smuggling and trafficking"/>
   </subjects>
-  <amendments/>
+  <amendments>
+    <amendment number="s7045"/>
+  </amendments>
   <summary date="2026-07-16T21:14:10Z" status="Reported to Senate">Shadow Wolves Improvement Act
 
 This bill allows for the revision of the federal employment classification of the Shadow Wolves, a tactical patrol unit in Homeland Security Investigations&#160;currently operating on the lands of the Tohono O'odham Nation in Arizona on the U.S.-Mexico border, and establishes other requirements related to the expansion of the Shadow Wolves program.

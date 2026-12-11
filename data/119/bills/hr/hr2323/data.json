@@ -75,6 +75,26 @@
       "status": "REPORTED",
       "text": "Ordered to be Reported by Unanimous Consent.",
       "type": "ordered-reported"
+    },
+    {
+      "acted_at": "2026-12-08",
+      "action_code": "H12200",
+      "committees": [
+        "HSII"
+      ],
+      "references": [],
+      "text": "Reported by the Committee on Natural Resources. H. Rept. 119-909.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-08",
+      "action_code": "H12410",
+      "calendar": "Union",
+      "number": "797",
+      "references": [],
+      "text": "Placed on the Union Calendar, Calendar No. 797.",
+      "type": "calendar",
+      "under": null
     }
   ],
   "amendments": [],
@@ -85,6 +105,7 @@
   "committees": [
     {
       "activity": [
+        "Reported By",
         "Markup By",
         "Referred To"
       ],
@@ -214,6 +235,12 @@
       "identified_by": "CRS",
       "reason": "identical",
       "type": "bill"
+    },
+    {
+      "bill_id": "s1059-118",
+      "identified_by": "CRS",
+      "reason": "cross-congress related",
+      "type": "bill"
     }
   ],
   "short_title": "Big Bend National Park Boundary Adjustment Act",
@@ -238,6 +265,20 @@
   "summary": null,
   "titles": [
     {
+      "as": "introduced",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Big Bend National Park Boundary Adjustment Act",
+      "type": "short"
+    },
+    {
+      "as": "reported to house",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Big Bend National Park Boundary Adjustment Act",
+      "type": "short"
+    },
+    {
       "as": null,
       "is_for_portion": false,
       "textVersionCode": null,
@@ -248,17 +289,10 @@
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
-      "title": "Big Bend National Park Boundary Adjustment Act",
-      "type": "short"
-    },
-    {
-      "as": "introduced",
-      "is_for_portion": false,
-      "textVersionCode": null,
       "title": "To adjust the boundary of Big Bend National Park in the State of Texas, and for other purposes.",
       "type": "official"
     }
   ],
-  "updated_at": "2026-11-20T09:07:57Z",
+  "updated_at": "2026-12-10T19:54:17Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2323.xml"
 }

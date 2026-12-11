@@ -1,13 +1,15 @@
-<bill session="119" type="h" number="10443" updated="2026-12-07T16:24:44Z">
-  <state datetime="2026-09-16">REFERRED</state>
+<bill session="119" type="h" number="10443" updated="2026-12-10T11:56:33Z">
+  <state datetime="2026-12-08T15:39:20-05:00">PASS_OVER:HOUSE</state>
   <status>
-    <introduced datetime="2026-09-16"/>
+    <unknown datetime="2026-12-08T15:39:20-05:00"/>
   </status>
   <introduced datetime="2026-09-16"/>
   <titles>
-    <title type="display">American Procurement Improvement Act of 2026</title>
     <title type="short" as="introduced">American Procurement Improvement Act of 2026</title>
+    <title type="short" as="passed house">American Procurement Improvement Act of 2026</title>
     <title type="official" as="introduced">To amend title 41, United States Code, to build upon and strengthen the Committee for Purchase From People Who Are Blind or Severely Disabled to ensure it continues as an essential procurement and employment program, and for other purposes.</title>
+    <title type="official">To amend title 41, United States Code, to build upon and strengthen the Committee for Purchase From People Who Are Blind or Severely Disabled to ensure it continues as an essential procurement and employment program, and for other purposes.</title>
+    <title type="display">American Procurement Improvement Act of 2026</title>
   </titles>
   <sponsor bioguide_id="H000874"/>
   <cosponsors>
@@ -33,8 +35,29 @@
     <action datetime="2026-09-16">
       <text>Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text>
     </action>
+    <action datetime="2026-12-08T15:13:12-05:00">
+      <text>Mr. Sessions moved to suspend the rules and pass the bill.</text>
+    </action>
+    <action datetime="2026-12-08T15:13:40-05:00">
+      <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H6566-6572" label="consideration"/>
+    </action>
+    <action datetime="2026-12-08T15:13:41-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 10443.</text>
+    </action>
+    <vote how="by voice vote" type="vote" datetime="2026-12-08T15:39:20-05:00" where="h" result="pass" state="PASS_OVER:HOUSE">
+      <text>On motion to suspend the rules and pass the bill Agreed to by voice vote.</text>
+      <reference ref="CR H6567-6569" label="text"/>
+    </vote>
+    <action datetime="2026-12-08T15:39:23-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
+    <action datetime="2026-12-09">
+      <text>Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.</text>
+    </action>
   </actions>
   <committees>
+    <committee code="SSGA" name="Senate Homeland Security and Governmental Affairs" subcommittee="" activity="Referred To"/>
     <committee code="HSAS" name="House Armed Services" subcommittee="" activity="Referred To"/>
     <committee code="HSGO" name="House Oversight and Government Reform" subcommittee="" activity="Referred To"/>
   </committees>

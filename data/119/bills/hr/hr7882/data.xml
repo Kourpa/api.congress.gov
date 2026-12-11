@@ -1,12 +1,13 @@
-<bill session="119" type="h" number="7882" updated="2026-12-04T13:06:20Z">
-  <state datetime="2026-06-10">REPORTED</state>
+<bill session="119" type="h" number="7882" updated="2026-12-11T03:23:27Z">
+  <state datetime="2026-12-09T20:25:10-05:00">PASS_OVER:HOUSE</state>
   <status>
-    <unknown datetime="2026-06-10"/>
+    <unknown datetime="2026-12-09T20:25:10-05:00"/>
   </status>
   <introduced datetime="2026-03-09"/>
   <titles>
-    <title type="official" as="introduced">To provide for the leasing of certain deposits of minerals located within the City of Carlsbad, New Mexico.</title>
     <title type="display">To provide for the leasing of certain deposits of minerals located within the City of Carlsbad, New Mexico.</title>
+    <title type="official" as="introduced">To provide for the leasing of certain deposits of minerals located within the City of Carlsbad, New Mexico.</title>
+    <title type="official">To provide for the leasing of certain deposits of minerals located within the City of Carlsbad, New Mexico.</title>
   </titles>
   <sponsor bioguide_id="S001212"/>
   <cosponsors>
@@ -35,9 +36,30 @@
     <action datetime="2026-06-10" state="REPORTED">
       <text>Ordered to be Reported in the Nature of a Substitute (Amended) by Unanimous Consent.</text>
     </action>
+    <action datetime="2026-12-08">
+      <text>Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-916.</text>
+    </action>
+    <calendar datetime="2026-12-08" calendar="Union" number="804">
+      <text>Placed on the Union Calendar, Calendar No. 804.</text>
+    </calendar>
+    <action datetime="2026-12-09T20:16:58-05:00">
+      <text>Mr. Westerman moved to suspend the rules and pass the bill, as amended.</text>
+    </action>
+    <action datetime="2026-12-09T20:17:09-05:00">
+      <text>Considered under suspension of the rules.</text>
+    </action>
+    <action datetime="2026-12-09T20:17:11-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 7882.</text>
+    </action>
+    <vote how="by voice vote" type="vote" datetime="2026-12-09T20:25:10-05:00" where="h" result="pass" state="PASS_OVER:HOUSE">
+      <text>On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.</text>
+    </vote>
+    <action datetime="2026-12-09T20:25:13-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
   </actions>
   <committees>
-    <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Markup By, Referred To"/>
+    <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Reported By, Markup By, Referred To"/>
     <committee code="HSII06" name="House Natural Resources" subcommittee="Energy and Mineral Resources" activity="Discharged, Hearings By (Subcommittee), Referral"/>
   </committees>
   <relatedbills/>

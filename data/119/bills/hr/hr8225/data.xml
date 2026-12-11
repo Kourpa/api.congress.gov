@@ -1,12 +1,13 @@
-<bill session="119" type="h" number="8225" updated="2026-09-24T21:38:23Z">
-  <state datetime="2026-04-29">REPORTED</state>
+<bill session="119" type="h" number="8225" updated="2026-12-10T11:56:35Z">
+  <state datetime="2026-12-08T14:15:36-05:00">PASS_OVER:HOUSE</state>
   <status>
-    <unknown datetime="2026-04-29"/>
+    <unknown datetime="2026-12-08T14:15:36-05:00"/>
   </status>
   <introduced datetime="2026-04-09"/>
   <titles>
     <title type="display">To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the "Sorensen-Estrada Post Office".</title>
     <title type="official" as="introduced">To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the "Sorensen-Estrada Post Office".</title>
+    <title type="official">To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the "Sorensen-Estrada Post Office".</title>
   </titles>
   <sponsor bioguide_id="M001213"/>
   <cosponsors>
@@ -26,6 +27,26 @@
     </action>
     <action datetime="2026-04-29" state="REPORTED">
       <text>Ordered to be Reported by Voice Vote.</text>
+    </action>
+    <action datetime="2026-12-08T14:10:37-05:00">
+      <text>Mr. Sessions moved to suspend the rules and pass the bill.</text>
+    </action>
+    <action datetime="2026-12-08T14:10:48-05:00">
+      <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H6558-6559" label="consideration"/>
+    </action>
+    <action datetime="2026-12-08T14:10:49-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 8225.</text>
+    </action>
+    <vote how="by voice vote" type="vote" datetime="2026-12-08T14:15:36-05:00" where="h" result="pass" state="PASS_OVER:HOUSE">
+      <text>On motion to suspend the rules and pass the bill Agreed to by voice vote.</text>
+      <reference ref="CR H6558" label="text"/>
+    </vote>
+    <action datetime="2026-12-08T14:15:40-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
+    <action datetime="2026-12-09">
+      <text>Received in the Senate.</text>
     </action>
   </actions>
   <committees>

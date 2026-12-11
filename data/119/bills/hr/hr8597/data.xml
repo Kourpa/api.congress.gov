@@ -1,13 +1,17 @@
-<bill session="119" type="h" number="8597" updated="2026-12-06T00:06:22Z">
-  <state datetime="2026-09-15">REPORTED</state>
+<bill session="119" type="h" number="8597" updated="2026-12-11T03:23:26Z">
+  <state datetime="2026-12-09T18:53:11-05:00">PASS_OVER:HOUSE</state>
   <status>
-    <unknown datetime="2026-09-15"/>
+    <unknown datetime="2026-12-09T18:53:11-05:00"/>
   </status>
   <introduced datetime="2026-04-30"/>
   <titles>
-    <title type="display">Air Traffic Situational Awareness Enhancement Act</title>
-    <title type="official" as="introduced">To require the Administrator of the Federal Aviation Administration to acquire and install certified airborne position reference tools at air traffic control towers, and for other purposes.</title>
     <title type="short" as="introduced">Air Traffic Situational Awareness Enhancement Act</title>
+    <title type="short" as="reported to house">Air Traffic Situational Awareness Enhancement Act</title>
+    <title type="short" as="passed house">Air Traffic Situational Awareness Enhancement Act</title>
+    <title type="official" as="introduced">To require the Administrator of the Federal Aviation Administration to acquire and install certified airborne position reference tools at air traffic control towers, and for other purposes.</title>
+    <title type="official">To require the Administrator of the Federal Aviation Administration to acquire and install approved airborne position reference tools at certain air traffic control towers, and for other purposes.</title>
+    <title type="official" as="amended by house">To require the Administrator of the Federal Aviation Administration to acquire and install approved airborne position reference tools at certain air traffic control towers, and for other purposes.</title>
+    <title type="display">Air Traffic Situational Awareness Enhancement Act</title>
   </titles>
   <sponsor bioguide_id="B001323"/>
   <cosponsors>
@@ -34,9 +38,33 @@
     <action datetime="2026-09-15" state="REPORTED">
       <text>Ordered to be Reported (Amended) by Voice Vote.</text>
     </action>
+    <action datetime="2026-12-08">
+      <text>Reported (Amended) by the Committee on Transportation and Infrastructure. H. Rept. 119-907.</text>
+    </action>
+    <calendar datetime="2026-12-08" calendar="Union" number="795">
+      <text>Placed on the Union Calendar, Calendar No. 795.</text>
+    </calendar>
+    <action datetime="2026-12-09T18:40:16-05:00">
+      <text>Mr. Graves moved to suspend the rules and pass the bill, as amended.</text>
+    </action>
+    <action datetime="2026-12-09T18:40:48-05:00">
+      <text>Considered under suspension of the rules.</text>
+    </action>
+    <action datetime="2026-12-09T18:40:50-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 8597.</text>
+    </action>
+    <vote how="by voice vote" type="vote" datetime="2026-12-09T18:53:11-05:00" where="h" result="pass" state="PASS_OVER:HOUSE">
+      <text>On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.</text>
+    </vote>
+    <action datetime="2026-12-09T18:53:16-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
+    <action datetime="2026-12-09T18:53:19-05:00">
+      <text>The title of the measure was amended. Agreed to without objection.</text>
+    </action>
   </actions>
   <committees>
-    <committee code="HSPW" name="House Transportation and Infrastructure" subcommittee="" activity="Markup By, Referred To"/>
+    <committee code="HSPW" name="House Transportation and Infrastructure" subcommittee="" activity="Reported By, Markup By, Referred To"/>
     <committee code="HSPW05" name="House Transportation and Infrastructure" subcommittee="Aviation" activity="Discharged, Referral"/>
   </committees>
   <relatedbills>

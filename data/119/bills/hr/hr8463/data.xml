@@ -1,7 +1,7 @@
-<bill session="119" type="h" number="8463" updated="2026-12-05T12:08:28Z">
-  <state datetime="2026-12-03">PASS_BACK:SENATE</state>
+<bill session="119" type="h" number="8463" updated="2026-12-10T11:56:35Z">
+  <state datetime="2026-12-09T13:55:57-05:00">PASSED:BILL</state>
   <status>
-    <unknown datetime="2026-12-03"/>
+    <unknown datetime="2026-12-09T13:55:57-05:00"/>
   </status>
   <introduced datetime="2026-04-23"/>
   <titles>
@@ -71,12 +71,29 @@
     <vote how="by Unanimous Consent" type="vote2" datetime="2026-12-03" where="s" result="pass" state="PASS_BACK:SENATE">
       <text>Passed Senate with an amendment by Unanimous Consent.</text>
     </vote>
+    <action datetime="2026-12-09">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
+    <action datetime="2026-12-09T13:47:34-05:00">
+      <text>Mrs. Luna moved that the House suspend the rules and agree to the Senate amendment.</text>
+    </action>
+    <action datetime="2026-12-09T13:47:55-05:00">
+      <text>DEBATE - The House proceeded with 40 minutes of debate on the motion to suspend the rules and agree to the Senate amendment to H.R. 8463.</text>
+    </action>
+    <vote how="by voice vote" type="pingpong" datetime="2026-12-09T13:55:57-05:00" where="h" result="pass" state="PASSED:BILL">
+      <text>On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.</text>
+    </vote>
+    <action datetime="2026-12-09T13:55:58-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
   </actions>
   <committees>
     <committee code="HSWM" name="House Ways and Means" subcommittee="" activity="Discharged From, Referred To"/>
     <committee code="HSGO" name="House Oversight and Government Reform" subcommittee="" activity="Reported By, Markup By, Referred To"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="119" type="s" number="5820" relation="unknown"/>
+  </relatedbills>
   <subjects>
     <term name="Government operations and politics"/>
     <term name="Administrative law and regulatory procedures"/>
@@ -95,17 +112,15 @@
   <amendments>
     <amendment number="s7040"/>
   </amendments>
-  <summary date="2026-06-05T16:04:09Z" status="Introduced in House">Pre-Payment Fraud Prevention and Treasury Data Access Act
+  <summary date="2026-12-07T22:56:34Z" status="Passed Senate">Pre-Payment Fraud Prevention and Treasury Data Access Act
 
-This bill expands efforts to identify, prevent, and recover improper payments of federal funds (e.g., overpayments, underpayments, payments to ineligible recipients).
+This bill expands the Do Not Pay system and related efforts to identify, prevent, and recover improper payments of federal funds (e.g., overpayments, underpayments, and payments to ineligible recipients). The bill also establishes security protections related to the use of federal payment systems.
 
-Specifically, the Department of the Treasury must establish certain requirements that agencies must meet before directing Treasury to make a payment of federal funds. These pre-payment requirements must include verification of payee information, payment details, and fund availability. Further, agencies must, to the extent practicable, verify the accuracy of payee bank account information before directing Treasury to make a payment.
+Specifically, the Department of the Treasury must require agencies to take certain actions&#160;before directing Treasury to make a payment of federal funds, such as verification of payee information and fund availability. (A March 2025 executive order directs Treasury to establish similar pre-payment requirements for agencies.)
 
-The bill also expands the Do Not Pay system, which provides agencies with access to centralized data for the purpose of verifying payee eligibility, and provides statutory authority for Treasury&#8217;s role as administrator of the system. The bill requires specified data assets to be added to the system and authorizes Treasury to (1) designate additional data assets for inclusion, and (2) access certain taxpayer and Social Security information for the system. The bill specifies that information obtained through the system may only be used to prevent and recover improper payments and establishes penalties for the unlawful disclosure of such information.
+The bill also explicitly requires agencies to screen payees in the Do Not Pay system, which is administered by Treasury and provides agencies with centralized data for the purpose of verifying payee eligibility. Further, the bill grants Treasury access to specified data assets for use in the system and authorizes Treasury to add other data assets, provided the agency or entity responsible for an asset consents to its inclusion in the system.
 
-The bill explicitly requires executive agencies and state and local governments administering federally funded programs to screen payees against all appropriate Do Not Pay data assets and risk tools before making an award or directing a payment.
-
-Finally, the bill establishes post-award reporting requirements for certain first-time fund recipients under federal programs for awards of&#160;$50,000 or more.</summary>
+The bill also imposes various limits on access to and use of system data. For example, the bill specifies that information obtained through the Do Not Pay system may only be used to prevent and recover improper payments&#160;and establishes penalties for the unlawful disclosure of such information, including a fine of up to $250,000. Further, only individuals designated by Treasury&#8217;s Bureau of the Fiscal Service may access federal payment systems. These individuals must complete training and individualized security screenings.&#160;</summary>
   <committee-reports>
     <report>H. Rept. 119-688</report>
   </committee-reports>

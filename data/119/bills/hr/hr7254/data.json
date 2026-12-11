@@ -88,6 +88,47 @@
       "text": "Placed on the Union Calendar, Calendar No. 752.",
       "type": "calendar",
       "under": null
+    },
+    {
+      "acted_at": "2026-12-09T21:21:07-05:00",
+      "action_code": "H30300",
+      "references": [],
+      "text": "Mr. Westerman moved to suspend the rules and pass the bill, as amended.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T21:21:17-05:00",
+      "action_code": "H30000",
+      "references": [],
+      "text": "Considered under suspension of the rules.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T21:21:19-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 7254.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-09T21:24:30-05:00",
+      "action_code": "H37300",
+      "how": "by voice vote",
+      "references": [],
+      "result": "pass",
+      "status": "PASS_OVER:HOUSE",
+      "suspension": null,
+      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-09T21:24:35-05:00",
+      "action_code": "H38310",
+      "references": [],
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -238,6 +279,8 @@
     "active_at": "2026-07-01",
     "awaiting_signature": false,
     "enacted": false,
+    "house_passage_result": "pass",
+    "house_passage_result_at": "2026-12-09T21:24:30-05:00",
     "vetoed": false
   },
   "introduced_at": "2026-01-27",
@@ -254,8 +297,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "REPORTED",
-  "status_at": "2026-09-15",
+  "status": "PASS_OVER:HOUSE",
+  "status_at": "2026-12-09T21:24:30-05:00",
   "subjects": [
     "California",
     "Congressional oversight",
@@ -272,6 +315,13 @@
   },
   "titles": [
     {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes.",
+      "type": "display"
+    },
+    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -283,9 +333,9 @@
       "is_for_portion": false,
       "textVersionCode": null,
       "title": "To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes.",
-      "type": "display"
+      "type": "official"
     }
   ],
-  "updated_at": "2026-11-12T22:14:42Z",
+  "updated_at": "2026-12-11T03:23:26Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7254.xml"
 }

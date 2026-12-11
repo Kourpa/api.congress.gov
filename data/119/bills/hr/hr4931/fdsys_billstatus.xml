@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>4931</number>
-    <updateDate>2026-10-31T02:42:10Z</updateDate>
-    <updateDateIncludingText>2026-10-31T02:42:10Z</updateDateIncludingText>
+    <updateDate>2026-12-10T11:56:39Z</updateDate>
+    <updateDateIncludingText>2026-12-10T11:56:39Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -84,11 +84,45 @@
     </relatedBills>
     <actions>
       <item>
+        <actionDate>2026-12-09</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Message on Senate action sent to the House.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-07</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6015-6016)</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-07</actionDate>
+        <text>Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.</text>
+        <type>Floor</type>
+        <actionCode>17000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-07</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Measure laid before Senate by unanimous consent. (consideration: CR S6015-6016)</text>
+        <type>Floor</type>
+      </item>
+      <item>
         <actionDate>2026-09-15</actionDate>
         <sourceSystem>
           <name>Senate</name>
         </sourceSystem>
-        <text>Received in the Senate.</text>
+        <text>Received in the Senate, read twice.</text>
         <type>IntroReferral</type>
       </item>
       <item>
@@ -358,6 +392,14 @@
     <title>National Park System Long-Term Lease Investment Act</title>
     <titles>
       <item>
+        <titleType>Short Title(s) from Engrossed Amendment Senate bill text</titleType>
+        <titleTypeCode>250</titleTypeCode>
+        <title>National Park System Long-Term Lease Investment Act</title>
+        <updateDate>2026-12-08T06:23:28Z</updateDate>
+        <billTextVersionName>Engrossed Amendment Senate</billTextVersionName>
+        <billTextVersionCode>EAS</billTextVersionCode>
+      </item>
+      <item>
         <titleType>Short Title(s) as Passed House</titleType>
         <titleTypeCode>104</titleTypeCode>
         <title>National Park System Long-Term Lease Investment Act</title>
@@ -410,7 +452,140 @@
         <billTextVersionCode>IH</billTextVersionCode>
       </item>
     </titles>
+    <amendments>
+      <amendment>
+        <number>7046</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <purpose>In the nature of a substitute.</purpose>
+        <updateDate>2026-12-09T12:08:29Z</updateDate>
+        <latestAction>
+          <actionDate>2026-12-07</actionDate>
+          <text>Amendment SA 7046 agreed to in Senate by Unanimous Consent.</text>
+          <links>
+            <link>
+              <name>SA 7046</name>
+              <url>https://www.congress.gov/amendment/119th-congress/senate-amendment/7046</url>
+            </link>
+          </links>
+        </latestAction>
+        <sponsors>
+          <item>
+            <bioguideId>T000476</bioguideId>
+            <fullName>Sen. Tillis, Thomas [R-NC]</fullName>
+            <firstName>Thomas</firstName>
+            <lastName>Tillis</lastName>
+            <party>R</party>
+            <state>NC</state>
+            <middleName>Roland</middleName>
+          </item>
+        </sponsors>
+        <onBehalfOfSponsor>
+          <item>
+            <bioguideId>T000476</bioguideId>
+            <fullName>Sen. Tillis, Thomas [R-NC]</fullName>
+            <firstName>Thomas</firstName>
+            <lastName>Tillis</lastName>
+            <party>R</party>
+            <state>NC</state>
+            <type>Proposed on behalf of</type>
+          </item>
+        </onBehalfOfSponsor>
+        <proposedDate>2026-12-07T05:00:00Z</proposedDate>
+        <submittedDate>2026-12-07T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>4931</number>
+          <title>National Park System Long-Term Lease Investment Act</title>
+          <updateDateIncludingText>2026-12-10</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>6</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-07</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Amendment SA 7046 agreed to in Senate by Unanimous Consent.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-07</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Amendment SA 7046 proposed by Senator Tillis. (consideration: CR S6015-6016) In the nature of a substitute.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-07</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-07</actionDate>
+              <text>Senate amendment proposed (on the floor): Amendment SA 7046 proposed by Senator Tillis.</text>
+              <type>Floor</type>
+              <actionCode>93000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-07</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-07</actionDate>
+              <text>Senate amendment agreed to: Amendment SA 7046 agreed to in Senate by Unanimous Consent.</text>
+              <type>Floor</type>
+              <actionCode>94000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+      </amendment>
+    </amendments>
     <textVersions>
+      <item>
+        <type>Engrossed Amendment Senate</type>
+        <date>2026-12-07T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr4931eas/xml/BILLS-119hr4931eas.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
+        <type>Received in Senate</type>
+        <date>2026-09-15T04:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr4931rds/xml/BILLS-119hr4931rds.xml</url>
+          </item>
+        </formats>
+      </item>
       <item>
         <type>Engrossed in House</type>
         <date>2026-09-14T04:00:00Z</date>
@@ -440,8 +615,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-09-15</actionDate>
-      <text>Received in the Senate.</text>
+      <actionDate>2026-12-09</actionDate>
+      <text>Message on Senate action sent to the House.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

@@ -1,14 +1,16 @@
-<bill session="119" type="s" number="1051" updated="2026-12-04T16:18:51Z">
-  <state datetime="2025-05-22">PASS_OVER:SENATE</state>
+<bill session="119" type="s" number="1051" updated="2026-12-10T11:58:31Z">
+  <state datetime="2026-12-08T17:14:08-05:00">PASS_BACK:HOUSE</state>
   <status>
-    <unknown datetime="2025-05-22"/>
+    <unknown datetime="2026-12-08T17:14:08-05:00"/>
   </status>
   <introduced datetime="2025-03-13"/>
   <titles>
+    <title type="display">Historic Greenwood District&#8212;Black Wall Street National Monument Establishment Act</title>
     <title type="short" as="introduced">Historic Greenwood District&#8212;Black Wall Street National Monument Establishment Act</title>
     <title type="short" as="passed senate">Historic Greenwood District&#8212;Black Wall Street National Monument Establishment Act</title>
+    <title type="short" as="reported to house">Historic Greenwood District&#8212;Black Wall Street National Monument Establishment Act</title>
     <title type="short">Historic Greenwood District&#8212;Black Wall Street National Monument Establishment Act</title>
-    <title type="display">Historic Greenwood District&#8212;Black Wall Street National Monument Establishment Act</title>
+    <title type="short">Historic Greenwood District&#8212;Black Wall Street National Monument Establishment Act</title>
     <title type="official" as="introduced">A bill to establish the Historic Greenwood District-Black Wall Street National Monument in the State of Oklahoma, and for other purposes.</title>
   </titles>
   <sponsor bioguide_id="L000575"/>
@@ -57,9 +59,35 @@
     <action datetime="2026-11-18">
       <text>Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.</text>
     </action>
+    <action datetime="2026-12-08">
+      <text>Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-923.</text>
+    </action>
+    <calendar datetime="2026-12-08" calendar="Union" number="811">
+      <text>Placed on the Union Calendar, Calendar No. 811.</text>
+    </calendar>
+    <action datetime="2026-12-08T17:08:11-05:00">
+      <text>Mr. Westerman moved to suspend the rules and pass the bill, as amended.</text>
+    </action>
+    <action datetime="2026-12-08T17:08:37-05:00">
+      <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H6585-6587" label="consideration"/>
+    </action>
+    <action datetime="2026-12-08T17:08:38-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on S. 1051.</text>
+    </action>
+    <vote how="by voice vote" type="vote2" datetime="2026-12-08T17:14:08-05:00" where="h" result="pass" state="PASS_BACK:HOUSE">
+      <text>On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.</text>
+      <reference ref="CR H6585-6586" label="text"/>
+    </vote>
+    <action datetime="2026-12-08T17:14:11-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
+    <action datetime="2026-12-09">
+      <text>Message on House action received in Senate and at desk: House amendment to Senate bill.</text>
+    </action>
   </actions>
   <committees>
-    <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Markup By, Referred To"/>
+    <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Reported By, Markup By, Referred To"/>
     <committee code="HSII10" name="House Natural Resources" subcommittee="Federal Lands" activity="Discharged, Hearings By (Subcommittee), Referral"/>
     <committee code="SSEG" name="Senate Energy and Natural Resources" subcommittee="" activity="Discharged From, Referred To"/>
   </committees>

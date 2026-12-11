@@ -1,13 +1,13 @@
-<bill session="119" type="h" number="199" updated="2026-04-21T15:52:43Z">
+<bill session="119" type="h" number="199" updated="2026-12-10T16:47:35Z">
   <state datetime="2025-01-03">REFERRED</state>
   <status>
     <introduced datetime="2025-01-03"/>
   </status>
   <introduced datetime="2025-01-03"/>
   <titles>
-    <title type="display">Implementing DOGE Act</title>
     <title type="short" as="introduced">Implementing Decreases in Overall Government Expenditures Act</title>
     <title type="short" as="introduced">Implementing DOGE Act</title>
+    <title type="display">Implementing DOGE Act</title>
     <title type="official" as="introduced">To provide for across-the-board rescissions of nonsecurity discretionary spending, and for other purposes.</title>
   </titles>
   <sponsor bioguide_id="T000478"/>
@@ -23,7 +23,9 @@
   <committees>
     <committee code="HSAP" name="House Appropriations" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="118" type="h" number="10413" relation="cross-congress related"/>
+  </relatedbills>
   <subjects>
     <term name="Economics and public finance"/>
     <term name="Appropriations"/>

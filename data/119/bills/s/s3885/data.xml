@@ -1,13 +1,14 @@
-<bill session="119" type="s" number="3885" updated="2026-12-04T22:29:23Z">
-  <state datetime="2026-07-22">REPORTED</state>
+<bill session="119" type="s" number="3885" updated="2026-12-09T12:28:57Z">
+  <state datetime="2026-12-07">PASS_OVER:SENATE</state>
   <status>
-    <unknown datetime="2026-07-22"/>
+    <unknown datetime="2026-12-07"/>
   </status>
   <introduced datetime="2026-02-12"/>
   <titles>
+    <title type="display">Aviation Innovation and Global Competitiveness Act</title>
     <title type="short" as="introduced">Aviation Innovation and Global Competitiveness Act</title>
     <title type="short" as="reported to senate">Aviation Innovation and Global Competitiveness Act</title>
-    <title type="display">Aviation Innovation and Global Competitiveness Act</title>
+    <title type="short" as="passed senate">Aviation Innovation and Global Competitiveness Act</title>
     <title type="official" as="introduced">A bill to provide for updates to the Federal Aviation Administration type certification process to support development of new and novel technologies, and for other purposes.</title>
   </titles>
   <sponsor bioguide_id="W000800"/>
@@ -40,6 +41,26 @@
     <calendar datetime="2026-11-19" calendar="Senate Legislative" under="General Orders" number="722">
       <text>Placed on Senate Legislative Calendar under General Orders. Calendar No. 722.</text>
     </calendar>
+    <action datetime="2026-12-07">
+      <text>Measure laid before Senate by unanimous consent.</text>
+      <reference ref="CR S6012-6015" label="consideration"/>
+    </action>
+    <action datetime="2026-12-07">
+      <text>The committee substitute withdrawn by Unanimous Consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-07" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate with an amendment by Unanimous Consent.</text>
+      <reference ref="CR S6013-6015" label="text of amendment in the nature of a substitute"/>
+    </vote>
+    <action datetime="2026-12-08">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
+    <action datetime="2026-12-08T14:06:45-05:00">
+      <text>Received in the House.</text>
+    </action>
+    <action datetime="2026-12-08T14:18:44-05:00">
+      <text>Held at the desk.</text>
+    </action>
   </actions>
   <committees>
     <committee code="SSCM" name="Senate Commerce, Science, and Transportation" subcommittee="" activity="Reported By, Markup By, Referred To"/>
@@ -59,7 +80,9 @@
     <term name="Performance measurement"/>
     <term name="Product development and innovation"/>
   </subjects>
-  <amendments/>
+  <amendments>
+    <amendment number="s7044"/>
+  </amendments>
   <committee-reports>
     <report>S. Rept. 119-166</report>
   </committee-reports>
