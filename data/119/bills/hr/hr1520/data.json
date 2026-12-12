@@ -240,9 +240,105 @@
       ],
       "text": "Motion by Senator Thune to refer to Senate Committee on Appropriations the House message to accompany H.R. 1520 with instructions to report back forthwith with the following amendment (SA 7053) made in Senate.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "how": "roll",
+      "references": [],
+      "result": "pass",
+      "roll": "303",
+      "text": "Cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 invoked in Senate by Yea-Nay Vote. 85 - 14. Record Vote Number: 303.",
+      "type": "vote-aux",
+      "vote_type": "cloture",
+      "where": "s"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "references": [],
+      "text": "Considered by Senate.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "committees": [
+        "SSAP"
+      ],
+      "references": [],
+      "text": "Motion by Senator Thune to refer to Senate Committee on Appropriations with instructions to report back forthwith with the following amendment (SA 7053) fell when cloture was invoked on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 in Senate.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "references": [],
+      "text": "Point of order that Division I, section 101, of the measure, violates section 306 of the Congressional Budget Act raised in Senate.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "references": [],
+      "text": "Motion to waive all applicable budgetary discipline with respect to the measure made in Senate.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "references": [],
+      "text": "Motion to waive all applicable budgetary discipline with respect to the measure (the motion to concur in the House amendment to the Senate amendment to H.R. 1520) agreed to in Senate by Yea-Nay Vote. 70 - 25. Record Vote Number: 304.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "references": [],
+      "text": "Motion to table the motion to concur in the House amendment to the Senate amendment to H.R. 1520 with an amendment (SA 7051) agreed to in Senate by Voice Vote.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "how": "roll",
+      "references": [],
+      "result": "pass",
+      "roll": "305",
+      "status": "PASSED:BILL",
+      "text": "Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305.",
+      "type": "vote",
+      "vote_type": "pingpong",
+      "where": "s"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "E20000",
+      "references": [],
+      "text": "Presented to President.",
+      "type": "topresident"
     }
   ],
   "amendments": [
+    {
+      "amendment_id": "samdt7073-119",
+      "amendment_type": "samdt",
+      "chamber": "s",
+      "number": "7073"
+    },
+    {
+      "amendment_id": "samdt7072-119",
+      "amendment_type": "samdt",
+      "chamber": "s",
+      "number": "7072"
+    },
     {
       "amendment_id": "samdt7067-119",
       "amendment_type": "samdt",
@@ -652,12 +748,15 @@
   "history": {
     "active": true,
     "active_at": "2025-04-29",
-    "awaiting_signature": false,
+    "awaiting_signature": true,
+    "awaiting_signature_since": "2026-12-11",
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-12-09T13:39:36-05:00",
+    "senate_cloture_result": "pass",
+    "senate_cloture_result_at": "2026-12-11",
     "senate_passage_result": "pass",
-    "senate_passage_result_at": "2026-11-19",
+    "senate_passage_result_at": "2026-12-11",
     "vetoed": false
   },
   "introduced_at": "2025-02-24",
@@ -687,8 +786,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "PASS_BACK:HOUSE",
-  "status_at": "2026-12-09T13:39:36-05:00",
+  "status": "PASSED:BILL",
+  "status_at": "2026-12-11",
   "subjects": [
     "Administrative remedies",
     "Civil actions and liability",
@@ -805,6 +904,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-11T16:26:18Z",
+  "updated_at": "2026-12-12T12:08:43Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1520.xml"
 }

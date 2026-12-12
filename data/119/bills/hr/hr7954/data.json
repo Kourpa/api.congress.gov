@@ -144,8 +144,20 @@
       "acted_at": "2026-11-18",
       "action_code": "",
       "references": [],
-      "text": "Received in the Senate.",
+      "text": "Received in the Senate, read twice.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [],
+      "result": "pass",
+      "status": "PASSED:BILL",
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote2",
+      "where": "s"
     }
   ],
   "amendments": [],
@@ -338,6 +350,8 @@
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-11-17T16:16:43-05:00",
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-11",
     "vetoed": false
   },
   "introduced_at": "2026-03-17",
@@ -373,8 +387,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "PASS_OVER:HOUSE",
-  "status_at": "2026-11-17T16:16:43-05:00",
+  "status": "PASSED:BILL",
+  "status_at": "2026-12-11",
   "subjects": [
     "Community life and organization",
     "Federal-Indian relations",
@@ -435,6 +449,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-11-19T11:56:59Z",
+  "updated_at": "2026-12-12T11:56:35Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7954.xml"
 }

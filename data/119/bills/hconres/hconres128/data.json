@@ -50,6 +50,25 @@
       "references": [],
       "text": "Received in the Senate.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [],
+      "result": "pass",
+      "status": "PASSED:CONCURRENTRES",
+      "text": "Resolution agreed to in Senate without amendment by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote2",
+      "where": "s"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -68,6 +87,8 @@
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-12-10T17:41:36-05:00",
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-11",
     "vetoed": false
   },
   "introduced_at": "2026-12-10",
@@ -91,8 +112,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "PASS_OVER:HOUSE",
-  "status_at": "2026-12-10T17:41:36-05:00",
+  "status": "PASSED:CONCURRENTRES",
+  "status_at": "2026-12-11",
   "subjects": [],
   "subjects_top_term": null,
   "summary": null,
@@ -110,8 +131,15 @@
       "textVersionCode": null,
       "title": "Providing for corrections in the enrollment of H.R. 1520.",
       "type": "official"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Providing for corrections in the enrollment of H.R. 1520.",
+      "type": "official"
     }
   ],
-  "updated_at": "2026-12-11T19:19:43Z",
+  "updated_at": "2026-12-12T11:56:32Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hconres/BILLSTATUS-119hconres128.xml"
 }

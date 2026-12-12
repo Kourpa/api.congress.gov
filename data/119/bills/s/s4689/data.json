@@ -49,9 +49,49 @@
       "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 549.",
       "type": "calendar",
       "under": "General Orders"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "references": [],
+      "text": "Measure laid before Senate by unanimous consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "references": [],
+      "text": "The committee substitute withdrawn by Unanimous Consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [],
+      "result": "pass",
+      "status": "PASS_OVER:SENATE",
+      "text": "Passed Senate with an amendment by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "s"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
+      "type": "action"
     }
   ],
-  "amendments": [],
+  "amendments": [
+    {
+      "amendment_id": "samdt7075-119",
+      "amendment_type": "samdt",
+      "chamber": "s",
+      "number": "7075"
+    }
+  ],
   "bill_id": "s4689-119",
   "bill_type": "s",
   "by_request": false,
@@ -126,6 +166,8 @@
     "active_at": "2026-07-30",
     "awaiting_signature": false,
     "enacted": false,
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-11",
     "vetoed": false
   },
   "introduced_at": "2026-06-04",
@@ -155,8 +197,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "REPORTED",
-  "status_at": "2026-07-30",
+  "status": "PASS_OVER:SENATE",
+  "status_at": "2026-12-11",
   "subjects": [
     "Education",
     "Education of the disadvantaged",
@@ -198,6 +240,34 @@
       "type": "short"
     },
     {
+      "as": "passed senate",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "READ Act",
+      "type": "short"
+    },
+    {
+      "as": "passed senate",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Reading Excellence and Achievement for Development Act",
+      "type": "short"
+    },
+    {
+      "as": "passed senate",
+      "is_for_portion": true,
+      "textVersionCode": null,
+      "title": "Respond, Innovate, Succeed, and Empower Act",
+      "type": "short"
+    },
+    {
+      "as": "passed senate",
+      "is_for_portion": true,
+      "textVersionCode": null,
+      "title": "RISE Act",
+      "type": "short"
+    },
+    {
       "as": null,
       "is_for_portion": false,
       "textVersionCode": null,
@@ -212,6 +282,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-10-13T14:26:20Z",
+  "updated_at": "2026-12-12T12:38:36Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4689.xml"
 }

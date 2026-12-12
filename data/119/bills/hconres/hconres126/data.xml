@@ -1,12 +1,13 @@
-<bill session="119" type="hc" number="126" updated="2026-12-11T19:18:59Z">
+<bill session="119" type="hc" number="126" updated="2026-12-12T11:56:33Z">
   <state datetime="2026-12-10T17:39:09-05:00">PASS_OVER:HOUSE</state>
   <status>
     <unknown datetime="2026-12-10T17:39:09-05:00"/>
   </status>
   <introduced datetime="2026-11-10"/>
   <titles>
-    <title type="official" as="introduced">Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.</title>
     <title type="display">Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.</title>
+    <title type="official" as="introduced">Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.</title>
+    <title type="official">Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.</title>
   </titles>
   <sponsor bioguide_id="M001184"/>
   <cosponsors>
@@ -45,14 +46,21 @@
     <action datetime="2026-12-10T17:39:11-05:00">
       <text>Motion to reconsider laid on the table Agreed to without objection.</text>
     </action>
+    <action datetime="2026-12-11">
+      <text>Received in the Senate and referred to the Committee on Foreign Relations.</text>
+    </action>
   </actions>
   <committees>
+    <committee code="SSFR" name="Senate Foreign Relations" subcommittee="" activity="Referred To"/>
     <committee code="HSFA" name="House Foreign Affairs" subcommittee="" activity="Referred To"/>
   </committees>
   <relatedbills>
-    <bill session="119" type="hc" number="40" relation="identical"/>
-    <bill session="119" type="hc" number="86" relation="identical"/>
-    <bill session="119" type="hc" number="93" relation="identical"/>
+    <bill session="119" type="sj" number="185" relation="unknown"/>
+    <bill session="119" type="hc" number="40" relation="unknown"/>
+    <bill session="119" type="hc" number="86" relation="unknown"/>
+    <bill session="119" type="hc" number="93" relation="unknown"/>
+    <bill session="119" type="hc" number="89" relation="unknown"/>
+    <bill session="119" type="hc" number="75" relation="unknown"/>
     <bill session="119" type="hc" number="103" relation="identical"/>
     <bill session="119" type="hc" number="110" relation="identical"/>
     <bill session="119" type="hc" number="117" relation="identical"/>

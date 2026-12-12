@@ -1,17 +1,18 @@
-<bill session="119" type="h" number="6504" updated="2026-06-11T05:06:22Z">
-  <state datetime="2026-01-12T19:12:16-05:00">PASS_OVER:HOUSE</state>
+<bill session="119" type="h" number="6504" updated="2026-12-12T12:08:43Z">
+  <state datetime="2026-12-11">PASS_BACK:SENATE</state>
   <status>
-    <unknown datetime="2026-01-12T19:12:16-05:00"/>
+    <unknown datetime="2026-12-11"/>
   </status>
   <introduced datetime="2025-12-09"/>
   <titles>
+    <title type="display">An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments.</title>
+    <title type="official" as="introduced">To extend duty-free treatment provided with respect to imports from Haiti under the Caribbean Basin Economic Recovery Act, and for other purposes.</title>
+    <title type="official">To extend duty-free treatment provided with respect to imports from Haiti under the Caribbean Basin Economic Recovery Act, and for other purposes.</title>
+    <title type="official" as="amended by senate">An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments.</title>
     <title type="short" as="introduced">Haiti Economic Lift Program Extension Act</title>
     <title type="short" as="reported to house">Haiti Economic Lift Program Extension Act</title>
     <title type="short" as="passed house">Haiti Economic Lift Program Extension Act</title>
     <title type="short">Haiti Economic Lift Program Extension Act</title>
-    <title type="official" as="introduced">To extend duty-free treatment provided with respect to imports from Haiti under the Caribbean Basin Economic Recovery Act, and for other purposes.</title>
-    <title type="official">To extend duty-free treatment provided with respect to imports from Haiti under the Caribbean Basin Economic Recovery Act, and for other purposes.</title>
-    <title type="display">Haiti Economic Lift Program Extension Act</title>
   </titles>
   <sponsor bioguide_id="M001210"/>
   <cosponsors>
@@ -63,9 +64,18 @@
     <action datetime="2026-01-13">
       <text>Received in the Senate and Read twice and referred to the Committee on Finance.</text>
     </action>
+    <action datetime="2026-12-11">
+      <text>Senate Committee on Finance discharged by Unanimous Consent.</text>
+    </action>
+    <action datetime="2026-12-11">
+      <text>Measure laid before Senate by unanimous consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote2" datetime="2026-12-11" where="s" result="pass" state="PASS_BACK:SENATE">
+      <text>Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.</text>
+    </vote>
   </actions>
   <committees>
-    <committee code="SSFI" name="Senate Finance" subcommittee="" activity="Referred To"/>
+    <committee code="SSFI" name="Senate Finance" subcommittee="" activity="Discharged From, Referred To"/>
     <committee code="HSWM" name="House Ways and Means" subcommittee="" activity="Reported By, Markup By, Referred To"/>
   </committees>
   <relatedbills>
@@ -77,7 +87,10 @@
     <term name="Haiti"/>
     <term name="Tariffs"/>
   </subjects>
-  <amendments/>
+  <amendments>
+    <amendment number="s7079"/>
+    <amendment number="s7078"/>
+  </amendments>
   <summary date="2026-01-12T17:50:16Z" status="Reported to House">Haiti Economic Lift Program Extension Act
 
 This bill extends through December 31, 2028, the special duty-free rules for various apparel products imported from Haiti, including the duty-free treatment provided for a limited amount (referred to as tariff preference levels) of certain apparel products assembled in and imported from Haiti.

@@ -1,15 +1,18 @@
-<bill session="119" type="h" number="9237" updated="2026-11-19T11:56:56Z">
-  <state datetime="2026-11-11T14:46:08-05:00">PASS_OVER:HOUSE</state>
+<bill session="119" type="h" number="9237" updated="2026-12-12T12:53:22Z">
+  <state datetime="2026-12-11">PASS_BACK:SENATE</state>
   <status>
-    <unknown datetime="2026-11-11T14:46:08-05:00"/>
+    <unknown datetime="2026-12-11"/>
   </status>
   <introduced datetime="2026-06-10"/>
   <titles>
-    <title type="display">Take Care of America's Veterans Act</title>
+    <title type="display">Major Richard Star Take Care of America&#8217;s Veterans Act</title>
     <title type="short" as="introduced">Take Care of America&#8217;s Veterans Act</title>
     <title type="short" as="introduced" partial="1">Veterans Infrastructure and Transformation Act of 2026</title>
     <title type="short" as="introduced" partial="1">VITAL Act of 2026</title>
     <title type="short" as="passed house">Take Care of America's Veterans Act</title>
+    <title type="short">Major Richard Star Take Care of America&#8217;s Veterans Act</title>
+    <title type="short">Veterans Infrastructure and Transformation Act of 2026</title>
+    <title type="short">VITAL Act of 2026</title>
     <title type="official" as="introduced">To amend titles 10 and 38, United States Code, and other Federal laws, to improve benefits for veterans and the administration of the Department of Veterans Affairs.</title>
   </titles>
   <sponsor bioguide_id="B001295"/>
@@ -109,8 +112,14 @@
       <text>Motion to reconsider laid on the table Agreed to without objection.</text>
     </action>
     <action datetime="2026-11-18">
-      <text>Received in the Senate.</text>
+      <text>Received in the Senate, read twice.</text>
     </action>
+    <action datetime="2026-12-11">
+      <text>Measure laid before Senate by unanimous consent.</text>
+    </action>
+    <vote how="by Voice Vote" type="vote2" datetime="2026-12-11" where="s" result="pass" state="PASS_BACK:SENATE">
+      <text>Passed Senate with an amendment by Voice Vote.</text>
+    </vote>
   </actions>
   <committees>
     <committee code="HSVR" name="House Veterans' Affairs" subcommittee="" activity="Unknown, Unknown, Referred To"/>
@@ -194,6 +203,7 @@
     <term name="Veterans' pensions and compensation"/>
   </subjects>
   <amendments>
+    <amendment number="s7077"/>
     <amendment number="h240"/>
   </amendments>
   <summary date="2026-06-23T14:02:57Z" status="Introduced in House">Take Care of America's Veterans Act

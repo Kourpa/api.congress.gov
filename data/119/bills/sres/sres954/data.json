@@ -25,9 +25,45 @@
       "status": "REFERRED",
       "text": "Referred to the Committee on Veterans' Affairs.",
       "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "committees": [
+        "SSVA"
+      ],
+      "references": [],
+      "text": "Senate Committee on Veterans' Affairs discharged by Unanimous Consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "references": [],
+      "text": "Measure laid before Senate by unanimous consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [],
+      "result": "pass",
+      "status": "PASSED:SIMPLERES",
+      "text": "Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "s"
     }
   ],
-  "amendments": [],
+  "amendments": [
+    {
+      "amendment_id": "samdt7080-119",
+      "amendment_type": "samdt",
+      "chamber": "s",
+      "number": "7080"
+    }
+  ],
   "bill_id": "sres954-119",
   "bill_type": "sres",
   "by_request": false,
@@ -35,6 +71,7 @@
   "committees": [
     {
       "activity": [
+        "Discharged From",
         "Referred To"
       ],
       "committee": "Senate Veterans' Affairs",
@@ -96,9 +133,12 @@
   ],
   "enacted_as": null,
   "history": {
-    "active": false,
+    "active": true,
+    "active_at": "2026-12-11",
     "awaiting_signature": false,
     "enacted": false,
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-11",
     "vetoed": false
   },
   "introduced_at": "2026-11-10",
@@ -115,8 +155,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "REFERRED",
-  "status_at": "2026-11-10",
+  "status": "PASSED:SIMPLERES",
+  "status_at": "2026-12-11",
   "subjects": [],
   "subjects_top_term": null,
   "summary": null,
@@ -136,6 +176,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-11-13T07:19:32Z",
+  "updated_at": "2026-12-12T12:08:42Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sres/BILLSTATUS-119sres954.xml"
 }

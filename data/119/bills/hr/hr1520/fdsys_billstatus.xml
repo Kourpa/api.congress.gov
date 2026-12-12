@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>1520</number>
-    <updateDate>2026-12-11T16:26:18Z</updateDate>
-    <updateDateIncludingText>2026-12-11T16:26:18Z</updateDateIncludingText>
+    <updateDate>2026-12-12T12:08:43Z</updateDate>
+    <updateDateIncludingText>2026-12-12T12:08:43Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -82,8 +82,8 @@
         <number>128</number>
         <type>HCONRES</type>
         <latestAction>
-          <actionDate>2026-12-10</actionDate>
-          <text>Received in the Senate.</text>
+          <actionDate>2026-12-11</actionDate>
+          <text>Message on Senate action sent to the House.</text>
         </latestAction>
         <relationshipDetails>
           <item>
@@ -94,6 +94,154 @@
       </item>
     </relatedBills>
     <actions>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <text>Presented to President.</text>
+        <type>Floor</type>
+        <actionCode>E20000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <text>Presented to President.</text>
+        <type>President</type>
+        <actionCode>28000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Message on Senate action sent to the House.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305.</text>
+        <type>ResolvingDifferences</type>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>305</rollNumber>
+            <url>https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.xml</url>
+            <chamber>Senate</chamber>
+            <congress>119</congress>
+            <date>2026-12-12T02:16:32Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <text>Resolving differences -- Senate actions: Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305.</text>
+        <type>NotUsed</type>
+        <actionCode>20500</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>305</rollNumber>
+            <url>https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.xml</url>
+            <chamber>Senate</chamber>
+            <congress>119</congress>
+            <date>2026-12-12T02:16:32Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Motion to table the motion to concur in the House amendment to the Senate amendment to H.R. 1520 with an amendment (SA 7051) agreed to in Senate by Voice Vote.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Motion to waive all applicable budgetary discipline with respect to the measure (the motion to concur in the House amendment to the Senate amendment to H.R. 1520) agreed to in Senate by Yea-Nay Vote. 70 - 25. Record Vote Number: 304.</text>
+        <type>Floor</type>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>304</rollNumber>
+            <url>https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00304.xml</url>
+            <chamber>Senate</chamber>
+            <congress>119</congress>
+            <date>2026-12-12T01:43:10Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Motion to waive all applicable budgetary discipline with respect to the measure made in Senate.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Point of order that Division I, section 101, of the measure, violates section 306 of the Congressional Budget Act raised in Senate.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <committees>
+          <item>
+            <systemCode>ssap00</systemCode>
+            <name>Appropriations Committee</name>
+          </item>
+        </committees>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Motion by Senator Thune to refer to Senate Committee on Appropriations with instructions to report back forthwith with the following amendment (SA 7053) fell when cloture was invoked on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 in Senate.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Considered by Senate.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-11</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 invoked in Senate by Yea-Nay Vote. 85 - 14. Record Vote Number: 303.</text>
+        <type>Floor</type>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>303</rollNumber>
+            <url>https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00303.xml</url>
+            <chamber>Senate</chamber>
+            <congress>119</congress>
+            <date>2026-12-11T17:34:54Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
       <item>
         <actionDate>2026-12-09</actionDate>
         <committees>
@@ -944,10 +1092,136 @@
     </titles>
     <amendments>
       <amendment>
+        <number>7073</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-12T12:08:43Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>P000603</bioguideId>
+            <fullName>Sen. Paul, Rand [R-KY]</fullName>
+            <firstName>Rand</firstName>
+            <lastName>Paul</lastName>
+            <party>R</party>
+            <state>KY</state>
+          </item>
+        </sponsors>
+        <submittedDate>2026-12-11T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>1520</number>
+          <title>Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027</title>
+          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-11</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-11</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+      </amendment>
+      <amendment>
+        <number>7072</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <updateDate>2026-12-12T12:08:43Z</updateDate>
+        <sponsors>
+          <item>
+            <bioguideId>K000367</bioguideId>
+            <fullName>Sen. Klobuchar, Amy [D-MN]</fullName>
+            <firstName>Amy</firstName>
+            <lastName>Klobuchar</lastName>
+            <party>D</party>
+            <state>MN</state>
+          </item>
+        </sponsors>
+        <cosponsors>
+          <countIncludingWithdrawnCosponsors>2</countIncludingWithdrawnCosponsors>
+          <count>2</count>
+          <item>
+            <bioguideId>S001232</bioguideId>
+            <fullName>Sen. Sheehy, Tim [R-MT]</fullName>
+            <firstName>Tim</firstName>
+            <lastName>Sheehy</lastName>
+            <party>R</party>
+            <state>MT</state>
+            <sponsorshipDate>2026-12-11</sponsorshipDate>
+            <isOriginalCosponsor>True</isOriginalCosponsor>
+          </item>
+          <item>
+            <bioguideId>B001230</bioguideId>
+            <fullName>Sen. Baldwin, Tammy [D-WI]</fullName>
+            <firstName>Tammy</firstName>
+            <lastName>Baldwin</lastName>
+            <party>D</party>
+            <state>WI</state>
+            <sponsorshipDate>2026-12-11</sponsorshipDate>
+            <isOriginalCosponsor>True</isOriginalCosponsor>
+          </item>
+        </cosponsors>
+        <submittedDate>2026-12-11T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>1520</number>
+          <title>Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027</title>
+          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>2</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-11</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-11</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+      </amendment>
+      <amendment>
         <number>7067</number>
         <congress>119</congress>
         <type>SAMDT</type>
-        <updateDate>2026-12-11T12:08:37Z</updateDate>
+        <updateDate>2026-12-10T18:38:31Z</updateDate>
         <sponsors>
           <item>
             <bioguideId>K000393</bioguideId>
@@ -967,7 +1241,7 @@
           <originChamberCode>H</originChamberCode>
           <number>1520</number>
           <title>Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027</title>
-          <updateDateIncludingText>2026-12-11</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -1001,7 +1275,7 @@
         <number>7066</number>
         <congress>119</congress>
         <type>SAMDT</type>
-        <updateDate>2026-12-11T12:08:37Z</updateDate>
+        <updateDate>2026-12-10T18:21:34Z</updateDate>
         <sponsors>
           <item>
             <bioguideId>M001242</bioguideId>
@@ -1021,7 +1295,7 @@
           <originChamberCode>H</originChamberCode>
           <number>1520</number>
           <title>Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027</title>
-          <updateDateIncludingText>2026-12-11</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -1055,7 +1329,7 @@
         <number>7065</number>
         <congress>119</congress>
         <type>SAMDT</type>
-        <updateDate>2026-12-11T12:08:37Z</updateDate>
+        <updateDate>2026-12-10T18:21:43Z</updateDate>
         <sponsors>
           <item>
             <bioguideId>S001227</bioguideId>
@@ -1076,7 +1350,7 @@
           <originChamberCode>H</originChamberCode>
           <number>1520</number>
           <title>Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027</title>
-          <updateDateIncludingText>2026-12-11</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -1110,7 +1384,7 @@
         <number>7064</number>
         <congress>119</congress>
         <type>SAMDT</type>
-        <updateDate>2026-12-11T12:08:37Z</updateDate>
+        <updateDate>2026-12-10T18:21:54Z</updateDate>
         <sponsors>
           <item>
             <bioguideId>S001217</bioguideId>
@@ -1130,7 +1404,7 @@
           <originChamberCode>H</originChamberCode>
           <number>1520</number>
           <title>Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027</title>
-          <updateDateIncludingText>2026-12-11</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -1164,7 +1438,7 @@
         <number>7063</number>
         <congress>119</congress>
         <type>SAMDT</type>
-        <updateDate>2026-12-11T12:08:37Z</updateDate>
+        <updateDate>2026-12-10T18:22:11Z</updateDate>
         <sponsors>
           <item>
             <bioguideId>K000393</bioguideId>
@@ -1198,7 +1472,7 @@
           <originChamberCode>H</originChamberCode>
           <number>1520</number>
           <title>Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027</title>
-          <updateDateIncludingText>2026-12-11</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -1232,7 +1506,7 @@
         <number>7062</number>
         <congress>119</congress>
         <type>SAMDT</type>
-        <updateDate>2026-12-11T12:08:37Z</updateDate>
+        <updateDate>2026-12-10T18:22:20Z</updateDate>
         <sponsors>
           <item>
             <bioguideId>K000393</bioguideId>
@@ -1252,7 +1526,7 @@
           <originChamberCode>H</originChamberCode>
           <number>1520</number>
           <title>Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027</title>
-          <updateDateIncludingText>2026-12-11</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -1286,7 +1560,7 @@
         <number>7060</number>
         <congress>119</congress>
         <type>SAMDT</type>
-        <updateDate>2026-12-11T12:08:36Z</updateDate>
+        <updateDate>2026-12-10T17:39:11Z</updateDate>
         <sponsors>
           <item>
             <bioguideId>H001089</bioguideId>
@@ -1306,7 +1580,7 @@
           <originChamberCode>H</originChamberCode>
           <number>1520</number>
           <title>Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027</title>
-          <updateDateIncludingText>2026-12-11</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -1340,7 +1614,7 @@
         <number>7059</number>
         <congress>119</congress>
         <type>SAMDT</type>
-        <updateDate>2026-12-11T12:08:36Z</updateDate>
+        <updateDate>2026-12-10T17:02:14Z</updateDate>
         <sponsors>
           <item>
             <bioguideId>E000295</bioguideId>
@@ -1360,7 +1634,7 @@
           <originChamberCode>H</originChamberCode>
           <number>1520</number>
           <title>Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027</title>
-          <updateDateIncludingText>2026-12-11</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -1394,7 +1668,7 @@
         <number>7058</number>
         <congress>119</congress>
         <type>SAMDT</type>
-        <updateDate>2026-12-11T12:08:36Z</updateDate>
+        <updateDate>2026-12-10T17:01:33Z</updateDate>
         <sponsors>
           <item>
             <bioguideId>E000295</bioguideId>
@@ -1428,7 +1702,7 @@
           <originChamberCode>H</originChamberCode>
           <number>1520</number>
           <title>Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027</title>
-          <updateDateIncludingText>2026-12-11</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -1462,7 +1736,7 @@
         <number>7057</number>
         <congress>119</congress>
         <type>SAMDT</type>
-        <updateDate>2026-12-11T12:08:36Z</updateDate>
+        <updateDate>2026-12-10T17:01:17Z</updateDate>
         <sponsors>
           <item>
             <bioguideId>E000295</bioguideId>
@@ -1482,7 +1756,7 @@
           <originChamberCode>H</originChamberCode>
           <number>1520</number>
           <title>Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027</title>
-          <updateDateIncludingText>2026-12-11</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -1517,15 +1791,11 @@
         <congress>119</congress>
         <type>SAMDT</type>
         <purpose>To improve the bill.</purpose>
-        <updateDate>2026-12-11T16:26:18Z</updateDate>
+        <updateDate>2026-12-12T12:08:43Z</updateDate>
         <latestAction>
-          <actionDate>2026-12-09</actionDate>
-          <text>Amendment SA 7055 proposed by Senator Thune to Amendment SA 7054. To improve the bill. (consideration: CR S6092)</text>
+          <actionDate>2026-12-11</actionDate>
+          <text>SA 7055 fell when SA 7054 fell.</text>
           <links>
-            <link>
-              <name>S6092</name>
-              <url>https://www.congress.gov/congressional-record/volume-172/senate-section/page/S6092</url>
-            </link>
             <link>
               <name>SA 7054</name>
               <url>https://www.congress.gov/amendment/119th-congress/senate-amendment/7054</url>
@@ -1567,18 +1837,36 @@
           <originChamberCode>H</originChamberCode>
           <number>1520</number>
           <title>Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027</title>
-          <updateDateIncludingText>2026-12-11</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
         </amendedBill>
         <amendedAmendment>
           <number>7054</number>
           <congress>119</congress>
           <type>SAMDT</type>
           <purpose>To improve the bill.</purpose>
-          <updateDate>2026-12-11T16:25:46Z</updateDate>
+          <updateDate>2026-12-12T12:08:42Z</updateDate>
         </amendedAmendment>
         <actions>
-          <count>4</count>
+          <count>6</count>
           <actions>
+            <item>
+              <actionDate>2026-12-11</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>SA 7055 fell when SA 7054 fell.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-11</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Considered by Senate.</text>
+              <type>Floor</type>
+            </item>
             <item>
               <actionDate>2026-12-09</actionDate>
               <sourceSystem>
@@ -1599,9 +1887,9 @@
             </item>
             <item>
               <actionDate>2026-12-09</actionDate>
-              <text>Senate amendment submitted</text>
+              <text>Senate amendment proposed (on the floor): Amendment SA 7055 proposed by Senator Thune to Amendment SA 7054.</text>
               <type>Floor</type>
-              <actionCode>91000</actionCode>
+              <actionCode>93000</actionCode>
               <sourceSystem>
                 <code>9</code>
                 <name>Library of Congress</name>
@@ -1609,9 +1897,9 @@
             </item>
             <item>
               <actionDate>2026-12-09</actionDate>
-              <text>Senate amendment proposed (on the floor): Amendment SA 7055 proposed by Senator Thune to Amendment SA 7054.</text>
+              <text>Senate amendment submitted</text>
               <type>Floor</type>
-              <actionCode>93000</actionCode>
+              <actionCode>91000</actionCode>
               <sourceSystem>
                 <code>9</code>
                 <name>Library of Congress</name>
@@ -1628,15 +1916,11 @@
         <congress>119</congress>
         <type>SAMDT</type>
         <purpose>To improve the bill.</purpose>
-        <updateDate>2026-12-11T16:25:46Z</updateDate>
+        <updateDate>2026-12-12T12:08:42Z</updateDate>
         <latestAction>
-          <actionDate>2026-12-09</actionDate>
-          <text>Amendment SA 7054 proposed by Senator Thune to Amendment SA 7053 (the instructions of the motion to refer). To improve the bill. (consideration: CR S6092)</text>
+          <actionDate>2026-12-11</actionDate>
+          <text>SA 7054 fell when SA 7053 fell.</text>
           <links>
-            <link>
-              <name>S6092</name>
-              <url>https://www.congress.gov/congressional-record/volume-172/senate-section/page/S6092</url>
-            </link>
             <link>
               <name>SA 7053</name>
               <url>https://www.congress.gov/amendment/119th-congress/senate-amendment/7053</url>
@@ -1678,21 +1962,39 @@
           <originChamberCode>H</originChamberCode>
           <number>1520</number>
           <title>Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027</title>
-          <updateDateIncludingText>2026-12-11</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
         </amendedBill>
         <amendedAmendment>
           <number>7053</number>
           <congress>119</congress>
           <type>SAMDT</type>
           <purpose>To improve the bill.</purpose>
-          <updateDate>2026-12-11T16:25:25Z</updateDate>
+          <updateDate>2026-12-12T12:08:37Z</updateDate>
         </amendedAmendment>
         <amendmentsToAmendment>
           <count>1</count>
         </amendmentsToAmendment>
         <actions>
-          <count>4</count>
+          <count>6</count>
           <actions>
+            <item>
+              <actionDate>2026-12-11</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>SA 7054 fell when SA 7053 fell.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-11</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Considered by Senate.</text>
+              <type>Floor</type>
+            </item>
             <item>
               <actionDate>2026-12-09</actionDate>
               <sourceSystem>
@@ -1713,9 +2015,9 @@
             </item>
             <item>
               <actionDate>2026-12-09</actionDate>
-              <text>Senate amendment submitted</text>
+              <text>Senate amendment proposed (on the floor): Amendment SA 7054 proposed by Senator Thune to Amendment SA 7053 (the instructions of the motion to refer).</text>
               <type>Floor</type>
-              <actionCode>91000</actionCode>
+              <actionCode>93000</actionCode>
               <sourceSystem>
                 <code>9</code>
                 <name>Library of Congress</name>
@@ -1723,9 +2025,9 @@
             </item>
             <item>
               <actionDate>2026-12-09</actionDate>
-              <text>Senate amendment proposed (on the floor): Amendment SA 7054 proposed by Senator Thune to Amendment SA 7053 (the instructions of the motion to refer).</text>
+              <text>Senate amendment submitted</text>
               <type>Floor</type>
-              <actionCode>93000</actionCode>
+              <actionCode>91000</actionCode>
               <sourceSystem>
                 <code>9</code>
                 <name>Library of Congress</name>
@@ -1742,14 +2044,14 @@
         <congress>119</congress>
         <type>SAMDT</type>
         <purpose>To improve the bill.</purpose>
-        <updateDate>2026-12-11T16:25:26Z</updateDate>
+        <updateDate>2026-12-12T12:08:43Z</updateDate>
         <latestAction>
-          <actionDate>2026-12-09</actionDate>
-          <text>Amendment SA 7053 proposed by Senator Thune. To improve the bill. (consideration: CR S6092)</text>
+          <actionDate>2026-12-11</actionDate>
+          <text>SA 7053 (the instructions of the motion to refer) fell when cloture invoked on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 in Senate.</text>
           <links>
             <link>
-              <name>S6092</name>
-              <url>https://www.congress.gov/congressional-record/volume-172/senate-section/page/S6092</url>
+              <name>H.R. 1520</name>
+              <url>https://www.congress.gov/bill/119th-congress/house-bill/1520</url>
             </link>
             <link>
               <name>SA 7053</name>
@@ -1788,14 +2090,32 @@
           <originChamberCode>H</originChamberCode>
           <number>1520</number>
           <title>Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027</title>
-          <updateDateIncludingText>2026-12-11</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
         </amendedBill>
         <amendmentsToAmendment>
           <count>1</count>
         </amendmentsToAmendment>
         <actions>
-          <count>4</count>
+          <count>6</count>
           <actions>
+            <item>
+              <actionDate>2026-12-11</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>SA 7053 (the instructions of the motion to refer) fell when cloture invoked on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 in Senate.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-11</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Considered by Senate.</text>
+              <type>Floor</type>
+            </item>
             <item>
               <actionDate>2026-12-09</actionDate>
               <sourceSystem>
@@ -1816,9 +2136,9 @@
             </item>
             <item>
               <actionDate>2026-12-09</actionDate>
-              <text>Senate amendment submitted</text>
+              <text>Senate amendment proposed (on the floor): Amendment SA 7053 proposed by Senator Thune.</text>
               <type>Floor</type>
-              <actionCode>91000</actionCode>
+              <actionCode>93000</actionCode>
               <sourceSystem>
                 <code>9</code>
                 <name>Library of Congress</name>
@@ -1826,9 +2146,9 @@
             </item>
             <item>
               <actionDate>2026-12-09</actionDate>
-              <text>Senate amendment proposed (on the floor): Amendment SA 7053 proposed by Senator Thune.</text>
+              <text>Senate amendment submitted</text>
               <type>Floor</type>
-              <actionCode>93000</actionCode>
+              <actionCode>91000</actionCode>
               <sourceSystem>
                 <code>9</code>
                 <name>Library of Congress</name>
@@ -1845,15 +2165,11 @@
         <congress>119</congress>
         <type>SAMDT</type>
         <purpose>To improve the bill.</purpose>
-        <updateDate>2026-12-11T16:25:06Z</updateDate>
+        <updateDate>2026-12-12T12:08:43Z</updateDate>
         <latestAction>
-          <actionDate>2026-12-09</actionDate>
-          <text>Amendment SA 7052 proposed by Senator Thune to Amendment SA 7051. To improve the bill. (consideration: CR S6092)</text>
+          <actionDate>2026-12-11</actionDate>
+          <text>SA 7052 fell when SA 7051 fell.</text>
           <links>
-            <link>
-              <name>S6092</name>
-              <url>https://www.congress.gov/congressional-record/volume-172/senate-section/page/S6092</url>
-            </link>
             <link>
               <name>SA 7051</name>
               <url>https://www.congress.gov/amendment/119th-congress/senate-amendment/7051</url>
@@ -1895,18 +2211,36 @@
           <originChamberCode>H</originChamberCode>
           <number>1520</number>
           <title>Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027</title>
-          <updateDateIncludingText>2026-12-11</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
         </amendedBill>
         <amendedAmendment>
           <number>7051</number>
           <congress>119</congress>
           <type>SAMDT</type>
           <purpose>To improve the bill.</purpose>
-          <updateDate>2026-12-11T16:24:40Z</updateDate>
+          <updateDate>2026-12-12T12:08:42Z</updateDate>
         </amendedAmendment>
         <actions>
-          <count>4</count>
+          <count>6</count>
           <actions>
+            <item>
+              <actionDate>2026-12-11</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>SA 7052 fell when SA 7051 fell.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-11</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Considered by Senate.</text>
+              <type>Floor</type>
+            </item>
             <item>
               <actionDate>2026-12-09</actionDate>
               <sourceSystem>
@@ -1927,9 +2261,9 @@
             </item>
             <item>
               <actionDate>2026-12-09</actionDate>
-              <text>Senate amendment submitted</text>
+              <text>Senate amendment proposed (on the floor): Amendment SA 7052 proposed by Senator Thune to Amendment SA 7051.</text>
               <type>Floor</type>
-              <actionCode>91000</actionCode>
+              <actionCode>93000</actionCode>
               <sourceSystem>
                 <code>9</code>
                 <name>Library of Congress</name>
@@ -1937,9 +2271,9 @@
             </item>
             <item>
               <actionDate>2026-12-09</actionDate>
-              <text>Senate amendment proposed (on the floor): Amendment SA 7052 proposed by Senator Thune to Amendment SA 7051.</text>
+              <text>Senate amendment submitted</text>
               <type>Floor</type>
-              <actionCode>93000</actionCode>
+              <actionCode>91000</actionCode>
               <sourceSystem>
                 <code>9</code>
                 <name>Library of Congress</name>
@@ -1956,14 +2290,14 @@
         <congress>119</congress>
         <type>SAMDT</type>
         <purpose>To improve the bill.</purpose>
-        <updateDate>2026-12-11T16:24:42Z</updateDate>
+        <updateDate>2026-12-12T12:08:42Z</updateDate>
         <latestAction>
-          <actionDate>2026-12-09</actionDate>
-          <text>Amendment SA 7051 proposed by Senator Thune. To improve the bill. (consideration: CR S6092)</text>
+          <actionDate>2026-12-11</actionDate>
+          <text>SA 7051 fell when the motion to concur in the House amendment to the Senate amendment to H.R. 1520 with an amendment (SA 7051) tabled.</text>
           <links>
             <link>
-              <name>S6092</name>
-              <url>https://www.congress.gov/congressional-record/volume-172/senate-section/page/S6092</url>
+              <name>H.R. 1520</name>
+              <url>https://www.congress.gov/bill/119th-congress/house-bill/1520</url>
             </link>
             <link>
               <name>SA 7051</name>
@@ -2002,14 +2336,32 @@
           <originChamberCode>H</originChamberCode>
           <number>1520</number>
           <title>Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027</title>
-          <updateDateIncludingText>2026-12-11</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
         </amendedBill>
         <amendmentsToAmendment>
           <count>1</count>
         </amendmentsToAmendment>
         <actions>
-          <count>4</count>
+          <count>6</count>
           <actions>
+            <item>
+              <actionDate>2026-12-11</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>SA 7051 fell when the motion to concur in the House amendment to the Senate amendment to H.R. 1520 with an amendment (SA 7051) tabled.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-11</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Considered by Senate.</text>
+              <type>Floor</type>
+            </item>
             <item>
               <actionDate>2026-12-09</actionDate>
               <sourceSystem>
@@ -2030,9 +2382,9 @@
             </item>
             <item>
               <actionDate>2026-12-09</actionDate>
-              <text>Senate amendment submitted</text>
+              <text>Senate amendment proposed (on the floor): Amendment SA 7051 proposed by Senator Thune.</text>
               <type>Floor</type>
-              <actionCode>91000</actionCode>
+              <actionCode>93000</actionCode>
               <sourceSystem>
                 <code>9</code>
                 <name>Library of Congress</name>
@@ -2040,9 +2392,9 @@
             </item>
             <item>
               <actionDate>2026-12-09</actionDate>
-              <text>Senate amendment proposed (on the floor): Amendment SA 7051 proposed by Senator Thune.</text>
+              <text>Senate amendment submitted</text>
               <type>Floor</type>
-              <actionCode>93000</actionCode>
+              <actionCode>91000</actionCode>
               <sourceSystem>
                 <code>9</code>
                 <name>Library of Congress</name>
@@ -2115,7 +2467,7 @@
           <originChamberCode>H</originChamberCode>
           <number>1520</number>
           <title>Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027</title>
-          <updateDateIncludingText>2026-12-11</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>6</count>
@@ -2241,8 +2593,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-12-09</actionDate>
-      <text>Motion by Senator Thune to refer to Senate Committee on Appropriations the House message to accompany H.R. 1520 with instructions to report back forthwith with the following amendment (SA 7053) made in Senate. (CR S6092)</text>
+      <actionDate>2026-12-11</actionDate>
+      <text>Presented to President.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

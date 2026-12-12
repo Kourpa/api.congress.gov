@@ -1,12 +1,13 @@
-<bill session="119" type="hc" number="128" updated="2026-12-11T19:19:43Z">
-  <state datetime="2026-12-10T17:41:36-05:00">PASS_OVER:HOUSE</state>
+<bill session="119" type="hc" number="128" updated="2026-12-12T11:56:32Z">
+  <state datetime="2026-12-11">PASSED:CONCURRENTRES</state>
   <status>
-    <unknown datetime="2026-12-10T17:41:36-05:00"/>
+    <unknown datetime="2026-12-11"/>
   </status>
   <introduced datetime="2026-12-10"/>
   <titles>
     <title type="display">Providing for corrections in the enrollment of H.R. 1520.</title>
     <title type="official" as="introduced">Providing for corrections in the enrollment of H.R. 1520.</title>
+    <title type="official">Providing for corrections in the enrollment of H.R. 1520.</title>
   </titles>
   <sponsor bioguide_id="N000189"/>
   <cosponsors/>
@@ -27,6 +28,12 @@
     </action>
     <action datetime="2026-12-10">
       <text>Received in the Senate.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote2" datetime="2026-12-11" where="s" result="pass" state="PASSED:CONCURRENTRES">
+      <text>Resolution agreed to in Senate without amendment by Unanimous Consent.</text>
+    </vote>
+    <action datetime="2026-12-11">
+      <text>Message on Senate action sent to the House.</text>
     </action>
   </actions>
   <committees/>

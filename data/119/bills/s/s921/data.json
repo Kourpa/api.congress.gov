@@ -149,6 +149,18 @@
       "references": [],
       "text": "Message on House action received in Senate and at desk: House amendment to Senate bill.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-11",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [],
+      "result": "pass",
+      "status": "PASSED:BILL",
+      "text": "Senate agreed to the House amendment to S. 921 by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "pingpong",
+      "where": "s"
     }
   ],
   "amendments": [],
@@ -310,7 +322,7 @@
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-11-30T15:17:20-05:00",
     "senate_passage_result": "pass",
-    "senate_passage_result_at": "2026-03-23",
+    "senate_passage_result_at": "2026-12-11",
     "vetoed": false
   },
   "introduced_at": "2025-03-10",
@@ -334,8 +346,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "PASS_BACK:HOUSE",
-  "status_at": "2026-11-30T15:17:20-05:00",
+  "status": "PASSED:BILL",
+  "status_at": "2026-12-11",
   "subjects": [
     "Drug, alcohol, tobacco use",
     "Emergency medical services and trauma care",
@@ -396,6 +408,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-08T12:03:30Z",
+  "updated_at": "2026-12-12T12:03:27Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s921.xml"
 }
