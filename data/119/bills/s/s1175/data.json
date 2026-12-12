@@ -65,13 +65,43 @@
       "acted_at": "2026-12-09",
       "action_code": "",
       "how": "by Voice Vote",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR S6104-6105",
+          "type": "consideration"
+        },
+        {
+          "reference": "CR S6104-6105",
+          "type": "text"
+        }
+      ],
       "result": "pass",
       "status": "PASS_OVER:SENATE",
       "text": "Passed Senate with an amendment by Voice Vote.",
       "type": "vote",
       "vote_type": "vote",
       "where": "s"
+    },
+    {
+      "acted_at": "2026-12-10",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10T16:07:17-05:00",
+      "action_code": "H14000",
+      "references": [],
+      "text": "Received in the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10T16:16:03-05:00",
+      "action_code": "H15000",
+      "references": [],
+      "text": "Held at the desk.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -261,6 +291,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-10T11:58:32Z",
+  "updated_at": "2026-12-11T16:32:45Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1175.xml"
 }

@@ -64,7 +64,12 @@
     {
       "acted_at": "2026-12-09",
       "action_code": "",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR S6090-6092",
+          "type": "consideration"
+        }
+      ],
       "text": "Measure laid before Senate by unanimous consent.",
       "type": "action"
     },
@@ -79,13 +84,39 @@
       "acted_at": "2026-12-09",
       "action_code": "",
       "how": "by Unanimous Consent",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR S6103-6104",
+          "type": "text of amendment in the nature of a substitute"
+        }
+      ],
       "result": "pass",
       "status": "PASS_OVER:SENATE",
       "text": "Passed Senate with an amendment by Unanimous Consent.",
       "type": "vote",
       "vote_type": "vote",
       "where": "s"
+    },
+    {
+      "acted_at": "2026-12-10",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10T16:07:18-05:00",
+      "action_code": "H14000",
+      "references": [],
+      "text": "Received in the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10T16:16:10-05:00",
+      "action_code": "H15000",
+      "references": [],
+      "text": "Held at the desk.",
+      "type": "action"
     }
   ],
   "amendments": [
@@ -219,6 +250,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-10T12:08:33Z",
+  "updated_at": "2026-12-11T16:12:58Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3792.xml"
 }

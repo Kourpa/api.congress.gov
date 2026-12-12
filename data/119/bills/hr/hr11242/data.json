@@ -17,6 +17,47 @@
       "status": "REFERRED",
       "text": "Referred to the House Committee on Transportation and Infrastructure.",
       "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-09",
+      "action_code": "",
+      "committees": [
+        "HSPW"
+      ],
+      "references": [],
+      "text": "Referred to the Subcommittee on Coast Guard and Maritime Transportation.",
+      "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-10",
+      "action_code": "",
+      "committees": [
+        "HSPW"
+      ],
+      "references": [],
+      "text": "Subcommittee on Coast Guard and Maritime Transportation Discharged",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10",
+      "action_code": "",
+      "committees": [
+        "HSPW"
+      ],
+      "references": [],
+      "text": "Committee Consideration and Mark-up Session Held",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10",
+      "action_code": "",
+      "committees": [
+        "HSPW"
+      ],
+      "references": [],
+      "status": "REPORTED",
+      "text": "Ordered to be Reported by Voice Vote.",
+      "type": "ordered-reported"
     }
   ],
   "amendments": [],
@@ -27,10 +68,21 @@
   "committees": [
     {
       "activity": [
+        "Markup By",
         "Referred To"
       ],
       "committee": "House Transportation and Infrastructure",
       "committee_id": "HSPW"
+    },
+    {
+      "activity": [
+        "discharged",
+        "referral"
+      ],
+      "committee": "House Transportation and Infrastructure",
+      "committee_id": "HSPW",
+      "subcommittee": "Subcommittee on Coast Guard and Maritime Transportation",
+      "subcommittee_id": "07"
     }
   ],
   "congress": "119",
@@ -48,7 +100,8 @@
   ],
   "enacted_as": null,
   "history": {
-    "active": false,
+    "active": true,
+    "active_at": "2026-12-10",
     "awaiting_signature": false,
     "enacted": false,
     "vetoed": false
@@ -67,8 +120,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "REFERRED",
-  "status_at": "2026-12-08",
+  "status": "REPORTED",
+  "status_at": "2026-12-10",
   "subjects": [],
   "subjects_top_term": null,
   "summary": null,
@@ -95,6 +148,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-09T09:23:25Z",
+  "updated_at": "2026-12-11T09:07:08Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11242.xml"
 }

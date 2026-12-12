@@ -1,7 +1,7 @@
-<bill session="119" type="h" number="11242" updated="2026-12-09T09:23:25Z">
-  <state datetime="2026-12-08">REFERRED</state>
+<bill session="119" type="h" number="11242" updated="2026-12-11T09:07:08Z">
+  <state datetime="2026-12-10">REPORTED</state>
   <status>
-    <introduced datetime="2026-12-08"/>
+    <unknown datetime="2026-12-10"/>
   </status>
   <introduced datetime="2026-12-08"/>
   <titles>
@@ -20,9 +20,22 @@
     <action datetime="2026-12-08" state="REFERRED">
       <text>Referred to the House Committee on Transportation and Infrastructure.</text>
     </action>
+    <action datetime="2026-12-09">
+      <text>Referred to the Subcommittee on Coast Guard and Maritime Transportation.</text>
+    </action>
+    <action datetime="2026-12-10">
+      <text>Subcommittee on Coast Guard and Maritime Transportation Discharged</text>
+    </action>
+    <action datetime="2026-12-10">
+      <text>Committee Consideration and Mark-up Session Held</text>
+    </action>
+    <action datetime="2026-12-10" state="REPORTED">
+      <text>Ordered to be Reported by Voice Vote.</text>
+    </action>
   </actions>
   <committees>
-    <committee code="HSPW" name="House Transportation and Infrastructure" subcommittee="" activity="Referred To"/>
+    <committee code="HSPW" name="House Transportation and Infrastructure" subcommittee="" activity="Markup By, Referred To"/>
+    <committee code="HSPW07" name="House Transportation and Infrastructure" subcommittee="Coast Guard and Maritime Transportation" activity="Discharged, Referral"/>
   </committees>
   <relatedbills/>
   <subjects/>

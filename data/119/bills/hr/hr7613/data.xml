@@ -1,11 +1,11 @@
-<bill session="119" type="h" number="7613" updated="2026-09-19T23:10:49Z">
-  <state datetime="2026-04-14T19:59:34-04:00">PASS_OVER:HOUSE</state>
+<bill session="119" type="h" number="7613" updated="2026-12-11T19:35:33Z">
+  <state datetime="2026-12-10">PASS_BACK:SENATE</state>
   <status>
-    <unknown datetime="2026-04-14T19:59:34-04:00"/>
+    <unknown datetime="2026-12-10"/>
   </status>
   <introduced datetime="2026-02-20"/>
   <titles>
-    <title type="display">ALERT Act</title>
+    <title type="display">ROTOR Act</title>
     <title type="short" as="introduced">Airspace Location and Enhanced Risk Transparency Act of 2026</title>
     <title type="short" as="introduced">ALERT Act</title>
     <title type="short" as="reported to house">Airspace Location and Enhanced Risk Transparency Act of 2026</title>
@@ -14,6 +14,8 @@
     <title type="short" as="passed house">ALERT Act</title>
     <title type="short">Airspace Location and Enhanced Risk Transparency Act of 2026</title>
     <title type="short">ALERT Act</title>
+    <title type="short">ROTOR Act</title>
+    <title type="short">Rotorcraft Operations Transparency and Oversight Reform Act</title>
     <title type="official" as="introduced">To require certain aircraft to be equipped with collision mitigation technology, to improve helicopter route safety and separation around airports, to update air traffic control processes and procedures, to address national airspace system safety in Department of Defense activities, and for other purposes.</title>
     <title type="official" as="amended by house">To require certain aircraft to be equipped and operating with collision prevention technology, to improve helicopter route safety and separation around airports, to update air traffic control processes and procedures, to address national airspace system safety in Department of Defense activities, and for other purposes</title>
     <title type="official">To require certain aircraft to be equipped and operating with collision prevention technology, to improve helicopter route safety and separation around airports, to update air traffic control processes and procedures, to address national airspace system safety in Department of Defense activities, and for other purposes.</title>
@@ -175,9 +177,23 @@
     <action datetime="2026-04-15">
       <text>Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.</text>
     </action>
+    <action datetime="2026-12-10">
+      <text>Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent.</text>
+    </action>
+    <action datetime="2026-12-10">
+      <text>Measure laid before Senate by unanimous consent.</text>
+      <reference ref="CR S6140" label="consideration"/>
+    </action>
+    <vote how="by Voice Vote" type="vote2" datetime="2026-12-10" where="s" result="pass" state="PASS_BACK:SENATE">
+      <text>Passed Senate with an amendment by Voice Vote.</text>
+      <reference ref="CR S6328-6346" label="text of amendment in the nature of a substitute"/>
+    </vote>
+    <action datetime="2026-12-10">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
   </actions>
   <committees>
-    <committee code="SSCM" name="Senate Commerce, Science, and Transportation" subcommittee="" activity="Referred To"/>
+    <committee code="SSCM" name="Senate Commerce, Science, and Transportation" subcommittee="" activity="Discharged From, Referred To"/>
     <committee code="HSPW" name="House Transportation and Infrastructure" subcommittee="" activity="Reported By, Markup By, Referred To"/>
     <committee code="HSPW05" name="House Transportation and Infrastructure" subcommittee="Aviation" activity="Discharged, Referral"/>
     <committee code="HSAS" name="House Armed Services" subcommittee="" activity="Reported By, Markup By, Referred To"/>
@@ -207,7 +223,9 @@
     <term name="Transportation safety and security"/>
     <term name="Virginia"/>
   </subjects>
-  <amendments/>
+  <amendments>
+    <amendment number="s7070"/>
+  </amendments>
   <summary date="2026-04-10T20:30:06Z" status="Reported to House">Airspace Location and Enhanced Risk Transparency Act of 2026 or the ALERT Act
 
 This bill addresses aviation safety by increasing requirements for aircraft tracking and communication using Automatic Dependent Surveillance-Broadcast (ADS-B) technology and expanding oversight. As background, ADS-B for broadcasting (Out) and receiving (In) transmits information (e.g., location and weather) among aircraft and air traffic control (ATC).

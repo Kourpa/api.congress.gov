@@ -99,7 +99,12 @@
     {
       "acted_at": "2026-12-09T19:58:17-05:00",
       "action_code": "H30000",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H6706-6707",
+          "type": "consideration"
+        }
+      ],
       "text": "Considered under suspension of the rules.",
       "type": "action"
     },
@@ -114,7 +119,12 @@
       "acted_at": "2026-12-09T20:03:19-05:00",
       "action_code": "H37300",
       "how": "by voice vote",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H6706",
+          "type": "text"
+        }
+      ],
       "result": "pass",
       "status": "PASS_OVER:HOUSE",
       "suspension": null,
@@ -128,6 +138,13 @@
       "action_code": "H38310",
       "references": [],
       "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10",
+      "action_code": "",
+      "references": [],
+      "text": "Received in the Senate.",
       "type": "action"
     }
   ],
@@ -252,6 +269,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-11T03:23:26Z",
+  "updated_at": "2026-12-11T17:26:29Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8674.xml"
 }

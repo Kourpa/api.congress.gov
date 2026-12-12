@@ -48,7 +48,12 @@
     {
       "acted_at": "2026-12-09T15:57:18-05:00",
       "action_code": "H30000",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H6670-6679",
+          "type": "consideration"
+        }
+      ],
       "text": "Considered under suspension of the rules.",
       "type": "action"
     },
@@ -63,7 +68,12 @@
       "acted_at": "2026-12-09T16:20:41-05:00",
       "action_code": "H37300",
       "how": "by voice vote",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H6670-6676",
+          "type": "text"
+        }
+      ],
       "result": "pass",
       "status": "PASS_OVER:HOUSE",
       "suspension": null,
@@ -85,9 +95,30 @@
       "references": [],
       "text": "The title of the measure was amended. Agreed to without objection.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10",
+      "action_code": "",
+      "references": [],
+      "text": "Received in the Senate.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10",
+      "action_code": "",
+      "references": [],
+      "text": "Read the first time. Placed on Senate Legislative Calendar under Read the First Time.",
+      "type": "action"
     }
   ],
-  "amendments": [],
+  "amendments": [
+    {
+      "amendment_id": "samdt7071-119",
+      "amendment_type": "samdt",
+      "chamber": "s",
+      "number": "7071"
+    }
+  ],
   "bill_id": "hr8730-119",
   "bill_type": "hr",
   "by_request": false,
@@ -1984,6 +2015,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-11T03:23:26Z",
+  "updated_at": "2026-12-11T16:46:56Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8730.xml"
 }

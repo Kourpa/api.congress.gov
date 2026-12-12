@@ -171,7 +171,12 @@
     {
       "acted_at": "2026-12-09T13:47:34-05:00",
       "action_code": "H40140",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H6646-6650",
+          "type": "consideration"
+        }
+      ],
       "text": "Mrs. Luna moved that the House suspend the rules and agree to the Senate amendment.",
       "type": "action"
     },
@@ -186,7 +191,12 @@
       "acted_at": "2026-12-09T13:55:57-05:00",
       "action_code": "H41610",
       "how": "by voice vote",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H6646-6649",
+          "type": "text"
+        }
+      ],
       "result": "pass",
       "status": "PASSED:BILL",
       "suspension": null,
@@ -377,6 +387,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-10T11:56:35Z",
+  "updated_at": "2026-12-11T16:37:59Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8463.xml"
 }

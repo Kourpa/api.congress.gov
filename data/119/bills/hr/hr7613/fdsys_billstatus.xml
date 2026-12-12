@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>7613</number>
-    <updateDate>2026-09-19T23:10:49Z</updateDate>
-    <updateDateIncludingText>2026-09-19T23:10:49Z</updateDateIncludingText>
+    <updateDate>2026-12-11T19:35:33Z</updateDate>
+    <updateDateIncludingText>2026-12-11T19:35:33Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -19,6 +19,10 @@
         <chamber>Senate</chamber>
         <type>Standing</type>
         <activities>
+          <item>
+            <name>Discharged From</name>
+            <date>2026-12-10T23:13:15Z</date>
+          </item>
           <item>
             <name>Referred To</name>
             <date>2026-04-15T17:32:58Z</date>
@@ -125,6 +129,70 @@
       </item>
     </relatedBills>
     <actions>
+      <item>
+        <actionDate>2026-12-10</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Message on Senate action sent to the House.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-10</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Passed Senate with an amendment by Voice Vote. (text of amendment in the nature of a substitute: CR S6328-6346)</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-10</actionDate>
+        <text>Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.</text>
+        <type>Floor</type>
+        <actionCode>17000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-10</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Measure laid before Senate by unanimous consent. (consideration: CR S6140)</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-10</actionDate>
+        <committees>
+          <item>
+            <systemCode>sscm00</systemCode>
+            <name>Commerce, Science, and Transportation Committee</name>
+          </item>
+        </committees>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent.</text>
+        <type>Discharge</type>
+      </item>
+      <item>
+        <actionDate>2026-12-10</actionDate>
+        <text>Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent.</text>
+        <type>Committee</type>
+        <actionCode>14500</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>sscm00</systemCode>
+            <name>Commerce, Science, and Transportation Committee</name>
+          </item>
+        </committees>
+      </item>
       <item>
         <actionDate>2026-04-15</actionDate>
         <committees>
@@ -1581,13 +1649,29 @@
         <text><![CDATA[<p><strong>Airspace Location and Enhanced Risk Transparency Act of 2026 or the ALERT Act</strong></p><p>This bill addresses aviation safety by increasing requirements for aircraft tracking and communication using Automatic Dependent Surveillance-Broadcast (ADS-B) technology and expanding oversight. As background, ADS-B for broadcasting (Out) and receiving (In) transmits information (e.g., location and weather) among aircraft and air traffic control (ATC).</p><p>The bill requires the Department of Defense (DOD) and the Department of Transportation (DOT) to enter into an agreement regarding the use of collision prevention technologies on DOD aircraft. The agreement must require the use of ADS-B Out as the default practice for DOD helicopters operating in the national airspace, unless such use would affect operational security. For DOD helicopters that are carrying out special missions in the Washington, DC, metropolitan area and are exempt from ADS-B Out transmission requirements, DOD must coordinate with DOT to conduct a safety risk assessment and implement appropriate mitigations.</p><p>By December 31, 2031, DOD aircraft (other than certain special mission aircraft) must be equipped with and operating integrated ADS-B In technology.</p><p>With respect to civil aircraft, by December 31, 2031, the Federal Aviation Administration (FAA) must generally require aircraft that are currently required to be equipped with ADS-B Out to also be equipped with ADS-B In.</p><p>Additionally, among other requirements, the FAA must</p><ul><li>establish time-on-position limits for supervisory ATC personnel;</li><li>establish a process to timely notify parties involved in certain near-miss incidents; and</li><li>evaluate and revise, as necessary, helicopter routes around Ronald Reagan Washington National Airport.</li></ul>]]></text>
       </summary>
     </summaries>
-    <title>ALERT Act</title>
+    <title>ROTOR Act</title>
     <titles>
       <item>
         <titleType>Display Title</titleType>
         <titleTypeCode>45</titleTypeCode>
-        <title>ALERT Act</title>
-        <updateDate>2026-09-19T23:10:49Z</updateDate>
+        <title>ROTOR Act</title>
+        <updateDate>2026-12-11T07:53:41Z</updateDate>
+      </item>
+      <item>
+        <titleType>Short Title(s) from Engrossed Amendment Senate bill text</titleType>
+        <titleTypeCode>250</titleTypeCode>
+        <title>ROTOR Act</title>
+        <updateDate>2026-12-11T07:53:39Z</updateDate>
+        <billTextVersionName>Engrossed Amendment Senate</billTextVersionName>
+        <billTextVersionCode>EAS</billTextVersionCode>
+      </item>
+      <item>
+        <titleType>Short Title(s) from Engrossed Amendment Senate bill text</titleType>
+        <titleTypeCode>250</titleTypeCode>
+        <title>Rotorcraft Operations Transparency and Oversight Reform Act</title>
+        <updateDate>2026-12-11T07:53:39Z</updateDate>
+        <billTextVersionName>Engrossed Amendment Senate</billTextVersionName>
+        <billTextVersionCode>EAS</billTextVersionCode>
       </item>
       <item>
         <titleType>Short Titles from RFS (Referred to Senate) bill text</titleType>
@@ -1650,7 +1734,7 @@
       <item>
         <titleType>Short Title(s) as Reported to House</titleType>
         <titleTypeCode>102</titleTypeCode>
-        <title>ALERT Act</title>
+        <title>Airspace Location and Enhanced Risk Transparency Act of 2026</title>
         <updateDate>2026-04-10T03:38:21Z</updateDate>
         <chamberCode>H</chamberCode>
         <chamberName>House</chamberName>
@@ -1660,7 +1744,7 @@
       <item>
         <titleType>Short Title(s) as Reported to House</titleType>
         <titleTypeCode>102</titleTypeCode>
-        <title>Airspace Location and Enhanced Risk Transparency Act of 2026</title>
+        <title>ALERT Act</title>
         <updateDate>2026-04-10T03:38:21Z</updateDate>
         <chamberCode>H</chamberCode>
         <chamberName>House</chamberName>
@@ -1670,7 +1754,7 @@
       <item>
         <titleType>Short Title(s) as Introduced</titleType>
         <titleTypeCode>101</titleTypeCode>
-        <title>ALERT Act</title>
+        <title>Airspace Location and Enhanced Risk Transparency Act of 2026</title>
         <updateDate>2026-03-10T06:23:32Z</updateDate>
         <billTextVersionName>Introduced in House</billTextVersionName>
         <billTextVersionCode>IH</billTextVersionCode>
@@ -1678,7 +1762,7 @@
       <item>
         <titleType>Short Title(s) as Introduced</titleType>
         <titleTypeCode>101</titleTypeCode>
-        <title>Airspace Location and Enhanced Risk Transparency Act of 2026</title>
+        <title>ALERT Act</title>
         <updateDate>2026-03-10T06:23:32Z</updateDate>
         <billTextVersionName>Introduced in House</billTextVersionName>
         <billTextVersionCode>IH</billTextVersionCode>
@@ -1692,7 +1776,268 @@
         <billTextVersionCode>IH</billTextVersionCode>
       </item>
     </titles>
+    <amendments>
+      <amendment>
+        <number>7070</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <purpose>In the nature of a substitute.</purpose>
+        <updateDate>2026-12-11T18:36:56Z</updateDate>
+        <latestAction>
+          <actionDate>2026-12-10</actionDate>
+          <text>Amendment SA 7070 agreed to in Senate by Unanimous Consent.</text>
+          <links>
+            <link>
+              <name>SA 7070</name>
+              <url>https://www.congress.gov/amendment/119th-congress/senate-amendment/7070</url>
+            </link>
+          </links>
+        </latestAction>
+        <sponsors>
+          <item>
+            <bioguideId>C001098</bioguideId>
+            <fullName>Sen. Cruz, Ted [R-TX]</fullName>
+            <firstName>Ted</firstName>
+            <lastName>Cruz</lastName>
+            <party>R</party>
+            <state>TX</state>
+          </item>
+        </sponsors>
+        <onBehalfOfSponsor>
+          <item>
+            <bioguideId>M000934</bioguideId>
+            <fullName>Sen. Moran, Jerry [R-KS]</fullName>
+            <firstName>Jerry</firstName>
+            <lastName>Moran</lastName>
+            <party>R</party>
+            <state>KS</state>
+            <type>Submitted on behalf of</type>
+          </item>
+          <item>
+            <bioguideId>M000934</bioguideId>
+            <fullName>Sen. Moran, Jerry [R-KS]</fullName>
+            <firstName>Jerry</firstName>
+            <lastName>Moran</lastName>
+            <party>R</party>
+            <state>KS</state>
+            <type>Proposed on behalf of</type>
+          </item>
+        </onBehalfOfSponsor>
+        <cosponsors>
+          <countIncludingWithdrawnCosponsors>12</countIncludingWithdrawnCosponsors>
+          <count>12</count>
+          <item>
+            <bioguideId>C000127</bioguideId>
+            <fullName>Sen. Cantwell, Maria [D-WA]</fullName>
+            <firstName>Maria</firstName>
+            <lastName>Cantwell</lastName>
+            <party>D</party>
+            <state>WA</state>
+            <sponsorshipDate>2026-12-10</sponsorshipDate>
+            <isOriginalCosponsor>True</isOriginalCosponsor>
+          </item>
+          <item>
+            <bioguideId>M000934</bioguideId>
+            <fullName>Sen. Moran, Jerry [R-KS]</fullName>
+            <firstName>Jerry</firstName>
+            <lastName>Moran</lastName>
+            <party>R</party>
+            <state>KS</state>
+            <sponsorshipDate>2026-12-10</sponsorshipDate>
+            <isOriginalCosponsor>True</isOriginalCosponsor>
+          </item>
+          <item>
+            <bioguideId>D000622</bioguideId>
+            <fullName>Sen. Duckworth, Tammy [D-IL]</fullName>
+            <firstName>Tammy</firstName>
+            <lastName>Duckworth</lastName>
+            <party>D</party>
+            <state>IL</state>
+            <sponsorshipDate>2026-12-10</sponsorshipDate>
+            <isOriginalCosponsor>True</isOriginalCosponsor>
+          </item>
+          <item>
+            <bioguideId>B001305</bioguideId>
+            <fullName>Sen. Budd, Ted [R-NC]</fullName>
+            <firstName>Ted</firstName>
+            <lastName>Budd</lastName>
+            <party>R</party>
+            <state>NC</state>
+            <sponsorshipDate>2026-12-10</sponsorshipDate>
+            <isOriginalCosponsor>True</isOriginalCosponsor>
+          </item>
+          <item>
+            <bioguideId>W000790</bioguideId>
+            <fullName>Sen. Warnock, Raphael G. [D-GA]</fullName>
+            <firstName>Raphael</firstName>
+            <lastName>Warnock</lastName>
+            <party>D</party>
+            <state>GA</state>
+            <sponsorshipDate>2026-12-10</sponsorshipDate>
+            <isOriginalCosponsor>True</isOriginalCosponsor>
+          </item>
+          <item>
+            <bioguideId>C001047</bioguideId>
+            <fullName>Sen. Capito, Shelley Moore [R-WV]</fullName>
+            <firstName>Shelley</firstName>
+            <lastName>Capito</lastName>
+            <party>R</party>
+            <state>WV</state>
+            <middleName>Moore</middleName>
+            <sponsorshipDate>2026-12-10</sponsorshipDate>
+            <isOriginalCosponsor>True</isOriginalCosponsor>
+          </item>
+          <item>
+            <bioguideId>B001277</bioguideId>
+            <fullName>Sen. Blumenthal, Richard [D-CT]</fullName>
+            <firstName>Richard</firstName>
+            <lastName>Blumenthal</lastName>
+            <party>D</party>
+            <state>CT</state>
+            <sponsorshipDate>2026-12-10</sponsorshipDate>
+            <isOriginalCosponsor>True</isOriginalCosponsor>
+          </item>
+          <item>
+            <bioguideId>S001232</bioguideId>
+            <fullName>Sen. Sheehy, Tim [R-MT]</fullName>
+            <firstName>Tim</firstName>
+            <lastName>Sheehy</lastName>
+            <party>R</party>
+            <state>MT</state>
+            <sponsorshipDate>2026-12-10</sponsorshipDate>
+            <isOriginalCosponsor>True</isOriginalCosponsor>
+          </item>
+          <item>
+            <bioguideId>W000800</bioguideId>
+            <fullName>Sen. Welch, Peter [D-VT]</fullName>
+            <firstName>Peter</firstName>
+            <lastName>Welch</lastName>
+            <party>D</party>
+            <state>VT</state>
+            <sponsorshipDate>2026-12-10</sponsorshipDate>
+            <isOriginalCosponsor>True</isOriginalCosponsor>
+          </item>
+          <item>
+            <bioguideId>C001114</bioguideId>
+            <fullName>Sen. Curtis, John R. [R-UT]</fullName>
+            <firstName>John</firstName>
+            <lastName>Curtis</lastName>
+            <party>R</party>
+            <state>UT</state>
+            <sponsorshipDate>2026-12-10</sponsorshipDate>
+            <isOriginalCosponsor>True</isOriginalCosponsor>
+          </item>
+          <item>
+            <bioguideId>B001303</bioguideId>
+            <fullName>Sen. Blunt Rochester, Lisa [D-DE]</fullName>
+            <firstName>Lisa</firstName>
+            <lastName>Blunt Rochester</lastName>
+            <party>D</party>
+            <state>DE</state>
+            <sponsorshipDate>2026-12-10</sponsorshipDate>
+            <isOriginalCosponsor>True</isOriginalCosponsor>
+          </item>
+          <item>
+            <bioguideId>W000805</bioguideId>
+            <fullName>Sen. Warner, Mark R. [D-VA]</fullName>
+            <firstName>Mark</firstName>
+            <lastName>Warner</lastName>
+            <party>D</party>
+            <state>VA</state>
+            <middleName>R.</middleName>
+            <sponsorshipDate>2026-12-10</sponsorshipDate>
+            <isOriginalCosponsor>True</isOriginalCosponsor>
+          </item>
+        </cosponsors>
+        <proposedDate>2026-12-10T05:00:00Z</proposedDate>
+        <submittedDate>2026-12-10T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>HR</type>
+          <originChamber>House</originChamber>
+          <originChamberCode>H</originChamberCode>
+          <number>7613</number>
+          <title>ROTOR Act</title>
+          <updateDateIncludingText>2026-12-11</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>6</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-10</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Amendment SA 7070 agreed to in Senate by Unanimous Consent.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-10</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Amendment SA 7070 proposed by Senator Moran for Senator Cruz. In the nature of a substitute. (consideration: CR S6140)</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-10</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-10</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-10</actionDate>
+              <text>Senate amendment proposed (on the floor): Amendment SA 7070 proposed by Senator Moran for Senator Cruz.</text>
+              <type>Floor</type>
+              <actionCode>93000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-10</actionDate>
+              <text>Senate amendment agreed to: Amendment SA 7070 agreed to in Senate by Unanimous Consent.</text>
+              <type>Floor</type>
+              <actionCode>94000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
+      </amendment>
+    </amendments>
     <textVersions>
+      <item>
+        <type>Engrossed Amendment Senate</type>
+        <date>2026-12-10T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr7613eas/xml/BILLS-119hr7613eas.xml</url>
+          </item>
+        </formats>
+      </item>
       <item>
         <type>Referred in Senate</type>
         <date>2026-04-15T04:00:00Z</date>
@@ -1731,8 +2076,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-04-15</actionDate>
-      <text>Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.</text>
+      <actionDate>2026-12-10</actionDate>
+      <text>Message on Senate action sent to the House.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

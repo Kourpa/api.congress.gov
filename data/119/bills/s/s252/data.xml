@@ -1,15 +1,17 @@
-<bill session="119" type="s" number="252" updated="2026-09-23T20:44:14Z">
-  <state datetime="2026-08-06">REPORTED</state>
+<bill session="119" type="s" number="252" updated="2026-12-11T18:37:27Z">
+  <state datetime="2026-12-10">PASS_OVER:SENATE</state>
   <status>
-    <unknown datetime="2026-08-06"/>
+    <unknown datetime="2026-12-10"/>
   </status>
   <introduced datetime="2025-01-24"/>
   <titles>
+    <title type="display">GOOD Act</title>
     <title type="short" as="introduced">GOOD Act</title>
     <title type="short" as="introduced">Guidance Out Of Darkness Act</title>
     <title type="short" as="reported to senate">GOOD Act</title>
     <title type="short" as="reported to senate">Guidance Out Of Darkness Act</title>
-    <title type="display">GOOD Act</title>
+    <title type="short" as="passed senate">GOOD Act</title>
+    <title type="short" as="passed senate">Guidance Out Of Darkness Act</title>
     <title type="official" as="introduced">A bill to increase access to agency guidance documents.</title>
   </titles>
   <sponsor bioguide_id="J000293"/>
@@ -46,6 +48,26 @@
     <calendar datetime="2026-09-14" calendar="Senate Legislative" under="General Orders" number="565">
       <text>Placed on Senate Legislative Calendar under General Orders. Calendar No. 565.</text>
     </calendar>
+    <action datetime="2026-12-10">
+      <text>Measure laid before Senate by unanimous consent.</text>
+      <reference ref="CR S6139-6140" label="consideration"/>
+    </action>
+    <action datetime="2026-12-10">
+      <text>The committee substitute withdrawn by Unanimous Consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-10" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate with an amendment by Unanimous Consent.</text>
+      <reference ref="CR S6139-6140" label="text of amendment in the nature of a substitute"/>
+    </vote>
+    <action datetime="2026-12-10">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
+    <action datetime="2026-12-10T19:46:11-05:00">
+      <text>Received in the House.</text>
+    </action>
+    <action datetime="2026-12-10T19:46:12-05:00">
+      <text>Held at the desk.</text>
+    </action>
   </actions>
   <committees>
     <committee code="SSGA" name="Senate Homeland Security and Governmental Affairs" subcommittee="" activity="Reported By, Markup By, Referred To"/>
@@ -59,7 +81,9 @@
     <term name="Administrative law and regulatory procedures"/>
     <term name="Government information and archives"/>
   </subjects>
-  <amendments/>
+  <amendments>
+    <amendment number="s7068"/>
+  </amendments>
   <summary date="2025-05-23T14:39:08Z" status="Introduced in Senate">Guidance Out Of Darkness Act or the GOOD Act
 
 This bill establishes requirements concerning the posting of agency guidance documents. Specifically, an agency must publish guidance documents online on the dates they are issued, publish all of its guidance documents that are in effect in a single location on a designated website, display a hyperlink on its website that provides access to the guidance documents on such website, and indicate on such website if a guidance document has been rescinded.

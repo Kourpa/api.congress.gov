@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>3792</number>
-    <updateDate>2026-12-10T12:08:33Z</updateDate>
-    <updateDateIncludingText>2026-12-10T17:36:34Z</updateDateIncludingText>
+    <updateDate>2026-12-11T16:12:58Z</updateDate>
+    <updateDateIncludingText>2026-12-11T16:12:58Z</updateDateIncludingText>
     <originChamber>Senate</originChamber>
     <originChamberCode>S</originChamberCode>
     <type>S</type>
@@ -65,11 +65,41 @@
     </relatedBills>
     <actions>
       <item>
+        <actionDate>2026-12-10</actionDate>
+        <actionTime>16:16:10</actionTime>
+        <text>Held at the desk.</text>
+        <type>Floor</type>
+        <actionCode>H15000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-10</actionDate>
+        <actionTime>16:07:18</actionTime>
+        <text>Received in the House.</text>
+        <type>Floor</type>
+        <actionCode>H14000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-10</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Message on Senate action sent to the House.</text>
+        <type>Floor</type>
+      </item>
+      <item>
         <actionDate>2026-12-09</actionDate>
         <sourceSystem>
           <name>Senate</name>
         </sourceSystem>
-        <text>Passed Senate with an amendment by Unanimous Consent.</text>
+        <text>Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6103-6104)</text>
         <type>Floor</type>
       </item>
       <item>
@@ -95,7 +125,7 @@
         <sourceSystem>
           <name>Senate</name>
         </sourceSystem>
-        <text>Measure laid before Senate by unanimous consent.</text>
+        <text>Measure laid before Senate by unanimous consent. (consideration: CR S6090-6092)</text>
         <type>Floor</type>
       </item>
       <item>
@@ -274,7 +304,7 @@
         <titleType>Display Title</titleType>
         <titleTypeCode>45</titleTypeCode>
         <title>Water Project Navigators Act</title>
-        <updateDate>2026-12-10T11:58:32Z</updateDate>
+        <updateDate>2026-12-11T12:03:34Z</updateDate>
       </item>
       <item>
         <titleType>Short Title(s) as Passed Senate</titleType>
@@ -319,7 +349,7 @@
         <congress>119</congress>
         <type>SAMDT</type>
         <purpose>In the nature of a substitute.</purpose>
-        <updateDate>2026-12-10T12:08:33Z</updateDate>
+        <updateDate>2026-12-11T16:12:58Z</updateDate>
         <latestAction>
           <actionDate>2026-12-09</actionDate>
           <text>Amendment SA 7056 agreed to in Senate by Unanimous Consent.</text>
@@ -362,7 +392,7 @@
           <originChamberCode>S</originChamberCode>
           <number>3792</number>
           <title>Water Project Navigators Act</title>
-          <updateDateIncludingText>2026-12-10</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-11</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>6</count>
@@ -382,7 +412,7 @@
                 <code>0</code>
                 <name>Senate</name>
               </sourceSystem>
-              <text>Amendment SA 7056 proposed by Senator Hickenlooper. In the nature of a substitute.</text>
+              <text>Amendment SA 7056 proposed by Senator Hickenlooper. In the nature of a substitute. (consideration: CR S6092)</text>
               <type>Floor</type>
             </item>
             <item>
@@ -461,8 +491,9 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-12-09</actionDate>
-      <text>Passed Senate with an amendment by Unanimous Consent.</text>
+      <actionDate>2026-12-10</actionDate>
+      <text>Held at the desk.</text>
+      <actionTime>16:16:10</actionTime>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

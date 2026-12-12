@@ -102,7 +102,12 @@
     {
       "acted_at": "2026-12-09T19:26:34-05:00",
       "action_code": "H30000",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H6700-6702",
+          "type": "consideration"
+        }
+      ],
       "text": "Considered under suspension of the rules.",
       "type": "action"
     },
@@ -117,7 +122,12 @@
       "acted_at": "2026-12-09T19:34:21-05:00",
       "action_code": "H37300",
       "how": "by voice vote",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H6700-6702",
+          "type": "text"
+        }
+      ],
       "result": "pass",
       "status": "PASSED:BILL",
       "suspension": null,
@@ -299,6 +309,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-10T09:06:50Z",
+  "updated_at": "2026-12-11T17:12:03Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s861.xml"
 }

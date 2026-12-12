@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>1051</number>
-    <updateDate>2026-12-10T11:58:31Z</updateDate>
-    <updateDateIncludingText>2026-12-10T17:06:56Z</updateDateIncludingText>
+    <updateDate>2026-12-11T19:43:39Z</updateDate>
+    <updateDateIncludingText>2026-12-11T19:43:39Z</updateDateIncludingText>
     <originChamber>Senate</originChamber>
     <originChamberCode>S</originChamberCode>
     <type>S</type>
@@ -89,6 +89,32 @@
       </item>
     </relatedBills>
     <actions>
+      <item>
+        <actionDate>2026-12-10</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Message on Senate action sent to the House.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-10</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Senate agreed to the House amendment to S. 1051 by Unanimous Consent. (CR S6132)</text>
+        <type>ResolvingDifferences</type>
+      </item>
+      <item>
+        <actionDate>2026-12-10</actionDate>
+        <text>Resolving differences -- Senate actions: Senate agreed to the House amendment to S. 1051 by Unanimous Consent.</text>
+        <type>NotUsed</type>
+        <actionCode>20500</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
       <item>
         <actionDate>2026-12-09</actionDate>
         <sourceSystem>
@@ -495,7 +521,17 @@
         <titleType>Display Title</titleType>
         <titleTypeCode>45</titleTypeCode>
         <title>Historic Greenwood District—Black Wall Street National Monument Establishment Act</title>
-        <updateDate>2026-12-10T11:58:31Z</updateDate>
+        <updateDate>2026-12-11T11:58:33Z</updateDate>
+      </item>
+      <item>
+        <titleType>Short Titles from ENR (Enrolled) bill text</titleType>
+        <titleTypeCode>147</titleTypeCode>
+        <title>Historic Greenwood District—Black Wall Street National Monument Establishment Act</title>
+        <updateDate>2026-12-11T07:53:40Z</updateDate>
+        <chamberCode>J</chamberCode>
+        <chamberName>Joint</chamberName>
+        <billTextVersionName>Enrolled Bill</billTextVersionName>
+        <billTextVersionCode>ENR</billTextVersionCode>
       </item>
       <item>
         <titleType>Short Title(s) from Engrossed Amendment House bill text</titleType>
@@ -554,6 +590,19 @@
     </titles>
     <textVersions>
       <item>
+        <type>Enrolled Bill</type>
+        <date/>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119s1051enr/uslm/BILLS-119s1051enr.xml</url>
+            <type>United States Legislative Markup</type>
+          </item>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119s1051enr/xml/BILLS-119s1051enr.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
         <type>Reported in House</type>
         <date>2026-12-08T05:00:00Z</date>
         <formats>
@@ -600,8 +649,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-12-09</actionDate>
-      <text>Message on House action received in Senate and at desk: House amendment to Senate bill.</text>
+      <actionDate>2026-12-10</actionDate>
+      <text>Message on Senate action sent to the House.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

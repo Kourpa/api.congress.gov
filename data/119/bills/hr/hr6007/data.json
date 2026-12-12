@@ -88,6 +88,33 @@
       "references": [],
       "text": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
       "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-10",
+      "action_code": "",
+      "committees": [
+        "SSVA"
+      ],
+      "references": [],
+      "text": "Senate Committee on Veterans' Affairs discharged by Unanimous Consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [
+        {
+          "reference": "CR S6150",
+          "type": "consideration"
+        }
+      ],
+      "result": "pass",
+      "status": "PASSED:BILL",
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote2",
+      "where": "s"
     }
   ],
   "amendments": [],
@@ -98,6 +125,7 @@
   "committees": [
     {
       "activity": [
+        "Discharged From",
         "Referred To"
       ],
       "committee": "Senate Veterans' Affairs",
@@ -241,6 +269,8 @@
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-07-15T11:17:50-04:00",
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-10",
     "vetoed": false
   },
   "introduced_at": "2025-11-10",
@@ -257,8 +287,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "PASS_OVER:HOUSE",
-  "status_at": "2026-07-15T11:17:50-04:00",
+  "status": "PASSED:BILL",
+  "status_at": "2026-12-10",
   "subjects": [
     "Armed forces and national security",
     "Congressional tributes",
@@ -296,6 +326,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-09-22T18:38:26Z",
+  "updated_at": "2026-12-11T18:44:46Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6007.xml"
 }

@@ -17,6 +17,88 @@
       "status": "REFERRED",
       "text": "Referred to the House Committee on Foreign Affairs.",
       "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-10T15:57:28-05:00",
+      "action_code": "H8D000",
+      "bill_ids": [
+        "hcres126-119"
+      ],
+      "references": [],
+      "text": "ORDER OF PROCEDURE - Mr. Mast asked unanimous consent that, it be in order at any time to consider H. Con. Res. 126 in the House if called up by the chair of the Committee on Foreign Affairs or his designee; that the concurrent resolution be considered as read; and that the previous question be considered as ordered on the concurrent resolution to adoption without intervening motion except for one hour of debate equally divided and controlled by Representative Mast of Florida, Representative Meeks of New York, and Representative Massie of Kentucky or their respective designees. Agreed to without objection.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10T15:58:52-05:00",
+      "action_code": "H30800",
+      "references": [],
+      "text": "Consideration initiated pursuant to a previous order of the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10T15:59:13-05:00",
+      "action_code": "H30000",
+      "references": [
+        {
+          "reference": "CR H6842-6849",
+          "type": "consideration"
+        }
+      ],
+      "text": "Considered pursuant to a previous order of the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10T15:59:16-05:00",
+      "action_code": "H8D000",
+      "bill_ids": [
+        "hcres126-119"
+      ],
+      "references": [],
+      "text": "DEBATE - The House proceeded with one hour of debate on H. Con. Res. 126.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10T16:08:15-05:00",
+      "action_code": "H8D000",
+      "bill_ids": [
+        "hcres126-119"
+      ],
+      "references": [],
+      "text": "DEBATE - The House resumed debate on H. Con. Res. 126.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10T17:01:45-05:00",
+      "action_code": "H35000",
+      "references": [],
+      "text": "The previous question was ordered pursuant to a previous order of the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10T17:39:09-05:00",
+      "action_code": "H37100",
+      "how": "roll",
+      "references": [
+        {
+          "reference": "CR H6842",
+          "type": "text"
+        }
+      ],
+      "result": "pass",
+      "roll": "354",
+      "status": "PASS_OVER:HOUSE",
+      "suspension": null,
+      "text": "On agreeing to the resolution Agreed to by the Yeas and Nays: 213 - 208 (Roll no. 354).",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-10T17:39:11-05:00",
+      "action_code": "H38310",
+      "references": [],
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -48,9 +130,12 @@
   ],
   "enacted_as": null,
   "history": {
-    "active": false,
+    "active": true,
+    "active_at": "2026-12-10T15:57:28-05:00",
     "awaiting_signature": false,
     "enacted": false,
+    "house_passage_result": "pass",
+    "house_passage_result_at": "2026-12-10T17:39:09-05:00",
     "vetoed": false
   },
   "introduced_at": "2026-11-10",
@@ -104,8 +189,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "REFERRED",
-  "status_at": "2026-11-10",
+  "status": "PASS_OVER:HOUSE",
+  "status_at": "2026-12-10T17:39:09-05:00",
   "subjects": [
     "International affairs"
   ],
@@ -132,6 +217,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-10T14:26:58Z",
+  "updated_at": "2026-12-11T19:18:59Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hconres/BILLSTATUS-119hconres126.xml"
 }

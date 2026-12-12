@@ -169,6 +169,16 @@
       "status": "ENACTED:SIGNED",
       "text": "Signed by President.",
       "type": "signed"
+    },
+    {
+      "acted_at": "2026-12-09",
+      "action_code": "E40000",
+      "congress": "119",
+      "law": "public",
+      "number": "160",
+      "references": [],
+      "text": "Became Public Law No: 119-160.",
+      "type": "enacted"
     }
   ],
   "amendments": [],
@@ -218,13 +228,17 @@
       "withdrawn_at": null
     }
   ],
-  "enacted_as": null,
+  "enacted_as": {
+    "congress": "119",
+    "law_type": "public",
+    "number": "160"
+  },
   "history": {
     "active": true,
     "active_at": "2025-12-02",
-    "awaiting_signature": true,
-    "awaiting_signature_since": "2026-12-09",
-    "enacted": false,
+    "awaiting_signature": false,
+    "enacted": true,
+    "enacted_at": "2026-12-09",
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-02-23T16:41:44-05:00",
     "senate_passage_result": "pass",
@@ -331,6 +345,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-10T15:10:38Z",
+  "updated_at": "2026-12-11T14:08:19Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5235.xml"
 }

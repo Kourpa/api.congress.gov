@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="5645" updated="2026-12-11T03:23:25Z">
+<bill session="119" type="h" number="5645" updated="2026-12-11T17:00:11Z">
   <state datetime="2026-12-09T19:19:48-05:00">PASS_OVER:HOUSE</state>
   <status>
     <unknown datetime="2026-12-09T19:19:48-05:00"/>
@@ -105,18 +105,24 @@
     </action>
     <action datetime="2026-12-09T19:09:09-05:00">
       <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H6696-6699" label="consideration"/>
     </action>
     <action datetime="2026-12-09T19:09:11-05:00">
       <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 5645.</text>
     </action>
     <vote how="by voice vote" type="vote" datetime="2026-12-09T19:19:48-05:00" where="h" result="pass" state="PASS_OVER:HOUSE">
       <text>On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.</text>
+      <reference ref="CR H6696-6698" label="text"/>
     </vote>
     <action datetime="2026-12-09T19:19:53-05:00">
       <text>Motion to reconsider laid on the table Agreed to without objection.</text>
     </action>
+    <action datetime="2026-12-10">
+      <text>Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.</text>
+    </action>
   </actions>
   <committees>
+    <committee code="SSGA" name="Senate Homeland Security and Governmental Affairs" subcommittee="" activity="Referred To"/>
     <committee code="HSHM" name="House Homeland Security" subcommittee="" activity="Discharged From, Referred To"/>
     <committee code="HSHM12" name="House Homeland Security" subcommittee="Emergency Management and Technology" activity="Referral"/>
     <committee code="HSPW" name="House Transportation and Infrastructure" subcommittee="" activity="Reported By, Markup By, Referred To"/>

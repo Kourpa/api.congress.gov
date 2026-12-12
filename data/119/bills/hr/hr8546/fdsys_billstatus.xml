@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>8546</number>
-    <updateDate>2026-12-11T03:23:26Z</updateDate>
-    <updateDateIncludingText>2026-12-11T04:03:37Z</updateDateIncludingText>
+    <updateDate>2026-12-11T17:30:36Z</updateDate>
+    <updateDateIncludingText>2026-12-11T17:30:36Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -13,6 +13,18 @@
     <legislationUrl>https://www.congress.gov/bill/119th-congress/house-bill/8546</legislationUrl>
     <constitutionalAuthorityStatementText><![CDATA[<pre>[Congressional Record Volume 172, Number 74 (Tuesday, April 28, 2026)][House]From the Congressional Record Online through the Government Publishing Office [<a href="https://www.gpo.gov">www.gpo.gov</a>]By Mr. ISSA:H.R. 8546.Congress has the power to enact this legislation pursuantto the following:Article 1, Section 8, Clause 18[Page H3133]</pre>]]></constitutionalAuthorityStatementText>
     <committees>
+      <item>
+        <systemCode>slia00</systemCode>
+        <name>Indian Affairs Committee</name>
+        <chamber>Senate</chamber>
+        <type>Other</type>
+        <activities>
+          <item>
+            <name>Referred To</name>
+            <date>2026-12-11T00:25:34Z</date>
+          </item>
+        </activities>
+      </item>
       <item>
         <systemCode>hsii00</systemCode>
         <name>Natural Resources Committee</name>
@@ -74,6 +86,20 @@
     </relatedBills>
     <actions>
       <item>
+        <actionDate>2026-12-10</actionDate>
+        <committees>
+          <item>
+            <systemCode>slia00</systemCode>
+            <name>Indian Affairs Committee</name>
+          </item>
+        </committees>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Received in the Senate and Read twice and referred to the Committee on Indian Affairs.</text>
+        <type>IntroReferral</type>
+      </item>
+      <item>
         <actionDate>2026-12-09</actionDate>
         <actionTime>20:39:26</actionTime>
         <text>Motion to reconsider laid on the table Agreed to without objection.</text>
@@ -87,7 +113,7 @@
       <item>
         <actionDate>2026-12-09</actionDate>
         <actionTime>20:39:22</actionTime>
-        <text>On motion to suspend the rules and pass the bill Agreed to by voice vote.</text>
+        <text>On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6715)</text>
         <type>Floor</type>
         <actionCode>H37300</actionCode>
         <sourceSystem>
@@ -120,7 +146,7 @@
       <item>
         <actionDate>2026-12-09</actionDate>
         <actionTime>20:35:58</actionTime>
-        <text>Considered under suspension of the rules.</text>
+        <text>Considered under suspension of the rules. (consideration: CR H6715)</text>
         <type>Floor</type>
         <actionCode>H30000</actionCode>
         <sourceSystem>
@@ -425,9 +451,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-12-09</actionDate>
-      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
-      <actionTime>20:39:26</actionTime>
+      <actionDate>2026-12-10</actionDate>
+      <text>Received in the Senate and Read twice and referred to the Committee on Indian Affairs.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

@@ -1,7 +1,7 @@
-<bill session="119" type="h" number="2290" updated="2026-09-08T18:09:59Z">
-  <state datetime="2025-12-09T16:05:43-05:00">PASS_OVER:HOUSE</state>
+<bill session="119" type="h" number="2290" updated="2026-12-11T19:30:46Z">
+  <state datetime="2026-12-10">PASS_BACK:SENATE</state>
   <status>
-    <unknown datetime="2025-12-09T16:05:43-05:00"/>
+    <unknown datetime="2026-12-10"/>
   </status>
   <introduced datetime="2025-03-24"/>
   <titles>
@@ -106,9 +106,23 @@
     <action datetime="2025-12-10">
       <text>Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.</text>
     </action>
+    <action datetime="2026-12-10">
+      <text>Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.</text>
+    </action>
+    <action datetime="2026-12-10">
+      <text>Measure laid before Senate by unanimous consent.</text>
+      <reference ref="CR S6117-6118" label="consideration"/>
+    </action>
+    <vote how="by Unanimous Consent" type="vote2" datetime="2026-12-10" where="s" result="pass" state="PASS_BACK:SENATE">
+      <text>Passed Senate with amendments by Unanimous Consent.</text>
+      <reference ref="CR S6117-6118" label="text"/>
+    </vote>
+    <action datetime="2026-12-10">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
   </actions>
   <committees>
-    <committee code="SSEG" name="Senate Energy and Natural Resources" subcommittee="" activity="Referred To"/>
+    <committee code="SSEG" name="Senate Energy and Natural Resources" subcommittee="" activity="Discharged From, Referred To"/>
     <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Reported By, Markup By, Discharged, Referred To"/>
     <committee code="HSII10" name="House Natural Resources" subcommittee="Federal Lands" activity="Hearings By (Subcommittee), Referral"/>
   </committees>
@@ -121,7 +135,9 @@
     <term name="Monuments and memorials"/>
     <term name="U.S. history"/>
   </subjects>
-  <amendments/>
+  <amendments>
+    <amendment number="s7061"/>
+  </amendments>
   <summary date="2025-12-09T13:36:37Z" status="Reported to House">World War II Women's Memorial Location Act
 
 This bill allows the commemorative work for women who worked on the home front during World War II to be located in either (1) the Reserve, an area that generally extends from the United States Capitol to the Lincoln Memorial, and from the White House to the Jefferson Memorial; or (2) the area just outside the Reserve, known as Area I. (This map shows the Reserve in red and Area I in yellow.)</summary>

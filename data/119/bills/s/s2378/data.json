@@ -49,6 +49,48 @@
       "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 690.",
       "type": "calendar",
       "under": "General Orders"
+    },
+    {
+      "acted_at": "2026-12-10",
+      "action_code": "",
+      "how": "by Voice Vote",
+      "references": [
+        {
+          "reference": "CR S6132-6133",
+          "type": "consideration"
+        },
+        {
+          "reference": "CR S6133",
+          "type": "text"
+        }
+      ],
+      "result": "pass",
+      "status": "PASS_OVER:SENATE",
+      "text": "Passed Senate with an amendment by Voice Vote.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "s"
+    },
+    {
+      "acted_at": "2026-12-10",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10T19:46:14-05:00",
+      "action_code": "H14000",
+      "references": [],
+      "text": "Received in the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10T19:46:15-05:00",
+      "action_code": "H15000",
+      "references": [],
+      "text": "Held at the desk.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -199,6 +241,8 @@
     "active_at": "2026-04-14",
     "awaiting_signature": false,
     "enacted": false,
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-10",
     "vetoed": false
   },
   "introduced_at": "2025-07-22",
@@ -215,8 +259,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "REPORTED",
-  "status_at": "2026-04-14",
+  "status": "PASS_OVER:SENATE",
+  "status_at": "2026-12-10",
   "subjects": [
     "Aviation and airports",
     "Government trust funds",
@@ -235,6 +279,13 @@
     "text": "Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act of 2025 or the SAFEGUARDS Act of 2025\n\nThis bill allocates additional funding for the Transportation Security Administration (TSA) for aviation security, including checked baggage explosives detection equipment and security checkpoint technology.\n\nAs background, TSA collects passenger civil aviation security service fees (often referred to as the 9/11 security fee or passenger security fee) on air carrier passengers originating at airports in the United States. In general, these fees are deposited into the Department of the Treasury general fund and applied towards debt reduction. A portion of these fees are allocated to TSA for aviation security.\n\nThe bill requires that the first $500 million collected in each fiscal year from passenger security fees be deposited into the Aviation Security Capital Fund. This is an increase from the currently required $250 million. This fund provides for the costs associated with acquiring and installing in-line baggage screening systems (i.e., systems that use a conveyor belt infrastructure to automatically screen, sort, and track baggage) to accommodate checked baggage explosives detection equipment and for certain other airport security improvements.\n\nThe bill also requires that\u00a0the next $250 million collected in each fiscal year from passenger security fees be deposited into a new Aviation Security Checkpoint Technology Fund for the costs associated with acquiring,\u00a0deploying, and sustaining\u00a0aviation security checkpoint and exit lane technology.\u00a0TSA may use these funds retroactively for projects implemented on or after January 1, 2023."
   },
   "titles": [
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "SAFEGUARDS Act of 2026",
+      "type": "display"
+    },
     {
       "as": "introduced",
       "is_for_portion": false,
@@ -278,13 +329,6 @@
       "type": "short"
     },
     {
-      "as": null,
-      "is_for_portion": false,
-      "textVersionCode": null,
-      "title": "SAFEGUARDS Act of 2026",
-      "type": "display"
-    },
-    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -292,6 +336,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-11T03:38:33Z",
+  "updated_at": "2026-12-11T18:30:27Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2378.xml"
 }

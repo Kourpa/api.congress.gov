@@ -10,7 +10,12 @@
     {
       "acted_at": "2026-12-09T12:15:31-05:00",
       "action_code": "H30000",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H6616-6644",
+          "type": "consideration"
+        }
+      ],
       "text": "Considered under suspension of the rules.",
       "type": "action"
     },
@@ -31,7 +36,12 @@
     {
       "acted_at": "2026-12-09T13:29:16-05:00",
       "action_code": "H30000",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H6645-6646",
+          "type": "consideration"
+        }
+      ],
       "text": "Considered as unfinished business.",
       "type": "action"
     },
@@ -39,7 +49,12 @@
       "acted_at": "2026-12-09T13:38:16-05:00",
       "action_code": "H37300",
       "how": "roll",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H6616-6639",
+          "type": "text"
+        }
+      ],
       "result": "pass",
       "roll": "343",
       "status": "PASSED:SIMPLERES",
@@ -117,6 +132,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-10T22:18:32Z",
+  "updated_at": "2026-12-11T16:35:50Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1689.xml"
 }

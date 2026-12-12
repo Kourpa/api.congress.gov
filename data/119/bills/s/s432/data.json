@@ -80,7 +80,12 @@
     {
       "acted_at": "2026-12-09T19:54:22-05:00",
       "action_code": "H30000",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H6705-6706",
+          "type": "consideration"
+        }
+      ],
       "text": "Considered under suspension of the rules.",
       "type": "action"
     },
@@ -95,7 +100,12 @@
       "acted_at": "2026-12-09T19:57:48-05:00",
       "action_code": "H37300",
       "how": "by voice vote",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H6705-6706",
+          "type": "text"
+        }
+      ],
       "result": "pass",
       "status": "PASS_BACK:HOUSE",
       "suspension": null,
@@ -109,6 +119,13 @@
       "action_code": "H38310",
       "references": [],
       "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10",
+      "action_code": "",
+      "references": [],
+      "text": "Message on House action received in Senate and at desk: House amendment to Senate bill.",
       "type": "action"
     }
   ],
@@ -198,6 +215,13 @@
   },
   "titles": [
     {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act",
+      "type": "display"
+    },
+    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -219,13 +243,6 @@
       "type": "short"
     },
     {
-      "as": null,
-      "is_for_portion": false,
-      "textVersionCode": null,
-      "title": "Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act",
-      "type": "display"
-    },
-    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -233,6 +250,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-11T04:08:30Z",
+  "updated_at": "2026-12-11T17:17:54Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s432.xml"
 }

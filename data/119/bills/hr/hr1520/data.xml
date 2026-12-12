@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="1520" updated="2026-12-10T17:51:06Z">
+<bill session="119" type="h" number="1520" updated="2026-12-11T16:26:18Z">
   <state datetime="2026-12-09T13:39:36-05:00">PASS_BACK:HOUSE</state>
   <status>
     <unknown datetime="2026-12-09T13:39:36-05:00"/>
@@ -110,18 +110,23 @@
     </action>
     <action datetime="2026-12-09">
       <text>Measure laid before Senate by unanimous consent.</text>
+      <reference ref="CR S6092" label="consideration"/>
     </action>
     <action datetime="2026-12-09">
       <text>Motion by Senator Thune to concur in the House amendment to the Senate amendment to H.R. 1520 made in Senate.</text>
+      <reference ref="CR S6092"/>
     </action>
     <action datetime="2026-12-09">
       <text>Cloture motion on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 presented in Senate.</text>
+      <reference ref="CR S6092"/>
     </action>
     <action datetime="2026-12-09">
       <text>Motion by Senator Thune to concur in the House amendment to the Senate amendment to H.R. 1520 with an amendment (SA 7051) made in Senate.</text>
+      <reference ref="CR S6092"/>
     </action>
     <action datetime="2026-12-09">
       <text>Motion by Senator Thune to refer to Senate Committee on Appropriations the House message to accompany H.R. 1520 with instructions to report back forthwith with the following amendment (SA 7053) made in Senate.</text>
+      <reference ref="CR S6092"/>
     </action>
   </actions>
   <committees>
@@ -130,6 +135,7 @@
   </committees>
   <relatedbills>
     <bill session="119" type="s" number="1782" relation="unknown"/>
+    <bill session="119" type="hc" number="128" relation="unknown"/>
   </relatedbills>
   <subjects>
     <term name="Economics and public finance"/>
@@ -141,6 +147,16 @@
     <term name="Public-private cooperation"/>
   </subjects>
   <amendments>
+    <amendment number="s7067"/>
+    <amendment number="s7066"/>
+    <amendment number="s7065"/>
+    <amendment number="s7064"/>
+    <amendment number="s7063"/>
+    <amendment number="s7062"/>
+    <amendment number="s7060"/>
+    <amendment number="s7059"/>
+    <amendment number="s7058"/>
+    <amendment number="s7057"/>
     <amendment number="s7055"/>
     <amendment number="s7054"/>
     <amendment number="s7053"/>

@@ -1,13 +1,14 @@
-<bill session="119" type="s" number="1759" updated="2026-11-21T21:26:35Z">
-  <state datetime="2026-07-22">REPORTED</state>
+<bill session="119" type="s" number="1759" updated="2026-12-11T18:46:31Z">
+  <state datetime="2026-12-10">PASS_OVER:SENATE</state>
   <status>
-    <unknown datetime="2026-07-22"/>
+    <unknown datetime="2026-12-10"/>
   </status>
   <introduced datetime="2025-05-14"/>
   <titles>
+    <title type="display">Supersonic Aviation Modernization Act</title>
     <title type="short" as="introduced">Supersonic Aviation Modernization Act</title>
     <title type="short" as="reported to senate">Supersonic Aviation Modernization Act</title>
-    <title type="display">Supersonic Aviation Modernization Act</title>
+    <title type="short" as="passed senate">Supersonic Aviation Modernization Act</title>
     <title type="official" as="introduced">A bill to allow for the operation of civil supersonic flight in the national airspace system under certain conditions, and for other purposes.</title>
   </titles>
   <sponsor bioguide_id="B001305"/>
@@ -34,6 +35,11 @@
     <calendar datetime="2026-11-10" calendar="Senate Legislative" under="General Orders" number="694">
       <text>Placed on Senate Legislative Calendar under General Orders. Calendar No. 694.</text>
     </calendar>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-10" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate with an amendment by Unanimous Consent.</text>
+      <reference ref="CR S6150-6151" label="consideration"/>
+      <reference ref="CR S6150-6151" label="text of amendment in the nature of a substitute"/>
+    </vote>
   </actions>
   <committees>
     <committee code="SSCM" name="Senate Commerce, Science, and Transportation" subcommittee="" activity="Reported By, Markup By, Referred To, Referred To"/>

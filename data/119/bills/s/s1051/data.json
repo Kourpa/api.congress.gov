@@ -207,6 +207,30 @@
       "references": [],
       "text": "Message on House action received in Senate and at desk: House amendment to Senate bill.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-10",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [
+        {
+          "reference": "CR S6132",
+          "type": null
+        }
+      ],
+      "result": "pass",
+      "status": "PASSED:BILL",
+      "text": "Senate agreed to the House amendment to S. 1051 by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "pingpong",
+      "where": "s"
+    },
+    {
+      "acted_at": "2026-12-10",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -266,7 +290,7 @@
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-12-08T17:14:08-05:00",
     "senate_passage_result": "pass",
-    "senate_passage_result_at": "2025-05-22",
+    "senate_passage_result_at": "2026-12-10",
     "vetoed": false
   },
   "introduced_at": "2025-03-13",
@@ -290,8 +314,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "PASS_BACK:HOUSE",
-  "status_at": "2026-12-08T17:14:08-05:00",
+  "status": "PASSED:BILL",
+  "status_at": "2026-12-10",
   "subjects": [
     "Advisory bodies",
     "Congressional oversight",
@@ -357,6 +381,13 @@
       "type": "short"
     },
     {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Historic Greenwood District\u2014Black Wall Street National Monument Establishment Act",
+      "type": "short"
+    },
+    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -364,6 +395,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-10T11:58:31Z",
+  "updated_at": "2026-12-11T19:43:39Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1051.xml"
 }
