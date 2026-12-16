@@ -44,7 +44,12 @@
       "bill_ids": [
         "hres1693-119"
       ],
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H6875-7021",
+          "type": "consideration"
+        }
+      ],
       "text": "Considered under the provisions of rule H. Res. 1693.",
       "type": "action"
     },
@@ -80,7 +85,12 @@
       "acted_at": "2026-12-11T10:54:22-05:00",
       "action_code": "H37100",
       "how": "roll",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H6875-7012",
+          "type": "text"
+        }
+      ],
       "result": "pass",
       "roll": "355",
       "status": "PASS_OVER:HOUSE",
@@ -107,15 +117,54 @@
     {
       "acted_at": "2026-12-11",
       "action_code": "",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR S6394",
+          "type": null
+        }
+      ],
       "text": "Motion to proceed to consideration of measure made in Senate.",
       "type": "action"
     },
     {
       "acted_at": "2026-12-11",
       "action_code": "",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR S6394",
+          "type": null
+        }
+      ],
       "text": "Cloture motion on the motion to proceed to the measure presented in Senate.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-14",
+      "action_code": "",
+      "how": "roll",
+      "references": [
+        {
+          "reference": "CR S6490-6491",
+          "type": null
+        }
+      ],
+      "result": "pass",
+      "roll": "307",
+      "text": "Cloture on the motion to proceed to the measure invoked in Senate by Yea-Nay Vote. 83 - 6. Record Vote Number: 307.",
+      "type": "vote-aux",
+      "vote_type": "cloture",
+      "where": "s"
+    },
+    {
+      "acted_at": "2026-12-14",
+      "action_code": "",
+      "references": [
+        {
+          "reference": "CR S6491",
+          "type": null
+        }
+      ],
+      "text": "Motion to proceed to measure considered in Senate.",
       "type": "action"
     }
   ],
@@ -154,6 +203,8 @@
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-12-11T10:54:22-05:00",
+    "senate_cloture_result": "pass",
+    "senate_cloture_result_at": "2026-12-14",
     "vetoed": false
   },
   "introduced_at": "2026-12-09",
@@ -202,6 +253,312 @@
       "identified_by": "CRS",
       "reason": "related",
       "type": "bill"
+    },
+    {
+      "bill_id": "hr8472-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr10992-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr10993-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr10994-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr10995-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr10996-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr10997-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr2812-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr10998-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr10999-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr8723-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr2203-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s3427-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s4842-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s4652-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s1906-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr6593-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s593-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr7851-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr11077-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s1788-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s5439-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s231-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr4550-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr9968-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s4951-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr1230-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr1346-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr8533-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr8104-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr3125-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s1769-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr6944-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s3580-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s4152-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s4730-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr3361-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr5781-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr1613-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr5468-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s5740-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr7530-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s783-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr3009-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr3465-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr3553-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s1019-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s4904-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s1662-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s1107-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr6385-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
     }
   ],
   "short_title": "Farm, Food, and National Security Act of 2026",
@@ -216,7 +573,127 @@
   "status": "PASS_OVER:HOUSE",
   "status_at": "2026-12-11T10:54:22-05:00",
   "subjects": [
-    "Agriculture and food"
+    "Advisory bodies",
+    "Agricultural conservation and pollution",
+    "Agricultural education",
+    "Agricultural insurance",
+    "Agricultural marketing and promotion",
+    "Agricultural practices and innovations",
+    "Agricultural prices, subsidies, credit",
+    "Agricultural research",
+    "Agricultural trade",
+    "Agriculture and food",
+    "Alaska",
+    "Alaska Natives and Hawaiians",
+    "Alternative and renewable resources",
+    "Animal and plant health",
+    "Aquaculture",
+    "Atmospheric science and weather",
+    "Aviation and airports",
+    "Birds",
+    "Business investment and capital",
+    "Business records",
+    "Buy American requirements",
+    "Child care and development",
+    "Civil actions and liability",
+    "Commodity Credit Corporation",
+    "Community life and organization",
+    "Computer security and identity theft",
+    "Computers and information technology",
+    "Congressional oversight",
+    "Cultural exchanges and relations",
+    "Data collection, sharing, protection",
+    "Delaware",
+    "Disability assistance",
+    "Disaster relief and insurance",
+    "District of Columbia",
+    "Economic development",
+    "Education of the disadvantaged",
+    "Educational facilities and institutions",
+    "Educational technology and distance education",
+    "Electric power generation and transmission",
+    "Emergency communications systems",
+    "Emergency planning and evacuation",
+    "Employment discrimination and employee rights",
+    "Energy efficiency and conservation",
+    "Farmland",
+    "Fires",
+    "First responders and emergency personnel",
+    "Food assistance and relief",
+    "Food industry and services",
+    "Food supply, safety, and labeling",
+    "Foreign aid and international relief",
+    "Forests, forestry, trees",
+    "Fruit and vegetables",
+    "Geography and mapping",
+    "Georgia",
+    "Government information and archives",
+    "Government lending and loan guarantees",
+    "Grain",
+    "Health care coverage and access",
+    "Health facilities and institutions",
+    "Health personnel",
+    "Health promotion and preventive care",
+    "Health technology, devices, supplies",
+    "Higher education",
+    "Horticulture and plants",
+    "Hospital care",
+    "Indian claims",
+    "Indian lands and resources rights",
+    "Indian social and development programs",
+    "Industrial facilities",
+    "Inflation and prices",
+    "Insects",
+    "International organizations and cooperation",
+    "Internet, web applications, social media",
+    "Lakes and rivers",
+    "Land transfers",
+    "Licensing and registrations",
+    "Livestock",
+    "Long-term, rehabilitative, and terminal care",
+    "Low- and moderate-income housing",
+    "Mammals",
+    "Maryland",
+    "Meat",
+    "Mental health",
+    "Minority and disadvantaged businesses",
+    "Minority education",
+    "Motor fuels",
+    "National and community service",
+    "Natural disasters",
+    "Outdoor recreation",
+    "Parks, recreation areas, trails",
+    "Pest management",
+    "Poverty and welfare assistance",
+    "Preschool education",
+    "Public participation and lobbying",
+    "Public-private cooperation",
+    "Research and development",
+    "Residential rehabilitation and home repair",
+    "Retail and wholesale trades",
+    "Roads and highways",
+    "Rural conditions and development",
+    "Seafood",
+    "Small business",
+    "Social security and elderly assistance",
+    "Social work, volunteer service, charitable organizations",
+    "Soil pollution",
+    "Solid waste and recycling",
+    "Supply chain",
+    "Technology transfer and commercialization",
+    "Telephone and wireless communication",
+    "Travel and tourism",
+    "Urban and suburban affairs and development",
+    "Veterans' education, employment, rehabilitation",
+    "Veterinary medicine and animal diseases",
+    "Virginia",
+    "Vocational and technical education",
+    "Water quality",
+    "Water use and supply",
+    "West Virginia",
+    "Wetlands",
+    "Wilderness and natural areas, wildlife refuges, wild rivers, habitats",
+    "Wildlife conservation and habitat protection"
   ],
   "subjects_top_term": "Agriculture and food",
   "summary": {
@@ -262,6 +739,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-12T11:56:32Z",
+  "updated_at": "2026-12-15T16:22:50Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11270.xml"
 }

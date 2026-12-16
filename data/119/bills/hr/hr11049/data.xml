@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="11049" updated="2026-12-11T20:00:11Z">
+<bill session="119" type="h" number="11049" updated="2026-12-14T17:18:16Z">
   <state datetime="2026-11-17">REFERRED</state>
   <status>
     <introduced datetime="2026-11-17"/>
@@ -32,7 +32,9 @@
     <committee code="HSJU" name="House Judiciary" subcommittee="" activity="Referred To"/>
     <committee code="HSHA" name="House Committee on House Administration" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="118" type="h" number="8572" relation="cross-congress related"/>
+  </relatedbills>
   <subjects>
     <term name="Government operations and politics"/>
   </subjects>

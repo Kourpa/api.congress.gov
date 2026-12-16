@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="9489" updated="2026-12-12T11:56:33Z">
+<bill session="119" type="h" number="9489" updated="2026-12-15T14:18:41Z">
   <state datetime="2026-12-11">PASSED:BILL</state>
   <status>
     <unknown datetime="2026-12-11"/>
@@ -7,6 +7,7 @@
   <titles>
     <title type="short" as="introduced">GRACE for Military Survivors Act</title>
     <title type="short" as="passed house">GRACE for Military Survivors Act</title>
+    <title type="short">GRACE for Military Survivors Act</title>
     <title type="official" as="introduced">To amend the Internal Revenue Code of 1986 to extend the time period for the contribution of military death benefits to Roth IRAs and Coverdell education savings accounts.</title>
     <title type="official">To amend the Internal Revenue Code of 1986 to extend the time period for the contribution of military death benefits to Roth IRAs and Coverdell education savings accounts.</title>
     <title type="display">GRACE for Military Survivors Act</title>
@@ -152,7 +153,11 @@
     </action>
     <vote how="by Unanimous Consent" type="vote2" datetime="2026-12-11" where="s" result="pass" state="PASSED:BILL">
       <text>Passed Senate without amendment by Unanimous Consent.</text>
+      <reference ref="CR S6402" label="consideration"/>
     </vote>
+    <action datetime="2026-12-14">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
   </actions>
   <committees>
     <committee code="HSWM" name="House Ways and Means" subcommittee="" activity="Referred To"/>
@@ -162,6 +167,10 @@
   </relatedbills>
   <subjects>
     <term name="Taxation"/>
+    <term name="Bank accounts, deposits, capital"/>
+    <term name="Income tax deferral"/>
+    <term name="Life, casualty, property insurance"/>
+    <term name="Military personnel and dependents"/>
   </subjects>
   <amendments/>
   <summary date="2026-12-04T17:48:55Z" status="Introduced in House">The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.

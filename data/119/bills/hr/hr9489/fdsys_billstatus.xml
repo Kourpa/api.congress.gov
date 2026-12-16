@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>9489</number>
-    <updateDate>2026-12-12T11:56:33Z</updateDate>
-    <updateDateIncludingText>2026-12-12T11:56:33Z</updateDateIncludingText>
+    <updateDate>2026-12-15T14:18:41Z</updateDate>
+    <updateDateIncludingText>2026-12-15T14:18:41Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -46,11 +46,19 @@
     </relatedBills>
     <actions>
       <item>
+        <actionDate>2026-12-14</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Message on Senate action sent to the House.</text>
+        <type>Floor</type>
+      </item>
+      <item>
         <actionDate>2026-12-11</actionDate>
         <sourceSystem>
           <name>Senate</name>
         </sourceSystem>
-        <text>Passed Senate without amendment by Unanimous Consent.</text>
+        <text>Passed Senate without amendment by Unanimous Consent. (consideration: CR S6402)</text>
         <type>Floor</type>
       </item>
       <item>
@@ -1435,7 +1443,24 @@
       <name>Taxation</name>
     </policyArea>
     <subjects>
-      <legislativeSubjects/>
+      <legislativeSubjects>
+        <item>
+          <name>Bank accounts, deposits, capital</name>
+          <updateDate>2026-12-14T18:00:41Z</updateDate>
+        </item>
+        <item>
+          <name>Income tax deferral</name>
+          <updateDate>2026-12-14T18:00:49Z</updateDate>
+        </item>
+        <item>
+          <name>Life, casualty, property insurance</name>
+          <updateDate>2026-12-15T14:18:41Z</updateDate>
+        </item>
+        <item>
+          <name>Military personnel and dependents</name>
+          <updateDate>2026-12-14T18:01:00Z</updateDate>
+        </item>
+      </legislativeSubjects>
       <policyArea>
         <name>Taxation</name>
         <updateDate>2026-07-07T17:03:52Z</updateDate>
@@ -1452,6 +1477,16 @@
     </summaries>
     <title>GRACE for Military Survivors Act</title>
     <titles>
+      <item>
+        <titleType>Short Titles from ENR (Enrolled) bill text</titleType>
+        <titleTypeCode>147</titleTypeCode>
+        <title>GRACE for Military Survivors Act</title>
+        <updateDate>2026-12-15T07:08:37Z</updateDate>
+        <chamberCode>J</chamberCode>
+        <chamberName>Joint</chamberName>
+        <billTextVersionName>Enrolled Bill</billTextVersionName>
+        <billTextVersionCode>ENR</billTextVersionCode>
+      </item>
       <item>
         <titleType>Short Title(s) as Passed House</titleType>
         <titleTypeCode>104</titleTypeCode>
@@ -1497,6 +1532,19 @@
     </titles>
     <textVersions>
       <item>
+        <type>Enrolled Bill</type>
+        <date/>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr9489enr/uslm/BILLS-119hr9489enr.xml</url>
+            <type>United States Legislative Markup</type>
+          </item>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr9489enr/xml/BILLS-119hr9489enr.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
         <type>Engrossed in House</type>
         <date>2026-12-08T05:00:00Z</date>
         <formats>
@@ -1516,8 +1564,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-12-11</actionDate>
-      <text>Passed Senate without amendment by Unanimous Consent.</text>
+      <actionDate>2026-12-14</actionDate>
+      <text>Message on Senate action sent to the House.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

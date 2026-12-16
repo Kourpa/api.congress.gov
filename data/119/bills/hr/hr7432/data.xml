@@ -1,7 +1,7 @@
-<bill session="119" type="h" number="7432" updated="2026-09-19T23:40:44Z">
-  <state datetime="2026-05-19T15:21:39-04:00">PASS_OVER:HOUSE</state>
+<bill session="119" type="h" number="7432" updated="2026-12-15T16:31:46Z">
+  <state datetime="2026-12-14">PASSED:BILL</state>
   <status>
-    <unknown datetime="2026-05-19T15:21:39-04:00"/>
+    <unknown datetime="2026-12-14"/>
   </status>
   <introduced datetime="2026-02-09"/>
   <titles>
@@ -71,9 +71,16 @@
     <action datetime="2026-05-20">
       <text>Received in the Senate and Read twice and referred to the Committee on Finance.</text>
     </action>
+    <action datetime="2026-12-14">
+      <text>Senate Committee on Finance discharged by Unanimous Consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote2" datetime="2026-12-14" where="s" result="pass" state="PASSED:BILL">
+      <text>Passed Senate without amendment by Unanimous Consent.</text>
+      <reference ref="CR S6505-6506" label="consideration"/>
+    </vote>
   </actions>
   <committees>
-    <committee code="SSFI" name="Senate Finance" subcommittee="" activity="Referred To"/>
+    <committee code="SSFI" name="Senate Finance" subcommittee="" activity="Discharged From, Referred To"/>
     <committee code="HSBA" name="House Financial Services" subcommittee="" activity="Discharged From, Referred To"/>
     <committee code="HSWM" name="House Ways and Means" subcommittee="" activity="Reported By, Markup By, Referred To"/>
   </committees>

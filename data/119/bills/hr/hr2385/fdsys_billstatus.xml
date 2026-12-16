@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>2385</number>
-    <updateDate>2026-12-10T19:58:59Z</updateDate>
-    <updateDateIncludingText>2026-12-10T19:58:59Z</updateDateIncludingText>
+    <updateDate>2026-12-15T17:29:29Z</updateDate>
+    <updateDateIncludingText>2026-12-15T17:29:29Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -19,6 +19,10 @@
         <chamber>House</chamber>
         <type>Standing</type>
         <activities>
+          <item>
+            <name>Reported By</name>
+            <date>2026-12-14T19:25:55Z</date>
+          </item>
           <item>
             <name>Markup By</name>
             <date>2026-06-25T14:00:00Z</date>
@@ -81,6 +85,117 @@
       </item>
     </relatedBills>
     <actions>
+      <item>
+        <actionDate>2026-12-14</actionDate>
+        <actionTime>17:25:30</actionTime>
+        <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+        <type>Floor</type>
+        <actionCode>H38310</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-14</actionDate>
+        <actionTime>17:25:28</actionTime>
+        <text>On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7120-7121)</text>
+        <type>Floor</type>
+        <actionCode>H37300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-14</actionDate>
+        <actionTime>17:25:28</actionTime>
+        <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.</text>
+        <type>Floor</type>
+        <actionCode>8000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-14</actionDate>
+        <actionTime>17:10:39</actionTime>
+        <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 2385.</text>
+        <type>Floor</type>
+        <actionCode>H8D000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-14</actionDate>
+        <actionTime>17:10:38</actionTime>
+        <text>Considered under suspension of the rules. (consideration: CR H7120-7122)</text>
+        <type>Floor</type>
+        <actionCode>H30000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-14</actionDate>
+        <actionTime>17:10:29</actionTime>
+        <text>Mr. Babin moved to suspend the rules and pass the bill, as amended.</text>
+        <type>Floor</type>
+        <actionCode>H30300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-14</actionDate>
+        <text>Placed on the Union Calendar, Calendar No. 815.</text>
+        <type>Calendars</type>
+        <actionCode>H12410</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <calendarNumber>
+          <calendar>U00815</calendar>
+        </calendarNumber>
+      </item>
+      <item>
+        <actionDate>2026-12-14</actionDate>
+        <text>Reported (Amended) by the Committee on Science, Space, and Technology. H. Rept. 119-930.</text>
+        <type>Committee</type>
+        <actionCode>H12200</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hssy00</systemCode>
+            <name>Science, Space, and Technology Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-14</actionDate>
+        <text>Reported (Amended) by the Committee on Science, Space, and Technology. H. Rept. 119-930.</text>
+        <type>Committee</type>
+        <actionCode>5000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hssy00</systemCode>
+            <name>Science, Space, and Technology Committee</name>
+          </item>
+        </committees>
+      </item>
       <item>
         <actionDate>2026-06-25</actionDate>
         <committees>
@@ -639,7 +754,7 @@
       </legislativeSubjects>
       <policyArea>
         <name>Science, Technology, Communications</name>
-        <updateDate>2025-04-06T12:56:44Z</updateDate>
+        <updateDate>2026-12-14T15:19:03Z</updateDate>
       </policyArea>
     </subjects>
     <summaries>
@@ -650,14 +765,41 @@
         <updateDate>2026-02-13T17:03:27Z</updateDate>
         <text><![CDATA[<p><strong>Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2025 or the CREATE AI Act of 2025</strong></p><p>This bill establishes a national program to provide U.S. researchers, educators, and students with access to artificial intelligence (AI) data, computational resources, educational tools and services, and testbeds.</p><p>The program, to be known as the National Artificial Intelligence Research Resource (NAIRR), must be established by the National Science Foundation (NSF) to improve U.S. AI research capacity and spur the strategic development of AI capabilities. NAIRR may accept and use donated resources from the private sector and federal agencies.</p><p>Those eligible to use NAIRR resources are (1) researchers, educators, and students based in the United States and affiliated with a U.S. institution of higher education, nonprofit, executive agency, or other specified entity; and (2) employees of U.S. executive agencies or federally funded research and development centers with a demonstrable mission need.</p><p>NSF must select a nongovernmental organization to operate NAIRR (i.e., an <em>operating entity</em>) through a competitive and transparent process. The operating entity must ensure that a significant percentage of the annual allotment of computational resources is provided to projects primarily focused on AI privacy, ethics, safety, security, risk mitigation, or trustworthiness. The operating entity must also establish minimum security requirements for all individuals interacting with NAIRR.</p><p>The operating entity may establish a fee schedule for access to NAIRR, which must include a free tier of access and must ensure that the primary purpose of NAIRR is to support research.</p>]]></text>
       </summary>
+      <summary>
+        <versionCode>96</versionCode>
+        <actionDate>2026-06-25</actionDate>
+        <actionDesc>Ordered to be Reported, House</actionDesc>
+        <updateDate>2026-12-14T18:34:33Z</updateDate>
+        <text><![CDATA[<p><em>The following analysis is based on <a href="https://docs.house.gov/billsthisweek/20261214/H2385_RH_xml.pdf">draft bill text</a> that was made available by the House of Representatives.</em></p><p><strong>Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2026 or the CREATE AI Act of 2026</strong></p><p>This bill formally authorizes the National Science Foundation (NSF) to make permanent an existing pilot program that shares artificial intelligence (AI) resources with researchers and educators. This program is known as the National Artificial Intelligence Research Resource (NAIRR).</p><p>Specifically, if NSF determines that the NAIRR pilot program is successful, it must permanently establish the program in coordination with the National AI Initiative interagency committee. Under the bill, the NAIRR must connect U.S. researchers and educators to various resources (e.g., computational, educational, data, and software resources) provided by federal agencies, state governments, or nongovernment entities.</p><p>Those eligible to use NAIRR resources are (1) researchers, educators, and students based in the United States and affiliated with a U.S. institution of higher education, nonprofit, executive agency, or other specified entity; and (2) employees of U.S. executive agencies or federally funded research and development centers with a demonstrable mission need.</p><p>NSF may establish a fee schedule for access to the NAIRR, which must include a free tier of access and must ensure that the primary purpose of the NAIRR is to support research.</p><p>NSF is also authorized to select a nongovernment organization to operate the NAIRR. (NSF began soliciting proposals for entities to fill this role in September 2025.)</p><p>Further, the bill permits certain federal agencies to participate in and provide resources to the NAIRR and the NSF network of national AI research institutes.</p>]]></text>
+      </summary>
     </summaries>
-    <title>CREATE AI Act of 2025</title>
+    <title>CREATE AI Act of 2026</title>
     <titles>
       <item>
         <titleType>Display Title</titleType>
         <titleTypeCode>45</titleTypeCode>
-        <title>CREATE AI Act of 2025</title>
-        <updateDate>2026-09-19T23:28:52Z</updateDate>
+        <title>CREATE AI Act of 2026</title>
+        <updateDate>2026-12-15T09:08:26Z</updateDate>
+      </item>
+      <item>
+        <titleType>Short Title(s) as Reported to House</titleType>
+        <titleTypeCode>102</titleTypeCode>
+        <title>CREATE AI Act of 2026</title>
+        <updateDate>2026-12-15T09:08:25Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Reported in House</billTextVersionName>
+        <billTextVersionCode>RH</billTextVersionCode>
+      </item>
+      <item>
+        <titleType>Short Title(s) as Reported to House</titleType>
+        <titleTypeCode>102</titleTypeCode>
+        <title>Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2026</title>
+        <updateDate>2026-12-15T09:08:25Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Reported in House</billTextVersionName>
+        <billTextVersionCode>RH</billTextVersionCode>
       </item>
       <item>
         <titleType>Short Title(s) as Introduced</titleType>
@@ -686,6 +828,15 @@
     </titles>
     <textVersions>
       <item>
+        <type>Reported in House</type>
+        <date>2026-12-14T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr2385rh/xml/BILLS-119hr2385rh.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
         <type>Introduced in House</type>
         <date>2025-03-26T04:00:00Z</date>
         <formats>
@@ -696,8 +847,9 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-06-25</actionDate>
-      <text>Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 29 - 0.</text>
+      <actionDate>2026-12-14</actionDate>
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+      <actionTime>17:25:30</actionTime>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

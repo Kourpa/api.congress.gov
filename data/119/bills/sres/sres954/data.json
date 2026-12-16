@@ -39,7 +39,12 @@
     {
       "acted_at": "2026-12-11",
       "action_code": "",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR S6404-6405",
+          "type": "consideration"
+        }
+      ],
       "text": "Measure laid before Senate by unanimous consent.",
       "type": "action"
     },
@@ -47,7 +52,12 @@
       "acted_at": "2026-12-11",
       "action_code": "",
       "how": "by Unanimous Consent",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR S6405",
+          "type": "text"
+        }
+      ],
       "result": "pass",
       "status": "PASSED:SIMPLERES",
       "text": "Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.",
@@ -176,6 +186,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-12T12:08:42Z",
+  "updated_at": "2026-12-15T12:08:30Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sres/BILLSTATUS-119sres954.xml"
 }

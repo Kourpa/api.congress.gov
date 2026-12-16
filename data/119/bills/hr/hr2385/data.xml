@@ -1,13 +1,15 @@
-<bill session="119" type="h" number="2385" updated="2026-12-10T19:58:59Z">
-  <state datetime="2026-06-25">REPORTED</state>
+<bill session="119" type="h" number="2385" updated="2026-12-15T17:29:29Z">
+  <state datetime="2026-12-14T17:25:28-05:00">PASS_OVER:HOUSE</state>
   <status>
-    <unknown datetime="2026-06-25"/>
+    <unknown datetime="2026-12-14T17:25:28-05:00"/>
   </status>
   <introduced datetime="2025-03-26"/>
   <titles>
-    <title type="display">CREATE AI Act of 2025</title>
+    <title type="display">CREATE AI Act of 2026</title>
     <title type="short" as="introduced">CREATE AI Act of 2025</title>
     <title type="short" as="introduced">Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2025</title>
+    <title type="short" as="reported to house">CREATE AI Act of 2026</title>
+    <title type="short" as="reported to house">Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2026</title>
     <title type="official" as="introduced">To establish the National Artificial Intelligence Research Resource, and for other purposes.</title>
   </titles>
   <sponsor bioguide_id="O000019"/>
@@ -62,9 +64,32 @@
     <action datetime="2026-06-25" state="REPORTED">
       <text>Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 29 - 0.</text>
     </action>
+    <action datetime="2026-12-14">
+      <text>Reported (Amended) by the Committee on Science, Space, and Technology. H. Rept. 119-930.</text>
+    </action>
+    <calendar datetime="2026-12-14" calendar="Union" number="815">
+      <text>Placed on the Union Calendar, Calendar No. 815.</text>
+    </calendar>
+    <action datetime="2026-12-14T17:10:29-05:00">
+      <text>Mr. Babin moved to suspend the rules and pass the bill, as amended.</text>
+    </action>
+    <action datetime="2026-12-14T17:10:38-05:00">
+      <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H7120-7122" label="consideration"/>
+    </action>
+    <action datetime="2026-12-14T17:10:39-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 2385.</text>
+    </action>
+    <vote how="by voice vote" type="vote" datetime="2026-12-14T17:25:28-05:00" where="h" result="pass" state="PASS_OVER:HOUSE">
+      <text>On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.</text>
+      <reference ref="CR H7120-7121" label="text"/>
+    </vote>
+    <action datetime="2026-12-14T17:25:30-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
   </actions>
   <committees>
-    <committee code="HSSY" name="House Science, Space, and Technology" subcommittee="" activity="Markup By, Referred To"/>
+    <committee code="HSSY" name="House Science, Space, and Technology" subcommittee="" activity="Reported By, Markup By, Referred To"/>
   </committees>
   <relatedbills>
     <bill session="119" type="h" number="8516" relation="unknown"/>
@@ -89,15 +114,19 @@
     <term name="User charges and fees"/>
   </subjects>
   <amendments/>
-  <summary date="2026-02-13T17:03:27Z" status="Introduced in House">Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2025 or the CREATE AI Act of 2025
+  <summary date="2026-12-14T18:34:33Z" status="Ordered to be Reported, House">The following analysis is based on draft bill text that was made available by the House of Representatives.
 
-This bill establishes a national program to provide U.S. researchers, educators, and students with access to artificial intelligence (AI) data, computational resources, educational tools and services, and testbeds.
+Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2026 or the CREATE AI Act of 2026
 
-The program, to be known as the National Artificial Intelligence Research Resource (NAIRR), must be established by the National Science Foundation (NSF) to improve U.S. AI research capacity and spur the strategic development of AI capabilities. NAIRR may accept and use donated resources from the private sector and federal agencies.
+This bill formally authorizes the National Science Foundation (NSF) to make permanent an existing pilot program that shares artificial intelligence (AI) resources with researchers and educators. This program is known as the National Artificial Intelligence Research Resource (NAIRR).
+
+Specifically, if NSF determines that the NAIRR pilot program is successful, it must permanently establish the program in coordination with the National AI Initiative interagency committee. Under the bill, the NAIRR must connect U.S. researchers and educators to various resources (e.g., computational, educational, data, and software resources) provided by federal agencies, state governments, or nongovernment entities.
 
 Those eligible to use NAIRR resources are (1) researchers, educators, and students based in the United States and affiliated with a U.S. institution of higher education, nonprofit, executive agency, or other specified entity; and (2) employees of U.S. executive agencies or federally funded research and development centers with a demonstrable mission need.
 
-NSF must select a nongovernmental organization to operate NAIRR (i.e., an operating entity) through a competitive and transparent process. The operating entity must ensure that a significant percentage of the annual allotment of computational resources is provided to projects primarily focused on AI privacy, ethics, safety, security, risk mitigation, or trustworthiness. The operating entity must also establish minimum security requirements for all individuals interacting with NAIRR.
+NSF may establish a fee schedule for access to the NAIRR, which must include a free tier of access and must ensure that the primary purpose of the NAIRR is to support research.
 
-The operating entity may establish a fee schedule for access to NAIRR, which must include a free tier of access and must ensure that the primary purpose of NAIRR is to support research.</summary>
+NSF is also authorized to select a nongovernment organization to operate the NAIRR. (NSF began soliciting proposals for entities to fill this role in September 2025.)
+
+Further, the bill permits certain federal agencies to participate in and provide resources to the NAIRR and the NSF network of national AI research institutes.</summary>
 </bill>

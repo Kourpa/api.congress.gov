@@ -94,8 +94,25 @@
       "acted_at": "2026-11-19",
       "action_code": "",
       "references": [],
-      "text": "Received in the Senate.",
+      "text": "Received in the Senate, read twice.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-14",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [
+        {
+          "reference": "CR S6506",
+          "type": "consideration"
+        }
+      ],
+      "result": "pass",
+      "status": "PASSED:BILL",
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote2",
+      "where": "s"
     }
   ],
   "amendments": [],
@@ -134,13 +151,22 @@
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-11-18T15:12:12-05:00",
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-14",
     "vetoed": false
   },
   "introduced_at": "2026-03-16",
   "number": "7934",
   "official_title": "To amend chapter 3 of title 5, United States Code, to require the publication of settlement agreements, and for other purposes.",
   "popular_title": null,
-  "related_bills": [],
+  "related_bills": [
+    {
+      "bill_id": "s5846-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    }
+  ],
   "short_title": "Settlement Agreement Information Database Act of 2026",
   "sponsor": {
     "bioguide_id": "P000609",
@@ -150,8 +176,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "PASS_OVER:HOUSE",
-  "status_at": "2026-11-18T15:12:12-05:00",
+  "status": "PASSED:BILL",
+  "status_at": "2026-12-14",
   "subjects": [
     "Civil actions and liability",
     "Congressional oversight",
@@ -203,6 +229,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-11-20T21:43:05Z",
+  "updated_at": "2026-12-15T16:35:49Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7934.xml"
 }

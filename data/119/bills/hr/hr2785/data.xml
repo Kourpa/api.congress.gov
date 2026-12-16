@@ -1,7 +1,7 @@
-<bill session="119" type="h" number="2785" updated="2026-12-11T17:34:46Z">
-  <state datetime="2026-12-09T21:21:00-05:00">PASS_OVER:HOUSE</state>
+<bill session="119" type="h" number="2785" updated="2026-12-15T16:21:19Z">
+  <state datetime="2026-12-14">PASSED:BILL</state>
   <status>
-    <unknown datetime="2026-12-09T21:21:00-05:00"/>
+    <unknown datetime="2026-12-14"/>
   </status>
   <introduced datetime="2025-04-09"/>
   <titles>
@@ -62,8 +62,12 @@
       <text>Motion to reconsider laid on the table Agreed to without objection.</text>
     </action>
     <action datetime="2026-12-10">
-      <text>Received in the Senate.</text>
+      <text>Received in the Senate, read twice.</text>
     </action>
+    <vote how="by Unanimous Consent" type="vote2" datetime="2026-12-14" where="s" result="pass" state="PASSED:BILL">
+      <text>Passed Senate without amendment by Unanimous Consent.</text>
+      <reference ref="CR S6484-6485" label="consideration"/>
+    </vote>
   </actions>
   <committees>
     <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Reported By, Markup By, Referred To"/>
@@ -71,6 +75,8 @@
   </committees>
   <relatedbills>
     <bill session="119" type="s" number="1363" relation="unknown"/>
+    <bill session="118" type="h" number="8262" relation="cross-congress related"/>
+    <bill session="118" type="s" number="4271" relation="cross-congress related"/>
   </relatedbills>
   <subjects>
     <term name="Public lands and natural resources"/>

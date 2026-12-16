@@ -1,12 +1,13 @@
-<bill session="119" type="s" number="5354" updated="2026-10-06T18:45:39Z">
-  <state datetime="2026-09-23">REPORTED</state>
+<bill session="119" type="s" number="5354" updated="2026-12-15T16:38:32Z">
+  <state datetime="2026-12-14">PASS_OVER:SENATE</state>
   <status>
-    <unknown datetime="2026-09-23"/>
+    <unknown datetime="2026-12-14"/>
   </status>
   <introduced datetime="2026-08-06"/>
   <titles>
     <title type="display">Native American Housing Assistance and Self-Determination Modernization Act of 2026</title>
     <title type="short" as="introduced">Native American Housing Assistance and Self-Determination Modernization Act of 2026</title>
+    <title type="short" as="passed senate">Native American Housing Assistance and Self-Determination Modernization Act of 2026</title>
     <title type="official" as="introduced">A bill to reauthorize the Native American Housing Assistance and Self-Determination Act of 1996.</title>
   </titles>
   <sponsor bioguide_id="M001153"/>
@@ -34,9 +35,19 @@
     <action datetime="2026-09-23" state="REPORTED">
       <text>Committee on Indian Affairs. Ordered to be reported with an amendment favorably.</text>
     </action>
+    <action datetime="2026-12-14">
+      <text>Senate Committee on Indian Affairs discharged by Unanimous Consent.</text>
+    </action>
+    <action datetime="2026-12-14">
+      <text>Measure laid before Senate by unanimous consent.</text>
+      <reference ref="CR S6506" label="consideration"/>
+    </action>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-14" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate with an amendment by Unanimous Consent.</text>
+    </vote>
   </actions>
   <committees>
-    <committee code="SLIA" name="Senate Indian Affairs" subcommittee="" activity="Markup By, Hearings By (Full Committee), Referred To"/>
+    <committee code="SLIA" name="Senate Indian Affairs" subcommittee="" activity="Discharged From, Markup By, Hearings By (Full Committee), Referred To"/>
   </committees>
   <relatedbills/>
   <subjects>
@@ -63,5 +74,7 @@
     <term name="Public housing"/>
     <term name="Veterans' loans, housing, homeless programs"/>
   </subjects>
-  <amendments/>
+  <amendments>
+    <amendment number="s7082"/>
+  </amendments>
 </bill>

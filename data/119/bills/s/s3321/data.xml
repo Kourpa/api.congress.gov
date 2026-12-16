@@ -1,7 +1,7 @@
-<bill session="119" type="s" number="3321" updated="2026-11-30T22:33:02Z">
-  <state datetime="2026-11-19">PASS_OVER:SENATE</state>
+<bill session="119" type="s" number="3321" updated="2026-12-15T17:23:26Z">
+  <state datetime="2026-12-14T15:18:29-05:00">PASSED:BILL</state>
   <status>
-    <unknown datetime="2026-11-19"/>
+    <unknown datetime="2026-12-14T15:18:29-05:00"/>
   </status>
   <introduced datetime="2025-12-03"/>
   <titles>
@@ -38,6 +38,23 @@
     <action datetime="2026-11-20T10:40:13-05:00">
       <text>Held at the desk.</text>
     </action>
+    <action datetime="2026-12-14T15:08:16-05:00">
+      <text>Mr. Mackenzie moved to suspend the rules and pass the bill.</text>
+    </action>
+    <action datetime="2026-12-14T15:08:18-05:00">
+      <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H7064-7065" label="consideration"/>
+    </action>
+    <action datetime="2026-12-14T15:08:21-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on S. 3321.</text>
+    </action>
+    <vote how="by voice vote" type="vote2" datetime="2026-12-14T15:18:29-05:00" where="h" result="pass" state="PASSED:BILL">
+      <text>On motion to suspend the rules and pass the bill Agreed to by voice vote.</text>
+      <reference ref="CR H7064" label="text"/>
+    </vote>
+    <action datetime="2026-12-14T15:18:30-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
   </actions>
   <committees>
     <committee code="SSHR" name="Senate Health, Education, Labor, and Pensions" subcommittee="" activity="Discharged From, Referred To"/>
@@ -56,4 +73,11 @@
     <term name="Military personnel and dependents"/>
   </subjects>
   <amendments/>
+  <summary date="2026-12-14T18:44:51Z" status="Passed Senate">FAIR Leave Act or the Fair Access for Individuals to Receive Leave Act
+
+This bill eliminates a limitation on the amount of leave that spouses working for the same employer or caring for a servicemember&#160;may access under the Family and Medical Leave Act (FMLA).
+
+Under current law, an eligible individual may access up to 12 weeks of&#160;FMLA leave per year, but spouses with the same employer are required to share a total of 12 weeks of FMLA leave per year if the leave is taken for the birth of a child, the placement of a child with the employee for adoption or foster care, or to care for a parent with a serious health condition. The bill repeals this limitation, making each spouse eligible for up to 12 weeks of leave per year in these situations.
+
+Current law also authorizes an eligible individual who is the spouse, child, parent, or&#160;designated next of kin of a covered&#160;servicemember (e.g., a servicemember undergoing medical treatment) to access up to 26 weeks of&#160;FMLA leave per year to care for the servicemember. The bill eliminates the requirement that spouses accessing leave for this purpose share 26 weeks, making each spouse eligible for up to 26 weeks of leave per year when the leave is used to care for a covered servicemember.</summary>
 </bill>

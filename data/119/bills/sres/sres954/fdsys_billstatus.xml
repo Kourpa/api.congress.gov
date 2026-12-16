@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>954</number>
-    <updateDate>2026-12-12T12:08:42Z</updateDate>
-    <updateDateIncludingText>2026-12-12T12:08:42Z</updateDateIncludingText>
+    <updateDate>2026-12-15T12:08:30Z</updateDate>
+    <updateDateIncludingText>2026-12-15T12:08:30Z</updateDateIncludingText>
     <originChamber>Senate</originChamber>
     <originChamberCode>S</originChamberCode>
     <type>SRES</type>
@@ -35,7 +35,7 @@
         <sourceSystem>
           <name>Senate</name>
         </sourceSystem>
-        <text>Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.</text>
+        <text>Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent. (text: CR S6405)</text>
         <type>Floor</type>
       </item>
       <item>
@@ -53,7 +53,7 @@
         <sourceSystem>
           <name>Senate</name>
         </sourceSystem>
-        <text>Measure laid before Senate by unanimous consent.</text>
+        <text>Measure laid before Senate by unanimous consent. (consideration: CR S6404-6405)</text>
         <type>Floor</type>
       </item>
       <item>
@@ -204,7 +204,7 @@
         <congress>119</congress>
         <type>SAMDT</type>
         <purpose>To amend the preamble.</purpose>
-        <updateDate>2026-12-12T12:08:42Z</updateDate>
+        <updateDate>2026-12-15T12:08:30Z</updateDate>
         <latestAction>
           <actionDate>2026-12-11</actionDate>
           <text>Amendment SA 7080 agreed to in Senate by Unanimous Consent.</text>
@@ -255,7 +255,7 @@
           <originChamberCode>S</originChamberCode>
           <number>954</number>
           <title>A resolution recognizing the service and sacrifice of women veterans.</title>
-          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-15</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>6</count>
@@ -275,23 +275,13 @@
                 <code>0</code>
                 <name>Senate</name>
               </sourceSystem>
-              <text>Amendment SA 7080 proposed by Senator Moreno for Senator Blackburn. To amend the preamble.</text>
+              <text>Amendment SA 7080 proposed by Senator Moreno for Senator Blackburn. To amend the preamble. (consideration: CR S6404)</text>
               <type>Floor</type>
             </item>
             <item>
               <actionDate>2026-12-11</actionDate>
               <type>IntroReferral</type>
               <actionCode>Intro-S</actionCode>
-              <sourceSystem>
-                <code>9</code>
-                <name>Library of Congress</name>
-              </sourceSystem>
-            </item>
-            <item>
-              <actionDate>2026-12-11</actionDate>
-              <text>Senate amendment submitted</text>
-              <type>Floor</type>
-              <actionCode>91000</actionCode>
               <sourceSystem>
                 <code>9</code>
                 <name>Library of Congress</name>
@@ -309,6 +299,16 @@
             </item>
             <item>
               <actionDate>2026-12-11</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-11</actionDate>
               <text>Senate amendment agreed to: Amendment SA 7080 agreed to in Senate by Unanimous Consent.</text>
               <type>Floor</type>
               <actionCode>94000</actionCode>
@@ -319,6 +319,9 @@
             </item>
           </actions>
         </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
       </amendment>
     </amendments>
     <textVersions>
@@ -334,7 +337,7 @@
     </textVersions>
     <latestAction>
       <actionDate>2026-12-11</actionDate>
-      <text>Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.</text>
+      <text>Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent. (text: CR S6405)</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

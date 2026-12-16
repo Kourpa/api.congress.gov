@@ -1,7 +1,7 @@
-<bill session="119" type="h" number="1681" updated="2026-11-23T17:31:20Z">
-  <state datetime="2026-04-20T19:00:35-04:00">PASS_OVER:HOUSE</state>
+<bill session="119" type="h" number="1681" updated="2026-12-15T16:26:05Z">
+  <state datetime="2026-12-14">PASSED:BILL</state>
   <status>
-    <unknown datetime="2026-04-20T19:00:35-04:00"/>
+    <unknown datetime="2026-12-14"/>
   </status>
   <introduced datetime="2025-02-27"/>
   <titles>
@@ -88,9 +88,16 @@
     <action datetime="2026-04-21">
       <text>Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.</text>
     </action>
+    <action datetime="2026-12-14">
+      <text>Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote2" datetime="2026-12-14" where="s" result="pass" state="PASSED:BILL">
+      <text>Passed Senate without amendment by Unanimous Consent.</text>
+      <reference ref="CR S6505" label="consideration"/>
+    </vote>
   </actions>
   <committees>
-    <committee code="SSCM" name="Senate Commerce, Science, and Transportation" subcommittee="" activity="Referred To"/>
+    <committee code="SSCM" name="Senate Commerce, Science, and Transportation" subcommittee="" activity="Discharged From, Referred To"/>
     <committee code="HSAG" name="House Agriculture" subcommittee="" activity="Discharged From, Referred To"/>
     <committee code="HSAG22" name="House Agriculture" subcommittee="Commodity Markets, Digital Assets, and Rural Development" activity="Referral"/>
     <committee code="HSIF" name="House Energy and Commerce" subcommittee="" activity="Reported By, Referred To"/>

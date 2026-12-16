@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="274" updated="2026-09-19T23:06:35Z">
+<bill session="119" type="h" number="274" updated="2026-12-14T23:32:28Z">
   <state datetime="2025-01-09">REFERRED</state>
   <status>
     <introduced datetime="2025-01-09"/>
@@ -47,7 +47,9 @@
     <committee code="HSGO" name="House Oversight and Government Reform" subcommittee="" activity="Referred To"/>
     <committee code="HSJU" name="House Judiciary" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="118" type="h" number="8889" relation="cross-congress related"/>
+  </relatedbills>
   <subjects>
     <term name="Government operations and politics"/>
     <term name="Administrative law and regulatory procedures"/>

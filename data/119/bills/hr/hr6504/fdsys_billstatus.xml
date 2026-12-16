@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>6504</number>
-    <updateDate>2026-12-12T12:08:43Z</updateDate>
-    <updateDateIncludingText>2026-12-12T20:07:23Z</updateDateIncludingText>
+    <updateDate>2026-12-15T12:08:30Z</updateDate>
+    <updateDateIncludingText>2026-12-15T16:18:40Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -75,11 +75,19 @@
     </relatedBills>
     <actions>
       <item>
+        <actionDate>2026-12-14</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Message on Senate action sent to the House.</text>
+        <type>Floor</type>
+      </item>
+      <item>
         <actionDate>2026-12-11</actionDate>
         <sourceSystem>
           <name>Senate</name>
         </sourceSystem>
-        <text>Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.</text>
+        <text>Passed Senate with an amendment and an amendment to the Title by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6400)</text>
         <type>Floor</type>
       </item>
       <item>
@@ -97,7 +105,7 @@
         <sourceSystem>
           <name>Senate</name>
         </sourceSystem>
-        <text>Measure laid before Senate by unanimous consent.</text>
+        <text>Measure laid before Senate by unanimous consent. (consideration: CR S6400)</text>
         <type>Floor</type>
       </item>
       <item>
@@ -509,7 +517,7 @@
         <congress>119</congress>
         <type>SAMDT</type>
         <purpose>To amend the title.</purpose>
-        <updateDate>2026-12-12T12:08:42Z</updateDate>
+        <updateDate>2026-12-15T12:08:30Z</updateDate>
         <latestAction>
           <actionDate>2026-12-11</actionDate>
           <text>Amendment SA 7079 agreed to in Senate by Unanimous Consent.</text>
@@ -551,7 +559,7 @@
           <originChamberCode>H</originChamberCode>
           <number>6504</number>
           <title>An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments.</title>
-          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-15</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>6</count>
@@ -571,7 +579,7 @@
                 <code>0</code>
                 <name>Senate</name>
               </sourceSystem>
-              <text>Amendment SA 7079 proposed by Senator Cruz. To amend the title.</text>
+              <text>Amendment SA 7079 proposed by Senator Cruz. To amend the title. (consideration: CR S6400)</text>
               <type>Floor</type>
             </item>
             <item>
@@ -585,9 +593,9 @@
             </item>
             <item>
               <actionDate>2026-12-11</actionDate>
-              <text>Senate amendment submitted</text>
+              <text>Senate amendment proposed (on the floor): Amendment SA 7079 proposed by Senator Cruz.</text>
               <type>Floor</type>
-              <actionCode>91000</actionCode>
+              <actionCode>93000</actionCode>
               <sourceSystem>
                 <code>9</code>
                 <name>Library of Congress</name>
@@ -595,9 +603,9 @@
             </item>
             <item>
               <actionDate>2026-12-11</actionDate>
-              <text>Senate amendment proposed (on the floor): Amendment SA 7079 proposed by Senator Cruz.</text>
+              <text>Senate amendment submitted</text>
               <type>Floor</type>
-              <actionCode>93000</actionCode>
+              <actionCode>91000</actionCode>
               <sourceSystem>
                 <code>9</code>
                 <name>Library of Congress</name>
@@ -624,7 +632,7 @@
         <congress>119</congress>
         <type>SAMDT</type>
         <purpose>In the nature of a substitute.</purpose>
-        <updateDate>2026-12-12T12:08:43Z</updateDate>
+        <updateDate>2026-12-15T12:08:30Z</updateDate>
         <latestAction>
           <actionDate>2026-12-11</actionDate>
           <text>Amendment SA 7078 agreed to in Senate by Unanimous Consent.</text>
@@ -666,7 +674,7 @@
           <originChamberCode>H</originChamberCode>
           <number>6504</number>
           <title>An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments.</title>
-          <updateDateIncludingText>2026-12-12</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-15</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>6</count>
@@ -686,13 +694,23 @@
                 <code>0</code>
                 <name>Senate</name>
               </sourceSystem>
-              <text>Amendment SA 7078 proposed by Senator Cruz. In the nature of a substitute.</text>
+              <text>Amendment SA 7078 proposed by Senator Cruz. In the nature of a substitute. (consideration: CR S6400)</text>
               <type>Floor</type>
             </item>
             <item>
               <actionDate>2026-12-11</actionDate>
               <type>IntroReferral</type>
               <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-11</actionDate>
+              <text>Senate amendment proposed (on the floor): Amendment SA 7078 proposed by Senator Cruz.</text>
+              <type>Floor</type>
+              <actionCode>93000</actionCode>
               <sourceSystem>
                 <code>9</code>
                 <name>Library of Congress</name>
@@ -713,16 +731,6 @@
               <text>Senate amendment agreed to: Amendment SA 7078 agreed to in Senate by Unanimous Consent.</text>
               <type>Floor</type>
               <actionCode>94000</actionCode>
-              <sourceSystem>
-                <code>9</code>
-                <name>Library of Congress</name>
-              </sourceSystem>
-            </item>
-            <item>
-              <actionDate>2026-12-11</actionDate>
-              <text>Senate amendment proposed (on the floor): Amendment SA 7078 proposed by Senator Cruz.</text>
-              <type>Floor</type>
-              <actionCode>93000</actionCode>
               <sourceSystem>
                 <code>9</code>
                 <name>Library of Congress</name>
@@ -783,8 +791,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-12-11</actionDate>
-      <text>Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.</text>
+      <actionDate>2026-12-14</actionDate>
+      <text>Message on Senate action sent to the House.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

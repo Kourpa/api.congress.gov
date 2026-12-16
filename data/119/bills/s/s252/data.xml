@@ -1,7 +1,7 @@
-<bill session="119" type="s" number="252" updated="2026-12-12T12:08:35Z">
-  <state datetime="2026-12-10">PASS_OVER:SENATE</state>
+<bill session="119" type="s" number="252" updated="2026-12-15T17:21:56Z">
+  <state datetime="2026-12-14T14:54:22-05:00">PASSED:BILL</state>
   <status>
-    <unknown datetime="2026-12-10"/>
+    <unknown datetime="2026-12-14T14:54:22-05:00"/>
   </status>
   <introduced datetime="2025-01-24"/>
   <titles>
@@ -68,6 +68,23 @@
     <action datetime="2026-12-10T19:46:12-05:00">
       <text>Held at the desk.</text>
     </action>
+    <action datetime="2026-12-14T14:48:20-05:00">
+      <text>Mr. Timmons moved to suspend the rules and pass the bill.</text>
+    </action>
+    <action datetime="2026-12-14T14:48:40-05:00">
+      <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H7060-7061" label="consideration"/>
+    </action>
+    <action datetime="2026-12-14T14:48:41-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on S. 252.</text>
+    </action>
+    <vote how="by voice vote" type="vote2" datetime="2026-12-14T14:54:22-05:00" where="h" result="pass" state="PASSED:BILL">
+      <text>On motion to suspend the rules and pass the bill Agreed to by voice vote.</text>
+      <reference ref="CR H7060-7061" label="text"/>
+    </vote>
+    <action datetime="2026-12-14T14:54:23-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
   </actions>
   <committees>
     <committee code="SSGA" name="Senate Homeland Security and Governmental Affairs" subcommittee="" activity="Reported By, Markup By, Referred To"/>
@@ -84,9 +101,11 @@
   <amendments>
     <amendment number="s7068"/>
   </amendments>
-  <summary date="2025-05-23T14:39:08Z" status="Introduced in Senate">Guidance Out Of Darkness Act or the GOOD Act
+  <summary date="2026-12-15T14:33:46Z" status="Reported to Senate">Guidance Out Of Darkness Act or the GOOD Act
 
 This bill establishes requirements concerning the posting of agency guidance documents. Specifically, an agency must publish guidance documents online on the dates they are issued, publish all of its guidance documents that are in effect in a single location on a designated website, display a hyperlink on its website that provides access to the guidance documents on such website, and indicate on such website if a guidance document has been rescinded.
 
-The documents must be categorized as guidance documents and further divided into subcategories.</summary>
+The documents must be categorized as guidance documents and further divided into subcategories.
+
+The Government Accountability Office must report on compliance of agencies with the requirements of this bill.</summary>
 </bill>

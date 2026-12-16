@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="301" updated="2026-07-23T23:06:20Z">
+<bill session="119" type="h" number="301" updated="2026-12-15T04:18:34Z">
   <state datetime="2026-03-05">REPORTED</state>
   <status>
     <unknown datetime="2026-03-05"/>
@@ -55,7 +55,9 @@
     <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Reported By, Markup By, Referred To"/>
     <committee code="HSII06" name="House Natural Resources" subcommittee="Energy and Mineral Resources" activity="Discharged, Hearings By (Subcommittee), Referral"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="118" type="h" number="7370" relation="cross-congress related"/>
+  </relatedbills>
   <subjects>
     <term name="Energy"/>
     <term name="Alternative and renewable resources"/>

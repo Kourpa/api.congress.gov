@@ -102,6 +102,57 @@
       "references": [],
       "text": "Held at the desk.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-14T16:36:01-05:00",
+      "action_code": "H30300",
+      "references": [],
+      "text": "Mr. Guthrie moved to suspend the rules and pass the bill.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-14T16:36:34-05:00",
+      "action_code": "H30000",
+      "references": [
+        {
+          "reference": "CR H7114-7116",
+          "type": "consideration"
+        }
+      ],
+      "text": "Considered under suspension of the rules.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-14T16:36:35-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with forty minutes of debate on S. 380.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-14T16:48:55-05:00",
+      "action_code": "H37300",
+      "how": "by voice vote",
+      "references": [
+        {
+          "reference": "CR H7114",
+          "type": "text"
+        }
+      ],
+      "result": "pass",
+      "status": "PASSED:BILL",
+      "suspension": null,
+      "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+      "type": "vote",
+      "vote_type": "vote2",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-14T16:48:57-05:00",
+      "action_code": "H38310",
+      "references": [],
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -200,6 +251,8 @@
     "active_at": "2026-03-19",
     "awaiting_signature": false,
     "enacted": false,
+    "house_passage_result": "pass",
+    "house_passage_result_at": "2026-12-14T16:48:55-05:00",
     "senate_passage_result": "pass",
     "senate_passage_result_at": "2026-12-10",
     "vetoed": false
@@ -225,8 +278,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "PASS_OVER:SENATE",
-  "status_at": "2026-12-10",
+  "status": "PASSED:BILL",
+  "status_at": "2026-12-14T16:48:55-05:00",
   "subjects": [
     "Congressional oversight",
     "Employment and training programs",
@@ -242,10 +295,10 @@
   ],
   "subjects_top_term": "Health",
   "summary": {
-    "as": "Introduced in Senate",
-    "asOf": "2025-02-04",
-    "date": "2025-04-29T19:34:32Z",
-    "text": "Rural Obstetrics Readiness Act\n\nThis bill creates and expands federal grant programs within the Health Resources and Services Administration (HRSA) to increase capacity to provide emergency obstetric health services in rural areas or areas without practitioners or facilities specializing in obstetric services.\u00a0\n\nSpecifically,\u00a0HRSA must establish a program for providing grants to certain hospitals or\u00a0consortiums that include hospitals in rural areas or areas with maternal health care professional shortages for training, developing a workforce, and purchasing equipment relating to obstetric emergencies. In addition, the bill requires\u00a0HRSA\u2019s Alliance for Innovation on Maternal Health Capacity program to provide grants for training on emergency obstetric services for practitioners in rural health care facilities without dedicated obstetric units. HRSA must also establish a pilot program to provide grants to government entities for developing or improving telehealth access programs to support urgent maternal health care in rural facilities without a dedicated obstetric unit.\u00a0"
+    "as": "Passed Senate",
+    "asOf": "2026-12-10",
+    "date": "2026-12-15T17:20:15Z",
+    "text": "Rural Obstetrics Readiness Act\n\nThis bill reauthorizes through FY2032 and revises grant programs to improve maternal and infant health outcomes and\u00a0obstetric emergency readiness in rural or medically underserved areas. It also reauthorizes through FY2031 grant programs to support technology that improves health care access and health professional expertise in such areas.\n\nSpecifically, the bill reauthorizes Health Resources and Services Administration (HRSA) grants for establishing or continuing collaborative rural obstetric networks. The bill requires HRSA, subject to appropriations, to annually provide a minimum level of grant funding for improving access to care, training, and readiness for obstetric emergencies in areas without specialty maternity care or dedicated obstetric units. HRSA must report on program implementation every two years, including studies on maternity ward closures.\n\nAlso, the bill reauthorizes\u00a0HRSA grants for developing and implementing best practices for maternal and infant health care.\u00a0The bill expressly authorizes these grants to support best practices, training, and technical assistance for addressing obstetric emergencies in rural health care settings without specialty maternity care or dedicated obstetric units.\n\nAdditionally, the bill reauthorizes\u00a0HRSA grants for telehealth networks and resource centers that improve access to and quality of health care services in medically underserved areas, and expressly includes urgent care in the services these networks provide. It also\u00a0reauthorizes HRSA grants for technology-enabled collaborative education and support for health care professionals in medically underserved areas."
   },
   "titles": [
     {
@@ -284,6 +337,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-11T18:29:13Z",
+  "updated_at": "2026-12-15T17:27:13Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s380.xml"
 }

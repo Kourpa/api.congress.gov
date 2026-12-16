@@ -80,13 +80,25 @@
       "acted_at": "2026-12-11",
       "action_code": "",
       "how": "by Unanimous Consent",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR S6402",
+          "type": "consideration"
+        }
+      ],
       "result": "pass",
       "status": "PASSED:BILL",
       "text": "Passed Senate without amendment by Unanimous Consent.",
       "type": "vote",
       "vote_type": "vote2",
       "where": "s"
+    },
+    {
+      "acted_at": "2026-12-14",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -1232,6 +1244,10 @@
   "status": "PASSED:BILL",
   "status_at": "2026-12-11",
   "subjects": [
+    "Bank accounts, deposits, capital",
+    "Income tax deferral",
+    "Life, casualty, property insurance",
+    "Military personnel and dependents",
     "Taxation"
   ],
   "subjects_top_term": "Taxation",
@@ -1251,6 +1267,13 @@
     },
     {
       "as": "passed house",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "GRACE for Military Survivors Act",
+      "type": "short"
+    },
+    {
+      "as": null,
       "is_for_portion": false,
       "textVersionCode": null,
       "title": "GRACE for Military Survivors Act",
@@ -1278,6 +1301,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-12T11:56:33Z",
+  "updated_at": "2026-12-15T14:18:41Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9489.xml"
 }

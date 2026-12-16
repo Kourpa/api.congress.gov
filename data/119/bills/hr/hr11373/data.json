@@ -27,6 +27,77 @@
       "references": [],
       "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-14T17:26:08-05:00",
+      "action_code": "H30300",
+      "references": [],
+      "text": "Mr. Smith (MO) moved to suspend the rules and pass the bill, as amended.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-14T17:26:23-05:00",
+      "action_code": "H30000",
+      "references": [
+        {
+          "reference": "CR H7123-7146",
+          "type": "consideration"
+        }
+      ],
+      "text": "Considered under suspension of the rules.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-14T17:26:24-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 11373.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-14T17:39:41-05:00",
+      "action_code": "H37220",
+      "references": [],
+      "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-14T19:00:48-05:00",
+      "action_code": "H30000",
+      "references": [
+        {
+          "reference": "CR H7146-7147",
+          "type": "consideration"
+        }
+      ],
+      "text": "Considered as unfinished business.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-14T19:08:13-05:00",
+      "action_code": "H37300",
+      "how": "roll",
+      "references": [
+        {
+          "reference": "CR H7123-7144",
+          "type": "text"
+        }
+      ],
+      "result": "pass",
+      "roll": "357",
+      "status": "PASS_OVER:HOUSE",
+      "suspension": true,
+      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 355 - 9 (Roll no. 357).",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-14T19:08:14-05:00",
+      "action_code": "H38310",
+      "references": [],
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -85,9 +156,12 @@
   ],
   "enacted_as": null,
   "history": {
-    "active": false,
+    "active": true,
+    "active_at": "2026-12-14T17:26:08-05:00",
     "awaiting_signature": false,
     "enacted": false,
+    "house_passage_result": "pass",
+    "house_passage_result_at": "2026-12-14T19:08:13-05:00",
     "vetoed": false
   },
   "introduced_at": "2026-12-11",
@@ -104,11 +178,18 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "REFERRED",
-  "status_at": "2026-12-11",
-  "subjects": [],
-  "subjects_top_term": null,
-  "summary": null,
+  "status": "PASS_OVER:HOUSE",
+  "status_at": "2026-12-14T19:08:13-05:00",
+  "subjects": [
+    "Taxation"
+  ],
+  "subjects_top_term": "Taxation",
+  "summary": {
+    "as": "Other Summary Version, House",
+    "asOf": "2026-12-13",
+    "date": "2026-12-15T14:29:44Z",
+    "text": "The following analysis is based on draft bill text that was made available by the House of Representatives.\n\nThis bill makes various changes to federal tax administration, services, and dispute resolution; extends the statute of limitations applicable to fraud claims involving certain unemployment insurance programs established during the COVID-19 pandemic; and makes technical corrections and other changes to various retirement plan provisions enacted in the\u00a0SECURE 2.0 Act of 2022 (Division\u00a0T of the\u00a0Consolidated Appropriations Act, 2023).\n\nSpecifically, the bill\n\nexpands electronic federal tax return filing;requires the Internal Revenue Service (IRS) to establish a dashboard of call wait times, expand access to tax information, and send quarterly tax delinquency reminders;expands the authority of the Tax Court, National Taxpayer Advocate, and IRS Office of Appeals; andestablishes a framework for who may obtain, use, and retain a tax return preparer identification number.\u00a0The bill extends to 10 years the statute of limitations for criminal charges or civil enforcement actions for fraud related to Pandemic Unemployment Assistance, Federal Pandemic Unemployment Compensation, Mixed Earners Unemployment Compensation, and Pandemic Emergency Unemployment Compensation.\u00a0\n\nFinally, the bill makes technical corrections and other changes to various retirement plan provisions enacted in the SECURE 2.0 Act of 2022, including changes to the mandatory automatic enrollment requirement, the age for required minimum distributions, and catch-up contribution requirements."
+  },
   "titles": [
     {
       "as": null,
@@ -132,6 +213,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-12T09:23:24Z",
+  "updated_at": "2026-12-15T17:30:32Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11373.xml"
 }

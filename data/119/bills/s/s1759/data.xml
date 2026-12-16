@@ -1,7 +1,7 @@
-<bill session="119" type="s" number="1759" updated="2026-12-12T12:36:04Z">
-  <state datetime="2026-12-10">PASS_OVER:SENATE</state>
+<bill session="119" type="s" number="1759" updated="2026-12-15T17:20:49Z">
+  <state datetime="2026-12-14T14:30:41-05:00">PASSED:BILL</state>
   <status>
-    <unknown datetime="2026-12-10"/>
+    <unknown datetime="2026-12-14T14:30:41-05:00"/>
   </status>
   <introduced datetime="2025-05-14"/>
   <titles>
@@ -49,6 +49,23 @@
     <action datetime="2026-12-11T09:58:06-05:00">
       <text>Held at the desk.</text>
     </action>
+    <action datetime="2026-12-14T14:22:09-05:00">
+      <text>Mr. Graves moved to suspend the rules and pass the bill.</text>
+    </action>
+    <action datetime="2026-12-14T14:22:23-05:00">
+      <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H7057-7058" label="consideration"/>
+    </action>
+    <action datetime="2026-12-14T14:22:24-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on S. 1759.</text>
+    </action>
+    <vote how="by voice vote" type="vote2" datetime="2026-12-14T14:30:41-05:00" where="h" result="pass" state="PASSED:BILL">
+      <text>On motion to suspend the rules and pass the bill Agreed to by voice vote.</text>
+      <reference ref="CR H7057" label="text"/>
+    </vote>
+    <action datetime="2026-12-14T14:30:43-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
   </actions>
   <committees>
     <committee code="SSCM" name="Senate Commerce, Science, and Transportation" subcommittee="" activity="Reported By, Markup By, Referred To, Referred To"/>
@@ -63,13 +80,15 @@
     <term name="Department of Transportation"/>
   </subjects>
   <amendments/>
-  <summary date="2026-03-20T15:15:53Z" status="Introduced in Senate">Supersonic Aviation Modernization Act
+  <summary date="2026-12-14T20:31:43Z" status="Passed Senate">Supersonic Aviation Modernization Act
 
-This bill directs the Federal Aviation Administration (FAA) to allow civil aircraft to operate at speeds above Mach 1 (i.e., supersonic) over land in the United States&#160;under certain conditions.
+This bill directs the Federal Aviation Administration (FAA) to allow civil aircraft to operate at supersonic speeds (i.e., faster than the speed of sound) under certain conditions.
 
-Specifically, the FAA must issue or revise regulations to allow for the operation of civil aircraft at speeds greater than Mach 1 in the national airspace system without a special authorization, so long as no sonic boom reaches the ground in the United States.
+Specifically, the FAA must issue&#160;a final rule creating a noise-based certification standard for the operation of civil supersonic aircraft.&#160;Under the standard,&#160;takeoff and landing noise levels may not exceed the limits that apply to subsonic aircraft currently in operation.
 
-Current&#160;regulations prohibit civil aircraft from operating above Mach 1 speeds over land in the United States without a special flight authorization issued by the FAA.</summary>
+In creating the standard, the FAA must&#160;consult with the National Aeronautics and Space Administration. The FAA must also establish a process for periodically reviewing and updating the standard. The updates must reflect advances in aircraft noise reduction technology, research and testing on sonic boom impacts and acceptable sound levels, and relevant regulatory&#160;changes.
+
+As background, a June 6, 2025,&#160;executive order directed the FAA to (1) repeal existing regulations that prohibit civil aircraft from operating at supersonic speeds over land in the United States without a special flight authorization from&#160;the FAA, and (2) propose a rule to establish&#160;a standard for supersonic aircraft noise certification. On July 2, 2026, the FAA issued a Notice of Proposed Rulemaking that proposed repealing those regulations and replacing them with a noise-based certification standard.</summary>
   <committee-reports>
     <report>S. Rept. 119-160</report>
   </committee-reports>
