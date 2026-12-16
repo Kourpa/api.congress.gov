@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="3937" updated="2026-12-05T09:06:13Z">
+<bill session="119" type="h" number="3937" updated="2026-12-15T20:53:22Z">
   <state datetime="2025-07-22T16:48:49-04:00">PASS_OVER:HOUSE</state>
   <status>
     <unknown datetime="2025-07-22T16:48:49-04:00"/>
@@ -77,10 +77,12 @@
   <committees>
     <committee code="SSEG" name="Senate Energy and Natural Resources" subcommittee="" activity="Reported By, Markup By, Referred To"/>
     <committee code="SSEG03" name="Senate Energy and Natural Resources" subcommittee="Public Lands, Forests, and Mining" activity="Hearings By (Subcommittee)"/>
-    <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Reported By, Markup By, Markup By, Referred To"/>
+    <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Reported By, Markup By, Referred To"/>
     <committee code="HSAG" name="House Agriculture" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="118" type="h" number="7072" relation="cross-congress related"/>
+  </relatedbills>
   <subjects>
     <term name="Public lands and natural resources"/>
     <term name="Congressional oversight"/>
