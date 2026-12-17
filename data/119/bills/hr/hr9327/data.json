@@ -114,8 +114,20 @@
       "acted_at": "2026-09-16",
       "action_code": "",
       "references": [],
-      "text": "Received in the Senate.",
+      "text": "Received in the Senate, read twice.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-15",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [],
+      "result": "pass",
+      "status": "PASSED:BILL",
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote2",
+      "where": "s"
     }
   ],
   "amendments": [],
@@ -217,6 +229,8 @@
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-09-16T11:33:25-04:00",
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-15",
     "vetoed": false
   },
   "introduced_at": "2026-06-18",
@@ -246,8 +260,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "PASS_OVER:HOUSE",
-  "status_at": "2026-09-16T11:33:25-04:00",
+  "status": "PASSED:BILL",
+  "status_at": "2026-12-15",
   "subjects": [
     "Animal protection and human-animal relationships",
     "Border security and unlawful immigration",
@@ -329,6 +343,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-10-31T02:42:11Z",
+  "updated_at": "2026-12-16T11:56:31Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9327.xml"
 }

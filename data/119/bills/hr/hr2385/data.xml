@@ -1,16 +1,19 @@
-<bill session="119" type="h" number="2385" updated="2026-12-15T17:29:29Z">
+<bill session="119" type="h" number="2385" updated="2026-12-16T11:56:38Z">
   <state datetime="2026-12-14T17:25:28-05:00">PASS_OVER:HOUSE</state>
   <status>
     <unknown datetime="2026-12-14T17:25:28-05:00"/>
   </status>
   <introduced datetime="2025-03-26"/>
   <titles>
-    <title type="display">CREATE AI Act of 2026</title>
     <title type="short" as="introduced">CREATE AI Act of 2025</title>
     <title type="short" as="introduced">Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2025</title>
     <title type="short" as="reported to house">CREATE AI Act of 2026</title>
     <title type="short" as="reported to house">Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2026</title>
+    <title type="short" as="passed house">CREATE AI Act of 2026</title>
+    <title type="short" as="passed house">Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2026</title>
     <title type="official" as="introduced">To establish the National Artificial Intelligence Research Resource, and for other purposes.</title>
+    <title type="official">To establish the National Artificial Intelligence Research Resource, and for other purposes.</title>
+    <title type="display">CREATE AI Act of 2026</title>
   </titles>
   <sponsor bioguide_id="O000019"/>
   <cosponsors>
@@ -87,8 +90,12 @@
     <action datetime="2026-12-14T17:25:30-05:00">
       <text>Motion to reconsider laid on the table Agreed to without objection.</text>
     </action>
+    <action datetime="2026-12-15">
+      <text>Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.</text>
+    </action>
   </actions>
   <committees>
+    <committee code="SSCM" name="Senate Commerce, Science, and Transportation" subcommittee="" activity="Referred To"/>
     <committee code="HSSY" name="House Science, Space, and Technology" subcommittee="" activity="Reported By, Markup By, Referred To"/>
   </committees>
   <relatedbills>

@@ -1,12 +1,13 @@
-<bill session="119" type="s" number="443" updated="2025-12-05T21:50:45Z">
-  <state datetime="2025-02-06">REFERRED</state>
+<bill session="119" type="s" number="443" updated="2026-12-16T12:24:40Z">
+  <state datetime="2026-12-15">PASS_OVER:SENATE</state>
   <status>
-    <introduced datetime="2025-02-06"/>
+    <unknown datetime="2026-12-15"/>
   </status>
   <introduced datetime="2025-02-06"/>
   <titles>
     <title type="display">Fire Management Assistance Grants for Tribal Governments Act</title>
     <title type="short" as="introduced">Fire Management Assistance Grants for Tribal Governments Act</title>
+    <title type="short" as="passed senate">Fire Management Assistance Grants for Tribal Governments Act</title>
     <title type="official" as="introduced">A bill to amend the Robert T. Stafford Disaster Relief and Emergency Assistance Act to allow Indian tribal governments to directly request fire management assistance declarations and grants, and for other purposes.</title>
   </titles>
   <sponsor bioguide_id="P000595"/>
@@ -20,9 +21,24 @@
     <action datetime="2025-02-06" state="REFERRED">
       <text>Read twice and referred to the Committee on Homeland Security and Governmental Affairs.</text>
     </action>
+    <action datetime="2026-12-15">
+      <text>Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-15" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate without amendment by Unanimous Consent.</text>
+    </vote>
+    <action datetime="2026-12-15">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
+    <action datetime="2026-12-15T17:39:20-05:00">
+      <text>Received in the House.</text>
+    </action>
+    <action datetime="2026-12-15T17:48:59-05:00">
+      <text>Held at the desk.</text>
+    </action>
   </actions>
   <committees>
-    <committee code="SSGA" name="Senate Homeland Security and Governmental Affairs" subcommittee="" activity="Referred To"/>
+    <committee code="SSGA" name="Senate Homeland Security and Governmental Affairs" subcommittee="" activity="Discharged From, Referred To"/>
   </committees>
   <relatedbills>
     <bill session="119" type="h" number="3957" relation="unknown"/>
@@ -32,5 +48,11 @@
     <term name="Emergency management"/>
   </subjects>
   <amendments/>
-  <summary date="2025-06-13T19:38:07Z" status="Introduced in Senate"></summary>
+  <summary date="2025-06-13T19:38:07Z" status="Introduced in Senate">Fire Management Assistance Grants for Tribal Governments Act
+
+This bill allows Indian tribal governments to directly participate in the Federal Emergency Management Agency (FEMA) Fire Management Assistance Grant (FMAG) program, as opposed to participating through states.
+
+Currently, only states may submit requests to FEMA for declarations authorizing FMAG assistance, and Indian tribal governments affected by a fire must use a state&#8217;s authorization to receive FMAG assistance. The bill authorizes Indian tribal governments to submit FMAG declaration requests directly to&#160;FEMA and receive FMAG assistance under their own declarations. Indian tribal governments may still choose instead to receive&#160;FMAG assistance under an authorization requested by a state.
+
+Also, the bill requires FEMA to update its FMAG regulations within one year after enactment to carry out the bill.</summary>
 </bill>

@@ -1,12 +1,12 @@
-<bill session="119" type="h" number="4047" updated="2025-12-19T09:08:18Z">
+<bill session="119" type="h" number="4047" updated="2026-12-15T22:40:32Z">
   <state datetime="2025-06-17">REFERRED</state>
   <status>
     <introduced datetime="2025-06-17"/>
   </status>
   <introduced datetime="2025-06-17"/>
   <titles>
-    <title type="display">Coastal Communities Ocean Acidification Act of 2025</title>
     <title type="short" as="introduced">Coastal Communities Ocean Acidification Act of 2025</title>
+    <title type="display">Coastal Communities Ocean Acidification Act of 2025</title>
     <title type="official" as="introduced">To amend the Federal Ocean Acidification Research And Monitoring Act of 2009 to require the Secretary of Commerce, acting through the Administrator of the National Oceanic and Atmospheric Administration, to collaborate with State and local governments and Indian Tribes on vulnerability assessments related to ocean acidification, research planning, and similar activities, and for other purposes.</title>
   </titles>
   <sponsor bioguide_id="P000597"/>
@@ -38,7 +38,10 @@
   <committees>
     <committee code="HSSY" name="House Science, Space, and Technology" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="118" type="h" number="676" relation="cross-congress related"/>
+    <bill session="118" type="s" number="1808" relation="cross-congress related"/>
+  </relatedbills>
   <subjects>
     <term name="Public lands and natural resources"/>
   </subjects>

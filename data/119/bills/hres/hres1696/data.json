@@ -17,6 +17,69 @@
       "status": "REFERRED",
       "text": "Referred to the House Committee on Rules.",
       "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-15T13:56:14-05:00",
+      "action_code": "H30300",
+      "references": [],
+      "text": "Mrs. Cammack moved to suspend the rules and agree to the resolution, as amended.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-15T13:56:35-05:00",
+      "action_code": "H30000",
+      "references": [
+        {
+          "reference": "CR H7198-7199",
+          "type": "consideration"
+        },
+        {
+          "reference": "CR H7198",
+          "type": "text"
+        }
+      ],
+      "text": "Considered under suspension of the rules.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-15T13:56:37-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H. Res. 1696.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-15T14:13:56-05:00",
+      "action_code": "H37220",
+      "references": [],
+      "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-15T17:09:35-05:00",
+      "action_code": "H30000",
+      "references": [
+        {
+          "reference": "CR H7203-7204",
+          "type": "consideration"
+        }
+      ],
+      "text": "Considered as unfinished business.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-15T17:17:46-05:00",
+      "action_code": "H37300",
+      "how": "roll",
+      "references": [],
+      "result": "fail",
+      "roll": "362",
+      "status": "PROV_KILL:SUSPENSIONFAILED",
+      "suspension": true,
+      "text": "On motion to suspend the rules and agree to the resolution, as amended Failed by the Yeas and Nays: (2/3 required): 220 - 202 (Roll no. 362).",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "h"
     }
   ],
   "amendments": [],
@@ -37,9 +100,12 @@
   "cosponsors": [],
   "enacted_as": null,
   "history": {
-    "active": false,
+    "active": true,
+    "active_at": "2026-12-15T13:56:14-05:00",
     "awaiting_signature": false,
     "enacted": false,
+    "house_passage_result": "fail",
+    "house_passage_result_at": "2026-12-15T17:17:46-05:00",
     "vetoed": false
   },
   "introduced_at": "2026-12-11",
@@ -56,13 +122,18 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "REFERRED",
-  "status_at": "2026-12-11",
+  "status": "PROV_KILL:SUSPENSIONFAILED",
+  "status_at": "2026-12-15T17:17:46-05:00",
   "subjects": [
     "Congress"
   ],
   "subjects_top_term": "Congress",
-  "summary": null,
+  "summary": {
+    "as": "Other Summary Version, House",
+    "asOf": "2026-12-11",
+    "date": "2026-12-15T21:13:41Z",
+    "text": "The following analysis is based on draft bill text that was made available by the House of Representatives.\n\nThis resolution requires House of Representatives employees to undergo criminal background checks and disclose foreign ties. This requirement takes effect January 1, 2028.\n\nFirst, the bill requires employing offices to pay the Capitol Police to conduct\u00a0a criminal background check of each covered employee within 90 days after the employee commences employment. (Covered employees are those employed within a Member\u2019s office or the office of a standing or select committee.)\n\nCovered employees must also report to the Clerk of the House any specified foreign ties the employee has or any such ties they had within the preceding three years.\u00a0Specifically, a covered employee must report (1)\u00a0if the employee has been an agent of a foreign government or political party; (2) any payments the employee received from foreign governments; (3) any contracts or agreements the employee entered into with a foreign government; or (4) if the employee is\u00a0a citizen or national of a foreign country (regardless of whether the employee is a U.S. citizen or national).\n\nThe results of background checks and foreign ties reports may be disclosed only to the head of the employing office (e.g., committee chair).\u00a0The office head must generally keep the information confidential but may disclose it to obtain legal advice.\n\nEmployees must be provided with written notice of foreign ties reporting requirements and generally must file reports within 30 days thereafter and\u00a0any time covered\u00a0foreign ties apply."
+  },
   "titles": [
     {
       "as": "introduced",
@@ -79,6 +150,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-14T13:53:10Z",
+  "updated_at": "2026-12-16T20:05:30Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1696.xml"
 }

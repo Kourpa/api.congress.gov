@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>7432</number>
-    <updateDate>2026-12-15T16:31:46Z</updateDate>
-    <updateDateIncludingText>2026-12-15T16:31:46Z</updateDateIncludingText>
+    <updateDate>2026-12-16T11:56:32Z</updateDate>
+    <updateDateIncludingText>2026-12-16T11:56:32Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -170,6 +170,14 @@
       </item>
     </relatedBills>
     <actions>
+      <item>
+        <actionDate>2026-12-15</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Message on Senate action sent to the House.</text>
+        <type>Floor</type>
+      </item>
       <item>
         <actionDate>2026-12-14</actionDate>
         <sourceSystem>
@@ -605,6 +613,16 @@
     <title>Fostering the Future Act</title>
     <titles>
       <item>
+        <titleType>Short Titles from ENR (Enrolled) bill text</titleType>
+        <titleTypeCode>147</titleTypeCode>
+        <title>Fostering the Future Act</title>
+        <updateDate>2026-12-16T08:13:37Z</updateDate>
+        <chamberCode>J</chamberCode>
+        <chamberName>Joint</chamberName>
+        <billTextVersionName>Enrolled Bill</billTextVersionName>
+        <billTextVersionCode>ENR</billTextVersionCode>
+      </item>
+      <item>
         <titleType>Display Title</titleType>
         <titleTypeCode>45</titleTypeCode>
         <title>Fostering the Future Act</title>
@@ -679,6 +697,19 @@
     </titles>
     <textVersions>
       <item>
+        <type>Enrolled Bill</type>
+        <date/>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr7432enr/uslm/BILLS-119hr7432enr.xml</url>
+            <type>United States Legislative Markup</type>
+          </item>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr7432enr/xml/BILLS-119hr7432enr.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
         <type>Referred in Senate</type>
         <date>2026-05-20T04:00:00Z</date>
         <formats>
@@ -716,8 +747,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-12-14</actionDate>
-      <text>Passed Senate without amendment by Unanimous Consent. (consideration: CR S6505-6506)</text>
+      <actionDate>2026-12-15</actionDate>
+      <text>Message on Senate action sent to the House.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

@@ -29,6 +29,76 @@
       "text": "Placed on the House Calendar, Calendar No. 105.",
       "type": "calendar",
       "under": null
+    },
+    {
+      "acted_at": "2026-12-15T13:19:46-05:00",
+      "action_code": "H30000",
+      "references": [
+        {
+          "reference": "CR H7193-7198",
+          "type": "consideration"
+        },
+        {
+          "reference": "CR H7193",
+          "type": "text"
+        }
+      ],
+      "text": "Considered as privileged matter.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-15T13:21:45-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with one hour of debate on H. Res. 1699.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-15T13:54:41-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "POSTPONED PROCEEDINGS - At the conclusion of debate on H. Res. 1699, the Chair put the question on ordering the previous question and by voice vote announced the ayes had prevailed. Mr. McGovern demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-15T15:45:45-05:00",
+      "action_code": "H30000",
+      "references": [
+        {
+          "reference": "CR H7201-7202",
+          "type": "consideration"
+        }
+      ],
+      "text": "Considered as unfinished business.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-15T16:15:26-05:00",
+      "action_code": "H35000",
+      "references": [],
+      "text": "On ordering the previous question Agreed to by the Yeas and Nays: 213 - 210 (Roll no. 358).",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-15T16:55:09-05:00",
+      "action_code": "H37100",
+      "how": "roll",
+      "references": [],
+      "result": "fail",
+      "roll": "359",
+      "status": "FAIL:ORIGINATING:HOUSE",
+      "suspension": null,
+      "text": "On agreeing to the resolution Failed by recorded vote: 212 - 216 (Roll no. 359).",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-15T16:55:11-05:00",
+      "action_code": "H38310",
+      "references": [],
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -55,6 +125,8 @@
     "active_at": "2026-12-14T17:50:31-05:00",
     "awaiting_signature": false,
     "enacted": false,
+    "house_passage_result": "fail",
+    "house_passage_result_at": "2026-12-15T16:55:09-05:00",
     "vetoed": false
   },
   "introduced_at": "2026-12-14",
@@ -78,8 +150,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "INTRODUCED",
-  "status_at": "2026-12-14",
+  "status": "FAIL:ORIGINATING:HOUSE",
+  "status_at": "2026-12-15T16:55:09-05:00",
   "subjects": [
     "House of Representatives",
     "Legislative rules and procedure"
@@ -102,6 +174,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-15T20:51:19Z",
+  "updated_at": "2026-12-16T20:06:01Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1699.xml"
 }

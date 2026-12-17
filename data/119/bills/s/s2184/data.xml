@@ -1,12 +1,13 @@
-<bill session="119" type="s" number="2184" updated="2026-08-10T11:51:27Z">
-  <state datetime="2025-06-26">REFERRED</state>
+<bill session="119" type="s" number="2184" updated="2026-12-16T11:58:32Z">
+  <state datetime="2026-12-15">PASS_OVER:SENATE</state>
   <status>
-    <introduced datetime="2025-06-26"/>
+    <unknown datetime="2026-12-15"/>
   </status>
   <introduced datetime="2025-06-26"/>
   <titles>
     <title type="display">Srebrenica Genocide Remembrance Act of 2025</title>
     <title type="short" as="introduced">Srebrenica Genocide Remembrance Act of 2025</title>
+    <title type="short" as="passed senate">Srebrenica Genocide Remembrance Act of 2025</title>
     <title type="official" as="introduced">A bill to designate July 11 as National Day of Remembrance for the Victims of the Srebrenica Genocide.</title>
   </titles>
   <sponsor bioguide_id="S001181"/>
@@ -20,9 +21,15 @@
     <action datetime="2025-06-26" state="REFERRED">
       <text>Read twice and referred to the Committee on the Judiciary.</text>
     </action>
+    <action datetime="2026-12-15">
+      <text>Senate Committee on the Judiciary discharged by Unanimous Consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-15" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate without amendment by Unanimous Consent.</text>
+    </vote>
   </actions>
   <committees>
-    <committee code="SSJU" name="Senate Judiciary" subcommittee="" activity="Referred To"/>
+    <committee code="SSJU" name="Senate Judiciary" subcommittee="" activity="Discharged From, Referred To"/>
   </committees>
   <relatedbills/>
   <subjects>

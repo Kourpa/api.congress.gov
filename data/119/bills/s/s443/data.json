@@ -17,6 +17,49 @@
       "status": "REFERRED",
       "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
       "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-15",
+      "action_code": "",
+      "committees": [
+        "SSGA"
+      ],
+      "references": [],
+      "text": "Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-15",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [],
+      "result": "pass",
+      "status": "PASS_OVER:SENATE",
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "s"
+    },
+    {
+      "acted_at": "2026-12-15",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-15T17:39:20-05:00",
+      "action_code": "H14000",
+      "references": [],
+      "text": "Received in the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-15T17:48:59-05:00",
+      "action_code": "H15000",
+      "references": [],
+      "text": "Held at the desk.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -27,6 +70,7 @@
   "committees": [
     {
       "activity": [
+        "Discharged From",
         "Referred To"
       ],
       "committee": "Senate Homeland Security and Governmental Affairs",
@@ -48,9 +92,12 @@
   ],
   "enacted_as": null,
   "history": {
-    "active": false,
+    "active": true,
+    "active_at": "2026-12-15",
     "awaiting_signature": false,
     "enacted": false,
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-15",
     "vetoed": false
   },
   "introduced_at": "2025-02-06",
@@ -80,8 +127,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "REFERRED",
-  "status_at": "2025-02-06",
+  "status": "PASS_OVER:SENATE",
+  "status_at": "2026-12-15",
   "subjects": [
     "Emergency management"
   ],
@@ -90,7 +137,7 @@
     "as": "Introduced in Senate",
     "asOf": "2025-02-06",
     "date": "2025-06-13T19:38:07Z",
-    "text": ""
+    "text": "Fire Management Assistance Grants for Tribal Governments Act\n\nThis bill allows Indian tribal governments to directly participate in the Federal Emergency Management Agency (FEMA) Fire Management Assistance Grant (FMAG) program, as opposed to participating through states.\n\nCurrently, only states may submit requests to FEMA for declarations authorizing FMAG assistance, and Indian tribal governments affected by a fire must use a state\u2019s authorization to receive FMAG assistance. The bill authorizes Indian tribal governments to submit FMAG declaration requests directly to\u00a0FEMA and receive FMAG assistance under their own declarations. Indian tribal governments may still choose instead to receive\u00a0FMAG assistance under an authorization requested by a state.\n\nAlso, the bill requires FEMA to update its FMAG regulations within one year after enactment to carry out the bill."
   },
   "titles": [
     {
@@ -108,6 +155,13 @@
       "type": "short"
     },
     {
+      "as": "passed senate",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Fire Management Assistance Grants for Tribal Governments Act",
+      "type": "short"
+    },
+    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -115,6 +169,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2025-12-05T21:50:45Z",
+  "updated_at": "2026-12-16T12:24:40Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s443.xml"
 }

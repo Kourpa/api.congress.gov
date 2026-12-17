@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>5584</number>
-    <updateDate>2026-12-15T17:28:55Z</updateDate>
-    <updateDateIncludingText>2026-12-15T17:28:55Z</updateDateIncludingText>
+    <updateDate>2026-12-16T11:56:34Z</updateDate>
+    <updateDateIncludingText>2026-12-16T14:34:04Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -13,6 +13,18 @@
     <legislationUrl>https://www.congress.gov/bill/119th-congress/house-bill/5584</legislationUrl>
     <constitutionalAuthorityStatementText><![CDATA[<pre>[Congressional Record Volume 171, Number 158 (Friday, September 26, 2025)][House]From the Congressional Record Online through the Government Publishing Office [<a href="https://www.gpo.gov">www.gpo.gov</a>]By Mr. KEAN:H.R. 5584.Congress has the power to enact this legislation pursuantto the following:Article I, Section 8, Clause 18:``The Congress shall have Power . . . To make all Lawswhich shall be necessary and proper for carrying intoExecution the foregoing Powers, and all other Powers vestedby this Constitution in the Government of the United States,or in any Department or Officer thereof.''[Page H4502]</pre>]]></constitutionalAuthorityStatementText>
     <committees>
+      <item>
+        <systemCode>sscm00</systemCode>
+        <name>Commerce, Science, and Transportation Committee</name>
+        <chamber>Senate</chamber>
+        <type>Standing</type>
+        <activities>
+          <item>
+            <name>Referred To</name>
+            <date>2026-12-15T23:59:52Z</date>
+          </item>
+        </activities>
+      </item>
       <item>
         <systemCode>hssy00</systemCode>
         <name>Science, Space, and Technology Committee</name>
@@ -54,6 +66,20 @@
     </relatedBills>
     <actions>
       <item>
+        <actionDate>2026-12-15</actionDate>
+        <committees>
+          <item>
+            <systemCode>sscm00</systemCode>
+            <name>Commerce, Science, and Transportation Committee</name>
+          </item>
+        </committees>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.</text>
+        <type>IntroReferral</type>
+      </item>
+      <item>
         <actionDate>2026-12-14</actionDate>
         <actionTime>17:10:25</actionTime>
         <text>Motion to reconsider laid on the table Agreed to without objection.</text>
@@ -78,7 +104,7 @@
       <item>
         <actionDate>2026-12-14</actionDate>
         <actionTime>17:10:21</actionTime>
-        <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.</text>
+        <text>Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7118)</text>
         <type>Floor</type>
         <actionCode>8000</actionCode>
         <sourceSystem>
@@ -374,6 +400,36 @@
     <title>LIFT AI Act</title>
     <titles>
       <item>
+        <titleType>Short Title(s) as Passed House</titleType>
+        <titleTypeCode>104</titleTypeCode>
+        <title>Literacy in Future Technologies Artificial Intelligence Act</title>
+        <updateDate>2026-12-16T04:38:27Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Engrossed in House</billTextVersionName>
+        <billTextVersionCode>EH</billTextVersionCode>
+      </item>
+      <item>
+        <titleType>Short Title(s) as Passed House</titleType>
+        <titleTypeCode>104</titleTypeCode>
+        <title>LIFT AI Act</title>
+        <updateDate>2026-12-16T04:38:27Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Engrossed in House</billTextVersionName>
+        <billTextVersionCode>EH</billTextVersionCode>
+      </item>
+      <item>
+        <titleType>Official Title from EH (Engrossed in House) bill text</titleType>
+        <titleTypeCode>259</titleTypeCode>
+        <title>To improve educational efforts related to artificial intelligence literacy at the K through 12 level, and for other purposes.</title>
+        <updateDate>2026-12-16T04:38:27Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Engrossed in House</billTextVersionName>
+        <billTextVersionCode>EH</billTextVersionCode>
+      </item>
+      <item>
         <titleType>Short Title(s) as Reported to House</titleType>
         <titleTypeCode>102</titleTypeCode>
         <title>LIFT AI Act</title>
@@ -402,7 +458,7 @@
       <item>
         <titleType>Short Title(s) as Introduced</titleType>
         <titleTypeCode>101</titleTypeCode>
-        <title>LIFT AI Act</title>
+        <title>Literacy in Future Technologies Artificial Intelligence Act</title>
         <updateDate>2025-10-04T10:23:12Z</updateDate>
         <billTextVersionName>Introduced in House</billTextVersionName>
         <billTextVersionCode>IH</billTextVersionCode>
@@ -410,7 +466,7 @@
       <item>
         <titleType>Short Title(s) as Introduced</titleType>
         <titleTypeCode>101</titleTypeCode>
-        <title>Literacy in Future Technologies Artificial Intelligence Act</title>
+        <title>LIFT AI Act</title>
         <updateDate>2025-10-04T10:23:12Z</updateDate>
         <billTextVersionName>Introduced in House</billTextVersionName>
         <billTextVersionCode>IH</billTextVersionCode>
@@ -435,6 +491,15 @@
         </formats>
       </item>
       <item>
+        <type>Engrossed in House</type>
+        <date>2026-12-14T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr5584eh/xml/BILLS-119hr5584eh.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
         <type>Introduced in House</type>
         <date>2025-09-26T04:00:00Z</date>
         <formats>
@@ -445,9 +510,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-12-14</actionDate>
-      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
-      <actionTime>17:10:25</actionTime>
+      <actionDate>2026-12-15</actionDate>
+      <text>Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

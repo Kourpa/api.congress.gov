@@ -124,6 +124,25 @@
       "references": [],
       "text": "Message on House action received in Senate and at desk: House amendment to Senate bill.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-15",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [],
+      "result": "pass",
+      "status": "PASSED:BILL",
+      "text": "Senate agreed to the House amendment to S. 4631 by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "pingpong",
+      "where": "s"
+    },
+    {
+      "acted_at": "2026-12-15",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -154,7 +173,7 @@
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-12-02T16:18:26-05:00",
     "senate_passage_result": "pass",
-    "senate_passage_result_at": "2026-05-21",
+    "senate_passage_result_at": "2026-12-15",
     "vetoed": false
   },
   "introduced_at": "2026-05-21",
@@ -185,6 +204,12 @@
       "identified_by": "CRS",
       "reason": "related",
       "type": "bill"
+    },
+    {
+      "bill_id": "s5725-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
     }
   ],
   "short_title": "Expanding Whistleblower Protections for Contractors Act of 2026",
@@ -196,8 +221,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "PASS_BACK:HOUSE",
-  "status_at": "2026-12-02T16:18:26-05:00",
+  "status": "PASSED:BILL",
+  "status_at": "2026-12-15",
   "subjects": [
     "Administrative remedies",
     "Department of Defense",
@@ -236,6 +261,13 @@
       "type": "short"
     },
     {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Expanding Whistleblower Protections for Contractors Act of 2026",
+      "type": "short"
+    },
+    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -243,6 +275,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-12T00:16:44Z",
+  "updated_at": "2026-12-16T16:46:23Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4631.xml"
 }

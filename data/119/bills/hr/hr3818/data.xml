@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="3818" updated="2025-09-08T15:45:16Z">
+<bill session="119" type="h" number="3818" updated="2026-12-15T22:25:24Z">
   <state datetime="2025-06-06">REFERRED</state>
   <status>
     <introduced datetime="2025-06-06"/>
@@ -26,7 +26,10 @@
     <committee code="HSPW" name="House Transportation and Infrastructure" subcommittee="" activity="Referred To"/>
     <committee code="HSPW02" name="House Transportation and Infrastructure" subcommittee="Water Resources and Environment" activity="Referral"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="117" type="h" number="2157" relation="cross-congress related"/>
+    <bill session="118" type="h" number="2504" relation="cross-congress related"/>
+  </relatedbills>
   <subjects>
     <term name="Water resources development"/>
   </subjects>

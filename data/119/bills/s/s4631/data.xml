@@ -1,12 +1,13 @@
-<bill session="119" type="s" number="4631" updated="2026-12-12T00:16:44Z">
-  <state datetime="2026-12-02T16:18:26-05:00">PASS_BACK:HOUSE</state>
+<bill session="119" type="s" number="4631" updated="2026-12-16T16:46:23Z">
+  <state datetime="2026-12-15">PASSED:BILL</state>
   <status>
-    <unknown datetime="2026-12-02T16:18:26-05:00"/>
+    <unknown datetime="2026-12-15"/>
   </status>
   <introduced datetime="2026-05-21"/>
   <titles>
     <title type="display">Expanding Whistleblower Protections for Contractors Act of 2026</title>
     <title type="short" as="passed senate">Expanding Whistleblower Protections for Contractors Act of 2026</title>
+    <title type="short">Expanding Whistleblower Protections for Contractors Act of 2026</title>
     <title type="short">Expanding Whistleblower Protections for Contractors Act of 2026</title>
     <title type="official" as="introduced">A bill to ensure that whistleblowers, including contractors, are protected from retaliation when a Federal employee orders a reprisal, and for other purposes.</title>
   </titles>
@@ -59,6 +60,12 @@
     <action datetime="2026-12-07">
       <text>Message on House action received in Senate and at desk: House amendment to Senate bill.</text>
     </action>
+    <vote how="by Unanimous Consent" type="pingpong" datetime="2026-12-15" where="s" result="pass" state="PASSED:BILL">
+      <text>Senate agreed to the House amendment to S. 4631 by Unanimous Consent.</text>
+    </vote>
+    <action datetime="2026-12-15">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
   </actions>
   <committees/>
   <relatedbills>
@@ -66,6 +73,7 @@
     <bill session="119" type="h" number="5578" relation="unknown"/>
     <bill session="119" type="s" number="874" relation="unknown"/>
     <bill session="119" type="s" number="4952" relation="unknown"/>
+    <bill session="119" type="s" number="5725" relation="unknown"/>
   </relatedbills>
   <subjects>
     <term name="Government operations and politics"/>

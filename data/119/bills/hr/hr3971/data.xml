@@ -1,12 +1,12 @@
-<bill session="119" type="h" number="3971" updated="2025-12-16T09:05:31Z">
+<bill session="119" type="h" number="3971" updated="2026-12-15T22:36:34Z">
   <state datetime="2025-06-12">REFERRED</state>
   <status>
     <introduced datetime="2025-06-12"/>
   </status>
   <introduced datetime="2025-06-12"/>
   <titles>
-    <title type="display">Domestic Workers Bill of Rights Act</title>
     <title type="short" as="introduced">Domestic Workers Bill of Rights Act</title>
+    <title type="display">Domestic Workers Bill of Rights Act</title>
     <title type="official" as="introduced">To enhance the rights of domestic employees, and for other purposes.</title>
   </titles>
   <sponsor bioguide_id="J000298"/>
@@ -158,7 +158,10 @@
     <committee code="HSHA" name="House Committee on House Administration" subcommittee="" activity="Referred To"/>
     <committee code="HSED" name="House Education and Workforce" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="118" type="h" number="8732" relation="cross-congress related"/>
+    <bill session="118" type="s" number="4552" relation="cross-congress related"/>
+  </relatedbills>
   <subjects>
     <term name="Labor and employment"/>
   </subjects>

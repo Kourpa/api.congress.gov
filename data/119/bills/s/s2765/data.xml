@@ -1,12 +1,13 @@
-<bill session="119" type="s" number="2765" updated="2026-06-30T21:39:43Z">
-  <state datetime="2025-09-10">REFERRED</state>
+<bill session="119" type="s" number="2765" updated="2026-12-16T12:25:21Z">
+  <state datetime="2026-12-15">PASS_OVER:SENATE</state>
   <status>
-    <introduced datetime="2025-09-10"/>
+    <unknown datetime="2026-12-15"/>
   </status>
   <introduced datetime="2025-09-10"/>
   <titles>
     <title type="display">Advisory Committee on the Records of Congress Sunset Act</title>
     <title type="short" as="introduced">Advisory Committee on the Records of Congress Sunset Act</title>
+    <title type="short" as="passed senate">Advisory Committee on the Records of Congress Sunset Act</title>
     <title type="official" as="introduced">A bill to sunset the Advisory Committee on the Records of Congress, and for other purposes.</title>
   </titles>
   <sponsor bioguide_id="P000595"/>
@@ -20,15 +21,33 @@
     <action datetime="2025-09-10" state="REFERRED">
       <text>Read twice and referred to the Committee on Homeland Security and Governmental Affairs.</text>
     </action>
+    <action datetime="2026-12-15">
+      <text>Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-15" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate without amendment by Unanimous Consent.</text>
+    </vote>
+    <action datetime="2026-12-15">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
+    <action datetime="2026-12-15T17:39:22-05:00">
+      <text>Received in the House.</text>
+    </action>
+    <action datetime="2026-12-15T17:49:15-05:00">
+      <text>Held at the desk.</text>
+    </action>
   </actions>
   <committees>
-    <committee code="SSGA" name="Senate Homeland Security and Governmental Affairs" subcommittee="" activity="Referred To"/>
+    <committee code="SSGA" name="Senate Homeland Security and Governmental Affairs" subcommittee="" activity="Discharged From, Referred To"/>
   </committees>
   <relatedbills>
     <bill session="119" type="h" number="9360" relation="unknown"/>
   </relatedbills>
   <subjects>
     <term name="Government operations and politics"/>
+    <term name="Advisory bodies"/>
+    <term name="Congressional operations and organization"/>
+    <term name="Government information and archives"/>
   </subjects>
   <amendments/>
 </bill>

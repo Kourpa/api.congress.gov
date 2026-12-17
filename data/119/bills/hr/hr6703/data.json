@@ -171,11 +171,44 @@
       "acted_at": "2025-12-18",
       "action_code": "",
       "references": [],
-      "text": "Received in the Senate.",
+      "text": "Received in the Senate, read twice.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-15",
+      "action_code": "",
+      "references": [],
+      "text": "Measure laid before Senate by unanimous consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-15",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [],
+      "result": "pass",
+      "status": "PASS_BACK:SENATE",
+      "text": "Passed Senate with an amendment by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote2",
+      "where": "s"
+    },
+    {
+      "acted_at": "2026-12-15",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
       "type": "action"
     }
   ],
-  "amendments": [],
+  "amendments": [
+    {
+      "amendment_id": "samdt7093-119",
+      "amendment_type": "samdt",
+      "chamber": "s",
+      "number": "7093"
+    }
+  ],
   "bill_id": "hr6703-119",
   "bill_type": "hr",
   "by_request": false,
@@ -215,6 +248,8 @@
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2025-12-17T18:27:54-05:00",
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-15",
     "vetoed": false
   },
   "introduced_at": "2025-12-15",
@@ -235,7 +270,7 @@
       "type": "bill"
     }
   ],
-  "short_title": "Lower Health Care Premiums for All Americans Act",
+  "short_title": "America the Beautiful Act",
   "sponsor": {
     "bioguide_id": "M001215",
     "district": "1",
@@ -244,8 +279,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "PASS_OVER:HOUSE",
-  "status_at": "2025-12-17T18:27:54-05:00",
+  "status": "PASS_BACK:SENATE",
+  "status_at": "2026-12-15",
   "subjects": [
     "Administrative law and regulatory procedures",
     "Civil actions and liability",
@@ -267,6 +302,13 @@
   "summary": null,
   "titles": [
     {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "America the Beautiful Act",
+      "type": "display"
+    },
+    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -284,8 +326,8 @@
       "as": null,
       "is_for_portion": false,
       "textVersionCode": null,
-      "title": "Lower Health Care Premiums for All Americans Act",
-      "type": "display"
+      "title": "America the Beautiful Act",
+      "type": "short"
     },
     {
       "as": "introduced",
@@ -295,6 +337,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-04-08T16:50:52Z",
+  "updated_at": "2026-12-16T12:08:35Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6703.xml"
 }

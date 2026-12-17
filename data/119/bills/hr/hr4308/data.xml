@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="4308" updated="2025-07-30T13:47:05Z">
+<bill session="119" type="h" number="4308" updated="2026-12-15T22:54:21Z">
   <state datetime="2025-07-10">REFERRED</state>
   <status>
     <introduced datetime="2025-07-10"/>
@@ -25,7 +25,10 @@
   <committees>
     <committee code="HSIF" name="House Energy and Commerce" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="117" type="h" number="425" relation="cross-congress related"/>
+    <bill session="118" type="h" number="1520" relation="cross-congress related"/>
+  </relatedbills>
   <subjects>
     <term name="Energy"/>
   </subjects>

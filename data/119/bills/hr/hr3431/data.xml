@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="3431" updated="2025-06-04T15:44:06Z">
+<bill session="119" type="h" number="3431" updated="2026-12-15T22:11:40Z">
   <state datetime="2025-05-15">REFERRED</state>
   <status>
     <introduced datetime="2025-05-15"/>
@@ -22,7 +22,10 @@
   <committees>
     <committee code="HSGO" name="House Oversight and Government Reform" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="117" type="h" number="1327" relation="cross-congress related"/>
+    <bill session="118" type="h" number="2703" relation="cross-congress related"/>
+  </relatedbills>
   <subjects>
     <term name="Energy"/>
   </subjects>

@@ -352,6 +352,16 @@
       "status": "ENACTED:SIGNED",
       "text": "Signed by President.",
       "type": "signed"
+    },
+    {
+      "acted_at": "2026-12-12",
+      "action_code": "E40000",
+      "congress": "119",
+      "law": "public",
+      "number": "163",
+      "references": [],
+      "text": "Became Public Law No: 119-163.",
+      "type": "enacted"
     }
   ],
   "amendments": [
@@ -772,13 +782,17 @@
       "withdrawn_at": null
     }
   ],
-  "enacted_as": null,
+  "enacted_as": {
+    "congress": "119",
+    "law_type": "public",
+    "number": "163"
+  },
   "history": {
     "active": true,
     "active_at": "2025-04-29",
-    "awaiting_signature": true,
-    "awaiting_signature_since": "2026-12-12",
-    "enacted": false,
+    "awaiting_signature": false,
+    "enacted": true,
+    "enacted_at": "2026-12-12",
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-12-09T13:39:36-05:00",
     "senate_cloture_result": "pass",
@@ -789,7 +803,7 @@
   },
   "introduced_at": "2025-02-24",
   "number": "1520",
-  "official_title": "To prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.",
+  "official_title": "Making continuing appropriations and extensions for fiscal year 2027, and for other purposes.",
   "popular_title": null,
   "related_bills": [
     {
@@ -833,6 +847,27 @@
     "text": "The following analysis is based on\u00a0draft bill text that was made available by the House of Representatives.\n\nFurther Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027\n\nThis bill provides full-year FY2027 appropriations for the legislative branch, military construction, and veterans affairs; provides continuing FY2027 appropriations to other federal agencies through March 19, 2027; and extends various expiring programs and authorities. It also prohibits certain policies that deny or restrict access to organ transplants based on an individual\u2019s disability.\n\nSpecifically, the bill provides appropriations through the remainder\u00a0of FY2027 for the legislative branch, military construction, the Department of Veterans Affairs, and related agencies. The bill also includes the House-passed version of H.R.10204 (Legislative Branch Agencies Clarification Act), which revises the procedures for appointing and removing the Librarian of Congress, the Director of the Government Publishing Office, and the Register of Copyrights.\n\nThe bill provides continuing FY2027 appropriations to the other federal agencies through the earlier of March 19, 2027, or the enactment of the applicable appropriations act. This is known as a continuing resolution (CR) and prevents a partial government shutdown that would otherwise occur if the FY2027 appropriations bills that fund these agencies have not been enacted when the existing CR expires on December 11, 2026.\n\nThe\u00a0CR funds most programs and activities at the FY2026 levels with several exceptions that provide funding flexibility and additional appropriations for various programs.\n\nIn addition, the bill extends several expiring programs and authorities, including authorities related to\n\npublic health,human services,Medicare,surface transportation,agriculture,cybersecurity,defense production, andveterans benefits.The bill also expressly prohibits organ transplant service providers that receive federal funds and state and local government programs\u00a0from denying or restricting an individual's access to organ transplants on the basis of the individual's disability, except in limited circumstances."
   },
   "titles": [
+    {
+      "as": "introduced",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "To prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.",
+      "type": "official"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "To prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.",
+      "type": "official"
+    },
+    {
+      "as": "agreed to by house and senate",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Making continuing appropriations and extensions for fiscal year 2027, and for other purposes.",
+      "type": "official"
+    },
     {
       "as": "introduced",
       "is_for_portion": false,
@@ -937,22 +972,8 @@
       "textVersionCode": null,
       "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
       "type": "display"
-    },
-    {
-      "as": "introduced",
-      "is_for_portion": false,
-      "textVersionCode": null,
-      "title": "To prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.",
-      "type": "official"
-    },
-    {
-      "as": null,
-      "is_for_portion": false,
-      "textVersionCode": null,
-      "title": "To prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.",
-      "type": "official"
     }
   ],
-  "updated_at": "2026-12-15T06:23:22Z",
+  "updated_at": "2026-12-16T18:36:20Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1520.xml"
 }
