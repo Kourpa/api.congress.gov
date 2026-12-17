@@ -1,7 +1,7 @@
-<bill session="119" type="h" number="11346" updated="2026-12-11T09:07:07Z">
-  <state datetime="2026-12-10">REFERRED</state>
+<bill session="119" type="h" number="11346" updated="2026-12-17T12:30:18Z">
+  <state datetime="2026-12-16T23:08:31-05:00">PROV_KILL:SUSPENSIONFAILED</state>
   <status>
-    <introduced datetime="2026-12-10"/>
+    <unknown datetime="2026-12-16T23:08:31-05:00"/>
   </status>
   <introduced datetime="2026-12-10"/>
   <titles>
@@ -17,6 +17,24 @@
     <action datetime="2026-12-10" state="REFERRED">
       <text>Referred to the House Committee on Oversight and Government Reform.</text>
     </action>
+    <action datetime="2026-12-16T19:00:43-05:00">
+      <text>Mr. Gill (TX) moved to suspend the rules and pass the bill.</text>
+    </action>
+    <action datetime="2026-12-16T19:00:56-05:00">
+      <text>Considered under suspension of the rules.</text>
+    </action>
+    <action datetime="2026-12-16T19:00:58-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 11346.</text>
+    </action>
+    <action datetime="2026-12-16T19:20:27-05:00">
+      <text>At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.</text>
+    </action>
+    <action datetime="2026-12-16T23:05:31-05:00">
+      <text>Considered as unfinished business.</text>
+    </action>
+    <vote how="roll" type="vote" roll="374" datetime="2026-12-16T23:08:31-05:00" where="h" result="fail" suspension="1" state="PROV_KILL:SUSPENSIONFAILED">
+      <text>On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 217 - 206 (Roll no. 374).</text>
+    </vote>
   </actions>
   <committees>
     <committee code="HSGO" name="House Oversight and Government Reform" subcommittee="" activity="Referred To"/>

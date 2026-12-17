@@ -1,7 +1,7 @@
-<bill session="119" type="h" number="7273" updated="2026-12-16T18:35:26Z">
-  <state datetime="2026-02-04">REPORTED</state>
+<bill session="119" type="h" number="7273" updated="2026-12-17T12:29:41Z">
+  <state datetime="2026-12-16T23:18:43-05:00">PASS_OVER:HOUSE</state>
   <status>
-    <unknown datetime="2026-02-04"/>
+    <unknown datetime="2026-12-16T23:18:43-05:00"/>
   </status>
   <introduced datetime="2026-01-30"/>
   <titles>
@@ -28,9 +28,36 @@
     <action datetime="2026-02-04" state="REPORTED">
       <text>Ordered to be Reported (Amended) by the Yeas and Nays: 37 - 0.</text>
     </action>
+    <action datetime="2026-12-16">
+      <text>Reported (Amended) by the Committee on Science, Space, and Technology. H. Rept. 119-934.</text>
+    </action>
+    <calendar datetime="2026-12-16" calendar="Union" number="816">
+      <text>Placed on the Union Calendar, Calendar No. 816.</text>
+    </calendar>
+    <action datetime="2026-12-16T19:34:09-05:00">
+      <text>Mr. Babin moved to suspend the rules and pass the bill, as amended.</text>
+    </action>
+    <action datetime="2026-12-16T19:34:24-05:00">
+      <text>Considered under suspension of the rules.</text>
+    </action>
+    <action datetime="2026-12-16T19:34:25-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 7273.</text>
+    </action>
+    <action datetime="2026-12-16T19:53:40-05:00">
+      <text>At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.</text>
+    </action>
+    <action datetime="2026-12-16T23:15:40-05:00">
+      <text>Considered as unfinished business.</text>
+    </action>
+    <vote how="roll" type="vote" roll="377" datetime="2026-12-16T23:18:43-05:00" where="h" result="pass" suspension="1" state="PASS_OVER:HOUSE">
+      <text>On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 413 - 10 (Roll no. 377).</text>
+    </vote>
+    <action datetime="2026-12-16T23:18:44-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
   </actions>
   <committees>
-    <committee code="HSSY" name="House Science, Space, and Technology" subcommittee="" activity="Markup By, Referred To"/>
+    <committee code="HSSY" name="House Science, Space, and Technology" subcommittee="" activity="Reported By, Markup By, Referred To"/>
   </committees>
   <relatedbills>
     <bill session="119" type="h" number="6638" relation="unknown"/>

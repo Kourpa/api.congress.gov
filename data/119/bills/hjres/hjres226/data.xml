@@ -1,7 +1,7 @@
-<bill session="119" type="hj" number="226" updated="2026-12-07T21:43:59Z">
-  <state datetime="2026-12-04">REFERRED</state>
+<bill session="119" type="hj" number="226" updated="2026-12-17T12:30:30Z">
+  <state datetime="2026-12-16T23:37:24-05:00">PASS_OVER:HOUSE</state>
   <status>
-    <introduced datetime="2026-12-04"/>
+    <unknown datetime="2026-12-16T23:37:24-05:00"/>
   </status>
   <introduced datetime="2026-12-04"/>
   <titles>
@@ -20,9 +20,24 @@
     <action datetime="2026-12-04" state="REFERRED">
       <text>Referred to the House Committee on House Administration.</text>
     </action>
+    <action datetime="2026-12-16T23:36:48-05:00">
+      <text>Considered by unanimous consent.</text>
+    </action>
+    <action datetime="2026-12-16T23:36:48-05:00">
+      <text>Mr. Smith (NE) asked unanimous consent to discharge from committee and consider.</text>
+    </action>
+    <action datetime="2026-12-16">
+      <text>Committee on House Administration discharged.</text>
+    </action>
+    <vote how="without objection" type="vote" datetime="2026-12-16T23:37:24-05:00" where="h" result="pass" state="PASS_OVER:HOUSE">
+      <text>On passage Passed without objection.</text>
+    </vote>
+    <action datetime="2026-12-16T23:37:25-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
   </actions>
   <committees>
-    <committee code="HSHA" name="House Committee on House Administration" subcommittee="" activity="Referred To"/>
+    <committee code="HSHA" name="House Committee on House Administration" subcommittee="" activity="Discharged From, Referred To"/>
   </committees>
   <relatedbills/>
   <subjects>

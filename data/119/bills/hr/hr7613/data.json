@@ -252,6 +252,48 @@
       "references": [],
       "text": "Message on Senate action sent to the House.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-16T17:48:31-05:00",
+      "action_code": "H40140",
+      "references": [],
+      "text": "Mr. Graves moved that the House suspend the rules and agree to the Senate amendment.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-16T17:48:45-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with forty minutes of debate on the Senate amendment to H.R. 7613.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-16T18:14:46-05:00",
+      "action_code": "H40142",
+      "references": [],
+      "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the chair announced that further proceedings on the motion would be postponed.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-16T22:42:05-05:00",
+      "action_code": "H41610",
+      "how": "roll",
+      "references": [],
+      "result": "pass",
+      "roll": "367",
+      "status": "PASSED:BILL",
+      "suspension": null,
+      "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 413 - 9 (Roll no. 367).",
+      "type": "vote",
+      "vote_type": "pingpong",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-16T22:42:07-05:00",
+      "action_code": "H41931",
+      "references": [],
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
     }
   ],
   "amendments": [
@@ -1187,7 +1229,7 @@
     "awaiting_signature": false,
     "enacted": false,
     "house_passage_result": "pass",
-    "house_passage_result_at": "2026-04-14T19:59:34-04:00",
+    "house_passage_result_at": "2026-12-16T22:42:05-05:00",
     "senate_passage_result": "pass",
     "senate_passage_result_at": "2026-12-10",
     "vetoed": false
@@ -1225,8 +1267,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "PASS_BACK:SENATE",
-  "status_at": "2026-12-10",
+  "status": "PASSED:BILL",
+  "status_at": "2026-12-16T22:42:05-05:00",
   "subjects": [
     "Accidents",
     "Administrative law and regulatory procedures",
@@ -1355,6 +1397,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-16T22:06:07Z",
+  "updated_at": "2026-12-17T12:30:25Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7613.xml"
 }

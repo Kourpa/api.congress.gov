@@ -1,7 +1,7 @@
-<bill session="119" type="h" number="11244" updated="2026-12-16T22:06:07Z">
-  <state datetime="2026-12-08">REFERRED</state>
+<bill session="119" type="h" number="11244" updated="2026-12-17T15:19:26Z">
+  <state datetime="2026-12-16T22:38:25-05:00">PROV_KILL:SUSPENSIONFAILED</state>
   <status>
-    <introduced datetime="2026-12-08"/>
+    <unknown datetime="2026-12-16T22:38:25-05:00"/>
   </status>
   <introduced datetime="2026-12-08"/>
   <titles>
@@ -59,6 +59,27 @@
     <action datetime="2026-12-15T16:55:10-05:00">
       <text>Rule H. Res. 1699 failed passage of House.</text>
     </action>
+    <action datetime="2026-12-16T12:50:03-05:00">
+      <text>Mr. Rogers (AL) moved to suspend the rules and pass the bill.</text>
+    </action>
+    <action datetime="2026-12-16T12:50:21-05:00">
+      <text>Considered under suspension of the rules.</text>
+    </action>
+    <action datetime="2026-12-16T12:50:23-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 11244.</text>
+    </action>
+    <action datetime="2026-12-16T13:25:43-05:00">
+      <text>DEBATE - The House resumed debate on H.R. 11244.</text>
+    </action>
+    <action datetime="2026-12-16T13:29:54-05:00">
+      <text>At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.</text>
+    </action>
+    <action datetime="2026-12-16T22:32:13-05:00">
+      <text>Considered as unfinished business.</text>
+    </action>
+    <vote how="roll" type="vote" roll="366" datetime="2026-12-16T22:38:25-05:00" where="h" result="fail" suspension="1" state="PROV_KILL:SUSPENSIONFAILED">
+      <text>On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 205 - 216 (Roll no. 366).</text>
+    </vote>
   </actions>
   <committees>
     <committee code="HSBU" name="House Budget" subcommittee="" activity="Referred To"/>
@@ -74,6 +95,7 @@
     <bill session="119" type="h" number="2853" relation="unknown"/>
     <bill session="119" type="s" number="1829" relation="unknown"/>
     <bill session="119" type="hr" number="1699" relation="procedurally related"/>
+    <bill session="119" type="h" number="11310" relation="unknown"/>
     <bill session="119" type="h" number="7613" relation="unknown"/>
   </relatedbills>
   <subjects>

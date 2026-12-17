@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="11270" updated="2026-12-17T12:08:33Z">
+<bill session="119" type="h" number="11270" updated="2026-12-17T19:25:32Z">
   <state datetime="2026-12-11T10:54:22-05:00">PASS_OVER:HOUSE</state>
   <status>
     <unknown datetime="2026-12-11T10:54:22-05:00"/>
@@ -72,18 +72,22 @@
     </action>
     <action datetime="2026-12-15">
       <text>Motion to proceed to measure considered in Senate.</text>
+      <reference ref="CR S6538"/>
     </action>
     <action datetime="2026-12-15">
       <text>Motion to proceed to consideration of measure agreed to in Senate by Voice Vote.</text>
     </action>
     <action datetime="2026-12-15">
       <text>Measure laid before Senate by motion.</text>
+      <reference ref="CR S6538-6539" label="consideration"/>
     </action>
     <action datetime="2026-12-15">
       <text>Motion by Senator Thune to commit to Senate Committee on Agriculture, Nutrition, and Forestry with instructions to report back forthwith with the following amendment (SA 7097) made in Senate.</text>
+      <reference ref="CR S6539" label="text"/>
     </action>
     <action datetime="2026-12-15">
       <text>Cloture motion on the measure presented in Senate.</text>
+      <reference ref="CR S6539"/>
     </action>
   </actions>
   <committees>
@@ -149,6 +153,25 @@
     <bill session="119" type="s" number="1107" relation="unknown"/>
     <bill session="119" type="h" number="6385" relation="unknown"/>
     <bill session="119" type="s" number="4893" relation="unknown"/>
+    <bill session="119" type="s" number="1398" relation="unknown"/>
+    <bill session="119" type="h" number="291" relation="unknown"/>
+    <bill session="119" type="s" number="184" relation="unknown"/>
+    <bill session="119" type="h" number="1394" relation="unknown"/>
+    <bill session="119" type="h" number="9423" relation="unknown"/>
+    <bill session="119" type="h" number="1213" relation="unknown"/>
+    <bill session="119" type="s" number="517" relation="unknown"/>
+    <bill session="119" type="s" number="835" relation="unknown"/>
+    <bill session="119" type="s" number="5218" relation="unknown"/>
+    <bill session="119" type="h" number="4721" relation="unknown"/>
+    <bill session="119" type="h" number="6192" relation="unknown"/>
+    <bill session="119" type="s" number="2808" relation="unknown"/>
+    <bill session="119" type="s" number="2436" relation="unknown"/>
+    <bill session="119" type="s" number="4651" relation="unknown"/>
+    <bill session="119" type="s" number="4148" relation="unknown"/>
+    <bill session="119" type="h" number="8457" relation="unknown"/>
+    <bill session="119" type="h" number="9884" relation="unknown"/>
+    <bill session="119" type="s" number="4860" relation="unknown"/>
+    <bill session="119" type="h" number="204" relation="unknown"/>
   </relatedbills>
   <subjects>
     <term name="Agriculture and food"/>

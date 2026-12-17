@@ -77,17 +77,17 @@
       "where": "s"
     },
     {
-      "acted_at": "2026-12-16T18:59:53-05:00",
-      "action_code": "H14000",
-      "references": [],
-      "text": "Received in the House.",
-      "type": "action"
-    },
-    {
       "acted_at": "2026-12-16",
       "action_code": "",
       "references": [],
       "text": "Message on Senate action sent to the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-16T18:59:53-05:00",
+      "action_code": "H14000",
+      "references": [],
+      "text": "Received in the House.",
       "type": "action"
     },
     {
@@ -439,13 +439,6 @@
   },
   "titles": [
     {
-      "as": null,
-      "is_for_portion": false,
-      "textVersionCode": null,
-      "title": "College Transparency Act",
-      "type": "display"
-    },
-    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -460,6 +453,20 @@
       "type": "short"
     },
     {
+      "as": "passed senate",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "College Transparency Act",
+      "type": "short"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "College Transparency Act",
+      "type": "display"
+    },
+    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -467,6 +474,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-17T12:08:34Z",
+  "updated_at": "2026-12-17T18:08:18Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2511.xml"
 }

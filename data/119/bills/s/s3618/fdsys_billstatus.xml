@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>3618</number>
-    <updateDate>2026-12-17T12:03:24Z</updateDate>
-    <updateDateIncludingText>2026-12-17T12:03:24Z</updateDateIncludingText>
+    <updateDate>2026-12-17T16:43:51Z</updateDate>
+    <updateDateIncludingText>2026-12-17T16:43:51Z</updateDateIncludingText>
     <originChamber>Senate</originChamber>
     <originChamberCode>S</originChamberCode>
     <type>S</type>
@@ -59,6 +59,28 @@
     <actions>
       <item>
         <actionDate>2026-12-16</actionDate>
+        <actionTime>12:15:05</actionTime>
+        <text>Held at the desk.</text>
+        <type>Floor</type>
+        <actionCode>H15000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-16</actionDate>
+        <actionTime>12:04:33</actionTime>
+        <text>Received in the House.</text>
+        <type>Floor</type>
+        <actionCode>H14000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-16</actionDate>
         <sourceSystem>
           <name>Senate</name>
         </sourceSystem>
@@ -70,7 +92,7 @@
         <sourceSystem>
           <name>Senate</name>
         </sourceSystem>
-        <text>Passed Senate with amendments by Unanimous Consent.</text>
+        <text>Passed Senate with amendments by Unanimous Consent. (consideration: CR S6564-6565; text of amendment in the nature of a substitute: CR S6565)</text>
         <type>Floor</type>
       </item>
       <item>
@@ -357,7 +379,8 @@
     </textVersions>
     <latestAction>
       <actionDate>2026-12-16</actionDate>
-      <text>Message on Senate action sent to the House.</text>
+      <text>Held at the desk.</text>
+      <actionTime>12:15:05</actionTime>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

@@ -1,7 +1,7 @@
-<bill session="119" type="h" number="11115" updated="2026-12-15T09:05:35Z">
-  <state datetime="2026-11-19">REFERRED</state>
+<bill session="119" type="h" number="11115" updated="2026-12-17T12:30:21Z">
+  <state datetime="2026-12-16T22:57:16-05:00">PROV_KILL:SUSPENSIONFAILED</state>
   <status>
-    <introduced datetime="2026-11-19"/>
+    <unknown datetime="2026-12-16T22:57:16-05:00"/>
   </status>
   <introduced datetime="2026-11-19"/>
   <titles>
@@ -21,6 +21,24 @@
     <action datetime="2026-11-19" state="REFERRED">
       <text>Referred to the House Committee on Energy and Commerce.</text>
     </action>
+    <action datetime="2026-12-16T17:20:18-05:00">
+      <text>Mr. Palmer moved to suspend the rules and pass the bill, as amended.</text>
+    </action>
+    <action datetime="2026-12-16T17:20:38-05:00">
+      <text>Considered under suspension of the rules.</text>
+    </action>
+    <action datetime="2026-12-16T17:20:39-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 11115.</text>
+    </action>
+    <action datetime="2026-12-16T17:47:24-05:00">
+      <text>At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.</text>
+    </action>
+    <action datetime="2026-12-16T22:52:53-05:00">
+      <text>Considered as unfinished business.</text>
+    </action>
+    <vote how="roll" type="vote" roll="371" datetime="2026-12-16T22:57:16-05:00" where="h" result="fail" suspension="1" state="PROV_KILL:SUSPENSIONFAILED">
+      <text>On motion to suspend the rules and pass the bill, as amended Failed by the Yeas and Nays: (2/3 required): 117 - 301 (Roll no. 371).</text>
+    </vote>
   </actions>
   <committees>
     <committee code="HSIF" name="House Energy and Commerce" subcommittee="" activity="Referred To"/>

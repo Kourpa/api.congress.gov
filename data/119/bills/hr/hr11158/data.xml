@@ -1,7 +1,7 @@
-<bill session="119" type="h" number="11158" updated="2026-12-11T16:29:42Z">
-  <state datetime="2026-11-24">REFERRED</state>
+<bill session="119" type="h" number="11158" updated="2026-12-17T12:30:39Z">
+  <state datetime="2026-12-16T22:52:51-05:00">PROV_KILL:SUSPENSIONFAILED</state>
   <status>
-    <introduced datetime="2026-11-24"/>
+    <unknown datetime="2026-12-16T22:52:51-05:00"/>
   </status>
   <introduced datetime="2026-11-24"/>
   <titles>
@@ -18,6 +18,24 @@
     <action datetime="2026-11-24" state="REFERRED">
       <text>Referred to the House Committee on the Judiciary.</text>
     </action>
+    <action datetime="2026-12-16T14:05:01-05:00">
+      <text>Ms. Lee (FL) moved to suspend the rules and pass the bill.</text>
+    </action>
+    <action datetime="2026-12-16T14:05:14-05:00">
+      <text>Considered under suspension of the rules.</text>
+    </action>
+    <action datetime="2026-12-16T14:05:17-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 11158.</text>
+    </action>
+    <action datetime="2026-12-16T14:35:22-05:00">
+      <text>At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.</text>
+    </action>
+    <action datetime="2026-12-16T22:50:05-05:00">
+      <text>Considered as unfinished business.</text>
+    </action>
+    <vote how="roll" type="vote" roll="370" datetime="2026-12-16T22:52:51-05:00" where="h" result="fail" suspension="1" state="PROV_KILL:SUSPENSIONFAILED">
+      <text>On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 204 - 213 (Roll no. 370).</text>
+    </vote>
   </actions>
   <committees>
     <committee code="HSJU" name="House Judiciary" subcommittee="" activity="Referred To"/>

@@ -40,6 +40,47 @@
       "type": "ordered-reported"
     },
     {
+      "acted_at": "2026-12-16T15:28:20-05:00",
+      "action_code": "H30300",
+      "references": [],
+      "text": "Mr. Mast moved to suspend the rules and pass the bill, as amended.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-16T15:28:35-05:00",
+      "action_code": "H30000",
+      "references": [],
+      "text": "Considered under suspension of the rules.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-16T15:28:39-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 3307.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-16T15:43:39-05:00",
+      "action_code": "H37300",
+      "how": "by voice vote",
+      "references": [],
+      "result": "pass",
+      "status": "PASS_OVER:HOUSE",
+      "suspension": null,
+      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-16T15:43:42-05:00",
+      "action_code": "H38310",
+      "references": [],
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "type": "action"
+    },
+    {
       "acted_at": "2026-12-16",
       "action_code": "",
       "references": [],
@@ -511,6 +552,8 @@
     "active_at": "2026-01-21",
     "awaiting_signature": false,
     "enacted": false,
+    "house_passage_result": "pass",
+    "house_passage_result_at": "2026-12-16T15:43:39-05:00",
     "vetoed": false
   },
   "introduced_at": "2025-05-08",
@@ -534,8 +577,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "REPORTED",
-  "status_at": "2026-01-21",
+  "status": "PASS_OVER:HOUSE",
+  "status_at": "2026-12-16T15:43:39-05:00",
   "subjects": [
     "Congressional oversight",
     "Cyprus",
@@ -568,14 +611,14 @@
   },
   "titles": [
     {
-      "as": null,
+      "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
       "title": "Eastern Mediterranean Gateway Act",
-      "type": "display"
+      "type": "short"
     },
     {
-      "as": "introduced",
+      "as": "passed house",
       "is_for_portion": false,
       "textVersionCode": null,
       "title": "Eastern Mediterranean Gateway Act",
@@ -587,8 +630,22 @@
       "textVersionCode": null,
       "title": "To increase cooperation with countries in the Eastern Mediterranean region in order to strengthen energy security and defense capabilities, and for other purposes.",
       "type": "official"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "To increase cooperation with countries in the Eastern Mediterranean region in order to strengthen energy security and defense capabilities, and for other purposes.",
+      "type": "official"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Eastern Mediterranean Gateway Act",
+      "type": "display"
     }
   ],
-  "updated_at": "2026-12-17T11:56:41Z",
+  "updated_at": "2026-12-17T18:23:23Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3307.xml"
 }
