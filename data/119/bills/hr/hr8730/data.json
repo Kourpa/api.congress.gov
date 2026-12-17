@@ -119,9 +119,41 @@
       "text": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 773.",
       "type": "calendar",
       "under": "General Orders"
+    },
+    {
+      "acted_at": "2026-12-16",
+      "action_code": "",
+      "references": [],
+      "text": "Measure laid before Senate by unanimous consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-16",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [],
+      "result": "pass",
+      "status": "PASS_BACK:SENATE",
+      "text": "Passed Senate with amendments by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote2",
+      "where": "s"
+    },
+    {
+      "acted_at": "2026-12-16",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
+      "type": "action"
     }
   ],
   "amendments": [
+    {
+      "amendment_id": "samdt7111-119",
+      "amendment_type": "samdt",
+      "chamber": "s",
+      "number": "7111"
+    },
     {
       "amendment_id": "samdt7081-119",
       "amendment_type": "samdt",
@@ -1933,6 +1965,8 @@
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-12-09T16:20:41-05:00",
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-16",
     "vetoed": false
   },
   "introduced_at": "2026-05-11",
@@ -1956,8 +1990,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "PASS_OVER:HOUSE",
-  "status_at": "2026-12-09T16:20:41-05:00",
+  "status": "PASS_BACK:SENATE",
+  "status_at": "2026-12-16",
   "subjects": [
     "Administrative law and regulatory procedures",
     "Advanced technology and technological innovations",
@@ -2031,6 +2065,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-16T12:08:29Z",
+  "updated_at": "2026-12-17T12:08:34Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8730.xml"
 }

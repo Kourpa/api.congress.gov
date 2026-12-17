@@ -1,7 +1,7 @@
-<bill session="119" type="h" number="8770" updated="2026-09-19T23:33:57Z">
-  <state datetime="2026-07-13T16:04:19-04:00">PASS_OVER:HOUSE</state>
+<bill session="119" type="h" number="8770" updated="2026-12-17T12:08:34Z">
+  <state datetime="2026-12-16">PASS_BACK:SENATE</state>
   <status>
-    <unknown datetime="2026-07-13T16:04:19-04:00"/>
+    <unknown datetime="2026-12-16"/>
   </status>
   <introduced datetime="2026-05-12"/>
   <titles>
@@ -71,9 +71,21 @@
     <action datetime="2026-07-14">
       <text>Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.</text>
     </action>
+    <action datetime="2026-12-16">
+      <text>Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent.</text>
+    </action>
+    <action datetime="2026-12-16">
+      <text>Measure laid before Senate by unanimous consent.</text>
+    </action>
+    <vote how="by Voice Vote" type="vote2" datetime="2026-12-16" where="s" result="pass" state="PASS_BACK:SENATE">
+      <text>Passed Senate with an amendment by Voice Vote.</text>
+    </vote>
+    <action datetime="2026-12-16">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
   </actions>
   <committees>
-    <committee code="SSCM" name="Senate Commerce, Science, and Transportation" subcommittee="" activity="Referred To"/>
+    <committee code="SSCM" name="Senate Commerce, Science, and Transportation" subcommittee="" activity="Discharged From, Referred To"/>
     <committee code="HSHM" name="House Homeland Security" subcommittee="" activity="Reported By, Markup By, Referred To"/>
     <committee code="HSHM07" name="House Homeland Security" subcommittee="Transportation and Maritime Security" activity="Discharged, Referral"/>
   </committees>
@@ -88,7 +100,9 @@
     <term name="Travel and tourism"/>
     <term name="User charges and fees"/>
   </subjects>
-  <amendments/>
+  <amendments>
+    <amendment number="s7113"/>
+  </amendments>
   <summary date="2026-07-09T19:49:54Z" status="Introduced in House">Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act of 2026 or the SAFEGUARDS Act of 2026
 
 This bill allocates additional funding for the Transportation Security Administration (TSA) for aviation security, including checked baggage explosives detection equipment and security checkpoint technology.

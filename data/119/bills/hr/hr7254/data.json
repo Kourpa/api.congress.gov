@@ -144,7 +144,26 @@
       "acted_at": "2026-12-10",
       "action_code": "",
       "references": [],
-      "text": "Received in the Senate.",
+      "text": "Received in the Senate, read twice.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-16",
+      "action_code": "",
+      "how": "by Voice Vote",
+      "references": [],
+      "result": "pass",
+      "status": "PASSED:BILL",
+      "text": "Passed Senate without amendment by Voice Vote.",
+      "type": "vote",
+      "vote_type": "vote2",
+      "where": "s"
+    },
+    {
+      "acted_at": "2026-12-16",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
       "type": "action"
     }
   ],
@@ -298,6 +317,8 @@
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-12-09T21:24:30-05:00",
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-16",
     "vetoed": false
   },
   "introduced_at": "2026-01-27",
@@ -314,8 +335,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "PASS_OVER:HOUSE",
-  "status_at": "2026-12-09T21:24:30-05:00",
+  "status": "PASSED:BILL",
+  "status_at": "2026-12-16",
   "subjects": [
     "California",
     "Congressional oversight",
@@ -353,6 +374,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-11T17:35:27Z",
+  "updated_at": "2026-12-17T11:56:35Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7254.xml"
 }
