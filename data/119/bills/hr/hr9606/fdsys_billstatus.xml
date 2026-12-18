@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>9606</number>
-    <updateDate>2026-12-07T19:23:39Z</updateDate>
-    <updateDateIncludingText>2026-12-07T19:23:39Z</updateDateIncludingText>
+    <updateDate>2026-12-18T09:07:30Z</updateDate>
+    <updateDateIncludingText>2026-12-18T09:07:30Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -19,6 +19,10 @@
         <chamber>House</chamber>
         <type>Standing</type>
         <activities>
+          <item>
+            <name>Reported By</name>
+            <date>2026-12-17T18:49:14Z</date>
+          </item>
           <item>
             <name>Markup By</name>
             <date>2026-07-15T10:45:58Z</date>
@@ -49,6 +53,51 @@
       </item>
     </relatedBills>
     <actions>
+      <item>
+        <actionDate>2026-12-17</actionDate>
+        <text>Placed on the Union Calendar, Calendar No. 820.</text>
+        <type>Calendars</type>
+        <actionCode>H12410</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <calendarNumber>
+          <calendar>U00820</calendar>
+        </calendarNumber>
+      </item>
+      <item>
+        <actionDate>2026-12-17</actionDate>
+        <text>Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-939.</text>
+        <type>Committee</type>
+        <actionCode>H12200</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsed00</systemCode>
+            <name>Education and Workforce Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-17</actionDate>
+        <text>Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-939.</text>
+        <type>Committee</type>
+        <actionCode>5000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsed00</systemCode>
+            <name>Education and Workforce Committee</name>
+          </item>
+        </committees>
+      </item>
       <item>
         <actionDate>2026-07-15</actionDate>
         <committees>
@@ -186,6 +235,16 @@
     <title>Less Bureaucracy, Better Child Care for Student Parents Act</title>
     <titles>
       <item>
+        <titleType>Short Title(s) as Reported to House</titleType>
+        <titleTypeCode>102</titleTypeCode>
+        <title>Less Bureaucracy, Better Child Care for Student Parents Act</title>
+        <updateDate>2026-12-18T06:53:18Z</updateDate>
+        <chamberCode>H</chamberCode>
+        <chamberName>House</chamberName>
+        <billTextVersionName>Reported in House</billTextVersionName>
+        <billTextVersionCode>RH</billTextVersionCode>
+      </item>
+      <item>
         <titleType>Display Title</titleType>
         <titleTypeCode>45</titleTypeCode>
         <title>Less Bureaucracy, Better Child Care for Student Parents Act</title>
@@ -210,6 +269,15 @@
     </titles>
     <textVersions>
       <item>
+        <type>Reported in House</type>
+        <date>2026-12-17T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr9606rh/xml/BILLS-119hr9606rh.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
         <type>Introduced in House</type>
         <date>2026-07-09T04:00:00Z</date>
         <formats>
@@ -220,8 +288,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-07-15</actionDate>
-      <text>Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.</text>
+      <actionDate>2026-12-17</actionDate>
+      <text>Placed on the Union Calendar, Calendar No. 820.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

@@ -355,10 +355,18 @@
       "type": "topresident"
     },
     {
-      "acted_at": "2026-12-16T23:38:42-05:00",
+      "acted_at": "2026-12-16",
+      "action_code": "E30000",
+      "references": [],
+      "status": "PROV_KILL:VETO",
+      "text": "Vetoed by President.",
+      "type": "vetoed"
+    },
+    {
+      "acted_at": "2026-12-16T23:38:46-05:00",
       "action_code": "H8D000",
       "references": [],
-      "text": "DEBATE - The Chair announced that the objections of the President to H.R. 185 would be spread at large upon the Journal and the veto message would be printed as a House Document (119-216).",
+      "text": "The Chair announced that the objections of the President to H.R. 185 would be spread at large upon the Journal and the veto message would be printed as a House Document (119-216).",
       "type": "action"
     },
     {
@@ -369,12 +377,60 @@
       "type": "action"
     },
     {
-      "acted_at": "2026-12-16",
-      "action_code": "E30000",
+      "acted_at": "2026-12-17",
+      "action_code": "H40300",
       "references": [],
-      "status": "PROV_KILL:VETO",
-      "text": "Vetoed by President.",
-      "type": "vetoed"
+      "text": "The Chair laid before the House the veto message from the President.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-17T09:13:35-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - Pursuant to a previous order of the House of December 16, 2026, the unfinished business is the further consideration of the veto message of the President on H.R. 185. The House proceeded with one hour of debate on the objections of the President to the contrary notwithstanding.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-17T10:22:32-05:00",
+      "action_code": "H35000",
+      "references": [],
+      "text": "The previous question was ordered without objection.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-17",
+      "action_code": "33000",
+      "how": "roll",
+      "references": [],
+      "result": "pass",
+      "roll": "379",
+      "status": "VETOED:OVERRIDE_PASS_OVER:HOUSE",
+      "suspension": null,
+      "text": "Failed of passage in House over veto Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5 (Roll no. 379).",
+      "type": "vote",
+      "vote_type": "override",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-17",
+      "action_code": "H43410",
+      "how": "roll",
+      "references": [],
+      "result": "pass",
+      "roll": "379",
+      "status": "VETOED:OVERRIDE_PASS_OVER:HOUSE",
+      "suspension": null,
+      "text": "Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5 (Roll no. 379).",
+      "type": "vote",
+      "vote_type": "override",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-17T10:47:21-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "The Chair directed the Clerk to notify the Senate of the action of the House.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -557,6 +613,8 @@
     "active_at": "2026-12-01T16:39:03-05:00",
     "awaiting_signature": false,
     "enacted": false,
+    "house_override_result": "pass",
+    "house_override_result_at": "2026-12-17",
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-12-01T18:01:04-05:00",
     "senate_passage_result": "pass",
@@ -621,8 +679,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "PROV_KILL:VETO",
-  "status_at": "2026-12-16",
+  "status": "VETOED:OVERRIDE_PASS_OVER:HOUSE",
+  "status_at": "2026-12-17",
   "subjects": [
     "Administrative law and regulatory procedures",
     "Advisory bodies",
@@ -749,6 +807,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-17T16:34:08Z",
+  "updated_at": "2026-12-18T09:07:19Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr185.xml"
 }

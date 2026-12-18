@@ -1,7 +1,7 @@
-<bill session="119" type="h" number="185" updated="2026-12-17T16:34:08Z">
-  <state datetime="2026-12-16">PROV_KILL:VETO</state>
+<bill session="119" type="h" number="185" updated="2026-12-18T09:07:19Z">
+  <state datetime="2026-12-17">VETOED:OVERRIDE_PASS_OVER:HOUSE</state>
   <status>
-    <unknown datetime="2026-12-16"/>
+    <unknown datetime="2026-12-17"/>
   </status>
   <introduced datetime="2025-01-03"/>
   <titles>
@@ -128,15 +128,33 @@
     <topresident datetime="2026-12-04">
       <text>Presented to President.</text>
     </topresident>
-    <action datetime="2026-12-16T23:38:42-05:00">
-      <text>DEBATE - The Chair announced that the objections of the President to H.R. 185 would be spread at large upon the Journal and the veto message would be printed as a House Document (119-216).</text>
+    <vetoed datetime="2026-12-16" state="PROV_KILL:VETO">
+      <text>Vetoed by President.</text>
+    </vetoed>
+    <action datetime="2026-12-16T23:38:46-05:00">
+      <text>The Chair announced that the objections of the President to H.R. 185 would be spread at large upon the Journal and the veto message would be printed as a House Document (119-216).</text>
     </action>
     <action datetime="2026-12-16T23:39:42-05:00">
       <text>POSTPONED CONSIDERATION OF VETO MESSAGE - The Chair announced that further consideration of the veto message and the bill, H.R. 185, is postponed until the legislative day of December 17, 2026; and that on that legislative day, the House shall proceed to the constitutional question of reconsideration and dispose of such question without intervening motion. Agreed to without objection.</text>
     </action>
-    <vetoed datetime="2026-12-16" state="PROV_KILL:VETO">
-      <text>Vetoed by President.</text>
-    </vetoed>
+    <action datetime="2026-12-17">
+      <text>The Chair laid before the House the veto message from the President.</text>
+    </action>
+    <action datetime="2026-12-17T09:13:35-05:00">
+      <text>DEBATE - Pursuant to a previous order of the House of December 16, 2026, the unfinished business is the further consideration of the veto message of the President on H.R. 185. The House proceeded with one hour of debate on the objections of the President to the contrary notwithstanding.</text>
+    </action>
+    <action datetime="2026-12-17T10:22:32-05:00">
+      <text>The previous question was ordered without objection.</text>
+    </action>
+    <vote how="roll" type="override" roll="379" datetime="2026-12-17" where="h" result="pass" state="VETOED:OVERRIDE_PASS_OVER:HOUSE">
+      <text>Failed of passage in House over veto Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5 (Roll no. 379).</text>
+    </vote>
+    <vote how="roll" type="override" roll="379" datetime="2026-12-17" where="h" result="pass" state="VETOED:OVERRIDE_PASS_OVER:HOUSE">
+      <text>Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5 (Roll no. 379).</text>
+    </vote>
+    <action datetime="2026-12-17T10:47:21-05:00">
+      <text>The Chair directed the Clerk to notify the Senate of the action of the House.</text>
+    </action>
   </actions>
   <committees>
     <committee code="HSAG" name="House Agriculture" subcommittee="" activity="Referred To"/>
