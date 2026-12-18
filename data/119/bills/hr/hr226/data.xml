@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="226" updated="2026-12-15T11:56:33Z">
+<bill session="119" type="h" number="226" updated="2026-12-18T12:17:14Z">
   <state datetime="2026-12-11">PASSED:BILL</state>
   <status>
     <unknown datetime="2026-12-11"/>
@@ -67,7 +67,10 @@
     <committee code="SLIA" name="Senate Indian Affairs" subcommittee="" activity="Reported By, Markup By, Hearings By (Full Committee), Referred To"/>
     <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="118" type="h" number="548" relation="cross-congress related"/>
+    <bill session="117" type="h" number="2088" relation="cross-congress related"/>
+  </relatedbills>
   <subjects>
     <term name="Native Americans"/>
     <term name="Alternative and renewable resources"/>

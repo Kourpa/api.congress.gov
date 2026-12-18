@@ -1,13 +1,15 @@
-<bill session="119" type="s" number="1784" updated="2026-09-03T15:13:03Z">
-  <state datetime="2025-05-15">REFERRED</state>
+<bill session="119" type="s" number="1784" updated="2026-12-18T15:08:19Z">
+  <state datetime="2026-12-17">PASS_OVER:SENATE</state>
   <status>
-    <introduced datetime="2025-05-15"/>
+    <unknown datetime="2026-12-17"/>
   </status>
   <introduced datetime="2025-05-15"/>
   <titles>
     <title type="display">MAPS Act</title>
     <title type="short" as="introduced">Mapping America's Pharmaceutical Supply Act</title>
     <title type="short" as="introduced">MAPS Act</title>
+    <title type="short" as="passed senate">Mapping America's Pharmaceutical Supply Act</title>
+    <title type="short" as="passed senate">MAPS Act</title>
     <title type="official" as="introduced">A bill to improve coordination of Federal efforts to identify and mitigate health and national security risks through maintaining a list of essential medicines, conducting a risk assessment of essential medicine supply chains, and creating a monitoring system to map essential medicine supply chains using data analytics.</title>
   </titles>
   <sponsor bioguide_id="P000595"/>
@@ -30,9 +32,18 @@
     <action datetime="2026-03-19">
       <text>Committee on Health, Education, Labor, and Pensions. Hearings held.</text>
     </action>
+    <action datetime="2026-12-17">
+      <text>Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.</text>
+    </action>
+    <action datetime="2026-12-17">
+      <text>Measure laid before Senate by unanimous consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-17" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate with an amendment by Unanimous Consent.</text>
+    </vote>
   </actions>
   <committees>
-    <committee code="SSHR" name="Senate Health, Education, Labor, and Pensions" subcommittee="" activity="Hearings By (Full Committee), Referred To"/>
+    <committee code="SSHR" name="Senate Health, Education, Labor, and Pensions" subcommittee="" activity="Discharged From, Hearings By (Full Committee), Referred To"/>
   </committees>
   <relatedbills>
     <bill session="119" type="h" number="4191" relation="unknown"/>
@@ -48,7 +59,9 @@
     <term name="Strategic materials and reserves"/>
     <term name="Supply chain"/>
   </subjects>
-  <amendments/>
+  <amendments>
+    <amendment number="s7133"/>
+  </amendments>
   <summary date="2026-09-03T15:12:45Z" status="Introduced in Senate">Mapping America&#8217;s Pharmaceutical Supply Act or the MAPS Act
 
 This bill requires the Food and Drug Administration (FDA) to continually update its essential medicines list and identify risks and vulnerabilities in the associated supply chains.

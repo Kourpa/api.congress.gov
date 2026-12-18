@@ -28,9 +28,45 @@
       "references": [],
       "text": "Committee on Health, Education, Labor, and Pensions. Hearings held.",
       "type": "hearings"
+    },
+    {
+      "acted_at": "2026-12-17",
+      "action_code": "",
+      "committees": [
+        "SSHR"
+      ],
+      "references": [],
+      "text": "Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-17",
+      "action_code": "",
+      "references": [],
+      "text": "Measure laid before Senate by unanimous consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-17",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [],
+      "result": "pass",
+      "status": "PASS_OVER:SENATE",
+      "text": "Passed Senate with an amendment by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "s"
     }
   ],
-  "amendments": [],
+  "amendments": [
+    {
+      "amendment_id": "samdt7133-119",
+      "amendment_type": "samdt",
+      "chamber": "s",
+      "number": "7133"
+    }
+  ],
   "bill_id": "s1784-119",
   "bill_type": "s",
   "by_request": false,
@@ -38,6 +74,7 @@
   "committees": [
     {
       "activity": [
+        "Discharged From",
         "Hearings By (full committee)",
         "Referred To"
       ],
@@ -124,6 +161,8 @@
     "active_at": "2026-03-19",
     "awaiting_signature": false,
     "enacted": false,
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-17",
     "vetoed": false
   },
   "introduced_at": "2025-05-15",
@@ -147,8 +186,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "REFERRED",
-  "status_at": "2025-05-15",
+  "status": "PASS_OVER:SENATE",
+  "status_at": "2026-12-17",
   "subjects": [
     "Computer security and identity theft",
     "Congressional oversight",
@@ -190,6 +229,20 @@
       "type": "short"
     },
     {
+      "as": "passed senate",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Mapping America's Pharmaceutical Supply Act",
+      "type": "short"
+    },
+    {
+      "as": "passed senate",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "MAPS Act",
+      "type": "short"
+    },
+    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -197,6 +250,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-09-03T15:13:03Z",
+  "updated_at": "2026-12-18T15:08:19Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1784.xml"
 }

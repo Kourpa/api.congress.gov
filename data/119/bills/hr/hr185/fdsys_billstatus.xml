@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>185</number>
-    <updateDate>2026-12-18T09:07:19Z</updateDate>
-    <updateDateIncludingText>2026-12-18T09:07:19Z</updateDateIncludingText>
+    <updateDate>2026-12-18T16:13:05Z</updateDate>
+    <updateDateIncludingText>2026-12-18T16:13:05Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -408,6 +408,88 @@
     <actions>
       <item>
         <actionDate>2026-12-17</actionDate>
+        <text>Became Public Law No: 119-164.</text>
+        <type>President</type>
+        <actionCode>E40000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-17</actionDate>
+        <text>Became Public Law No: 119-164.</text>
+        <type>BecameLaw</type>
+        <actionCode>36000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-17</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Message on Senate action sent to the House.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-17</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Passed Senate over veto by Yea-Nay Vote. 98 - 1. Record Vote Number: 316.</text>
+        <type>Veto</type>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>316</rollNumber>
+            <url>https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml</url>
+            <chamber>Senate</chamber>
+            <congress>119</congress>
+            <date>2026-12-17T19:04:34Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-17</actionDate>
+        <text>Passed Senate over veto: Passed Senate over veto by Yea-Nay Vote. 98 - 1. Record Vote Number: 316.</text>
+        <type>Veto</type>
+        <actionCode>34000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>316</rollNumber>
+            <url>https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml</url>
+            <chamber>Senate</chamber>
+            <congress>119</congress>
+            <date>2026-12-17T19:04:34Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-17</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Veto Message considered in Senate.</text>
+        <type>Veto</type>
+      </item>
+      <item>
+        <actionDate>2026-12-17</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Veto message received in Senate. Ordered held at the desk.</text>
+        <type>Veto</type>
+      </item>
+      <item>
+        <actionDate>2026-12-17</actionDate>
         <actionTime>10:47:21</actionTime>
         <text>The Chair directed the Clerk to notify the Senate of the action of the House.</text>
         <type>Floor</type>
@@ -442,26 +524,6 @@
         <text>Passed House over veto Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5 (Roll no. 379).</text>
         <type>Veto</type>
         <actionCode>32000</actionCode>
-        <sourceSystem>
-          <code>9</code>
-          <name>Library of Congress</name>
-        </sourceSystem>
-        <recordedVotes>
-          <recordedVote>
-            <rollNumber>379</rollNumber>
-            <url>https://clerk.house.gov/evs/2026/roll379.xml</url>
-            <chamber>House</chamber>
-            <congress>119</congress>
-            <date>2026-12-17T15:47:12Z</date>
-            <sessionNumber>2</sessionNumber>
-          </recordedVote>
-        </recordedVotes>
-      </item>
-      <item>
-        <actionDate>2026-12-17</actionDate>
-        <text>Failed of passage in House over veto Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5 (Roll no. 379).</text>
-        <type>Veto</type>
-        <actionCode>33000</actionCode>
         <sourceSystem>
           <code>9</code>
           <name>Library of Congress</name>
@@ -1124,6 +1186,12 @@
         <isByRequest>N</isByRequest>
       </item>
     </sponsors>
+    <laws>
+      <item>
+        <type>Public Law</type>
+        <number>119-164</number>
+      </item>
+    </laws>
     <policyArea>
       <name>Law</name>
     </policyArea>
@@ -1517,11 +1585,15 @@
           </item>
         </formats>
       </item>
+      <item>
+        <date>2026-12-18T04:59:59Z</date>
+        <formats/>
+        <type>Public Law</type>
+      </item>
     </textVersions>
     <latestAction>
       <actionDate>2026-12-17</actionDate>
-      <text>The Chair directed the Clerk to notify the Senate of the action of the House.</text>
-      <actionTime>10:47:21</actionTime>
+      <text>Became Public Law No: 119-164.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

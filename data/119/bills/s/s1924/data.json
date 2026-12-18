@@ -17,9 +17,45 @@
       "status": "REFERRED",
       "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
       "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-17",
+      "action_code": "",
+      "committees": [
+        "SSHR"
+      ],
+      "references": [],
+      "text": "Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-17",
+      "action_code": "",
+      "references": [],
+      "text": "Measure laid before Senate by unanimous consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-17",
+      "action_code": "",
+      "how": "by Voice Vote",
+      "references": [],
+      "result": "pass",
+      "status": "PASS_OVER:SENATE",
+      "text": "Passed Senate with an amendment by Voice Vote.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "s"
     }
   ],
-  "amendments": [],
+  "amendments": [
+    {
+      "amendment_id": "samdt7132-119",
+      "amendment_type": "samdt",
+      "chamber": "s",
+      "number": "7132"
+    }
+  ],
   "bill_id": "s1924-119",
   "bill_type": "s",
   "by_request": false,
@@ -27,6 +63,7 @@
   "committees": [
     {
       "activity": [
+        "Discharged From",
         "Referred To",
         "Referred To"
       ],
@@ -119,9 +156,12 @@
   ],
   "enacted_as": null,
   "history": {
-    "active": false,
+    "active": true,
+    "active_at": "2026-12-17",
     "awaiting_signature": false,
     "enacted": false,
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-17",
     "vetoed": false
   },
   "introduced_at": "2025-06-02",
@@ -145,8 +185,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "REFERRED",
-  "status_at": "2025-06-02",
+  "status": "PASS_OVER:SENATE",
+  "status_at": "2026-12-17",
   "subjects": [
     "Education"
   ],
@@ -168,6 +208,13 @@
       "type": "short"
     },
     {
+      "as": "passed senate",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Improving Mental Health Access for Students Act",
+      "type": "short"
+    },
+    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -175,6 +222,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-04-28T11:03:22Z",
+  "updated_at": "2026-12-18T15:08:19Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1924.xml"
 }
