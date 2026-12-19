@@ -1,7 +1,7 @@
-<bill session="119" type="h" number="375" updated="2026-12-15T20:40:58Z">
-  <state datetime="2025-01-23T15:38:38-05:00">PASS_OVER:HOUSE</state>
+<bill session="119" type="h" number="375" updated="2026-12-19T11:56:51Z">
+  <state datetime="2026-12-18">PASSED:BILL</state>
   <status>
-    <unknown datetime="2025-01-23T15:38:38-05:00"/>
+    <unknown datetime="2026-12-18"/>
   </status>
   <introduced datetime="2025-01-13"/>
   <titles>
@@ -53,9 +53,15 @@
     <action datetime="2025-01-24">
       <text>Received in the Senate and Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.</text>
     </action>
+    <action datetime="2026-12-18">
+      <text>Senate Committee on Agriculture, Nutrition, and Forestry discharged by Unanimous Consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote2" datetime="2026-12-18" where="s" result="pass" state="PASSED:BILL">
+      <text>Passed Senate without amendment by Unanimous Consent.</text>
+    </vote>
   </actions>
   <committees>
-    <committee code="SSAF" name="Senate Agriculture, Nutrition, and Forestry" subcommittee="" activity="Referred To"/>
+    <committee code="SSAF" name="Senate Agriculture, Nutrition, and Forestry" subcommittee="" activity="Discharged From, Referred To"/>
     <committee code="HSAG" name="House Agriculture" subcommittee="" activity="Referred To"/>
     <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Referred To"/>
   </committees>

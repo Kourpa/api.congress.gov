@@ -170,6 +170,13 @@
       "references": [],
       "text": "Message on Senate action sent to the House.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-18",
+      "action_code": "E20000",
+      "references": [],
+      "text": "Presented to President.",
+      "type": "topresident"
     }
   ],
   "amendments": [],
@@ -358,7 +365,8 @@
   "history": {
     "active": true,
     "active_at": "2026-05-21",
-    "awaiting_signature": false,
+    "awaiting_signature": true,
+    "awaiting_signature_since": "2026-12-18",
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-11-17T16:16:43-05:00",
@@ -468,6 +476,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-15T11:56:28Z",
+  "updated_at": "2026-12-19T09:06:36Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7954.xml"
 }

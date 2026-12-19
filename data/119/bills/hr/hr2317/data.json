@@ -225,6 +225,18 @@
       "references": [],
       "text": "Message on House action received in Senate and at desk: House amendment to Senate amendment.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-18",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [],
+      "result": "pass",
+      "status": "PASSED:BILL",
+      "text": "Senate agreed to the House amendment to Senate amendment to H.R. 2317 by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "pingpong",
+      "where": "s"
     }
   ],
   "amendments": [
@@ -280,7 +292,7 @@
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-09-14T18:04:36-04:00",
     "senate_passage_result": "pass",
-    "senate_passage_result_at": "2026-12-03",
+    "senate_passage_result_at": "2026-12-18",
     "vetoed": false
   },
   "introduced_at": "2025-03-25",
@@ -297,8 +309,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "PASS_BACK:SENATE",
-  "status_at": "2026-12-03",
+  "status": "PASSED:BILL",
+  "status_at": "2026-12-18",
   "subjects": [
     "Bank accounts, deposits, capital",
     "Congressional oversight",
@@ -494,6 +506,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-18T15:05:59Z",
+  "updated_at": "2026-12-19T11:56:47Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2317.xml"
 }

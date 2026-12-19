@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>4288</number>
-    <updateDate>2026-07-29T21:43:35Z</updateDate>
-    <updateDateIncludingText>2026-07-29T21:43:35Z</updateDateIncludingText>
+    <updateDate>2026-12-19T11:56:44Z</updateDate>
+    <updateDateIncludingText>2026-12-19T11:56:44Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -19,6 +19,10 @@
         <chamber>Senate</chamber>
         <type>Standing</type>
         <activities>
+          <item>
+            <name>Discharged From</name>
+            <date>2026-12-19T04:08:41Z</date>
+          </item>
           <item>
             <name>Referred To</name>
             <date>2026-07-16T16:00:31Z</date>
@@ -57,6 +61,54 @@
       </item>
     </relatedBills>
     <actions>
+      <item>
+        <actionDate>2026-12-18</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Passed Senate without amendment by Unanimous Consent.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-18</actionDate>
+        <text>Passed Senate: Passed Senate without amendment by Unanimous Consent.</text>
+        <type>Floor</type>
+        <actionCode>17000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-18</actionDate>
+        <committees>
+          <item>
+            <systemCode>ssva00</systemCode>
+            <name>Veterans' Affairs Committee</name>
+          </item>
+        </committees>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Senate Committee on Veterans' Affairs discharged by Unanimous Consent.</text>
+        <type>Discharge</type>
+      </item>
+      <item>
+        <actionDate>2026-12-18</actionDate>
+        <text>Senate Committee on Veterans' Affairs discharged by Unanimous Consent.</text>
+        <type>Committee</type>
+        <actionCode>14500</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>ssva00</systemCode>
+            <name>Veterans' Affairs Committee</name>
+          </item>
+        </committees>
+      </item>
       <item>
         <actionDate>2026-07-16</actionDate>
         <committees>
@@ -816,7 +868,7 @@
         <updateDate>2026-07-17T15:24:30Z</updateDate>
       </item>
       <item>
-        <titleType>Official Titles from EH (Engrossed in House) bill text</titleType>
+        <titleType>Official Title from EH (Engrossed in House) bill text</titleType>
         <titleTypeCode>259</titleTypeCode>
         <title>To name the Department of Veterans Affairs community-based outpatient clinic in San Jose, California, as the "Corporal Patrick D. Tillman VA Clinic".</title>
         <updateDate>2026-07-17T15:23:24Z</updateDate>
@@ -864,8 +916,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-07-16</actionDate>
-      <text>Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.</text>
+      <actionDate>2026-12-18</actionDate>
+      <text>Passed Senate without amendment by Unanimous Consent.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

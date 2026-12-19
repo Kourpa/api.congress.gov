@@ -1,13 +1,14 @@
-<bill session="119" type="s" number="527" updated="2026-08-10T11:51:27Z">
-  <state datetime="2025-04-03">REPORTED</state>
+<bill session="119" type="s" number="527" updated="2026-12-19T13:50:49Z">
+  <state datetime="2026-12-18">PASS_OVER:SENATE</state>
   <status>
-    <unknown datetime="2025-04-03"/>
+    <unknown datetime="2026-12-18"/>
   </status>
   <introduced datetime="2025-02-11"/>
   <titles>
     <title type="display">Prescription Pricing for the People Act of 2025</title>
     <title type="short" as="introduced">Prescription Pricing for the People Act of 2025</title>
     <title type="short" as="reported to senate">Prescription Pricing for the People Act of 2025</title>
+    <title type="short" as="passed senate">Prescription Pricing for the People Act of 2025</title>
     <title type="official" as="introduced">A bill to require the Federal Trade Commission to study the role of intermediaries in the pharmaceutical supply chain and provide Congress with appropriate policy recommendations, and for other purposes.</title>
   </titles>
   <sponsor bioguide_id="G000386"/>
@@ -42,6 +43,9 @@
     <calendar datetime="2025-04-10" calendar="Senate Legislative" under="General Orders" number="42">
       <text>Placed on Senate Legislative Calendar under General Orders. Calendar No. 42.</text>
     </calendar>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-18" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate without amendment by Unanimous Consent.</text>
+    </vote>
   </actions>
   <committees>
     <committee code="SSJU" name="Senate Judiciary" subcommittee="" activity="Reported By, Markup By, Referred To"/>
