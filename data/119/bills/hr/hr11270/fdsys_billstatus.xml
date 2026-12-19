@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>11270</number>
-    <updateDate>2026-12-18T15:05:53Z</updateDate>
-    <updateDateIncludingText>2026-12-18T17:27:21Z</updateDateIncludingText>
+    <updateDate>2026-12-19T12:08:33Z</updateDate>
+    <updateDateIncludingText>2026-12-19T12:08:33Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -1375,6 +1375,80 @@
     </relatedBills>
     <actions>
       <item>
+        <actionDate>2026-12-18</actionDate>
+        <text>Presented to President.</text>
+        <type>Floor</type>
+        <actionCode>E20000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-18</actionDate>
+        <text>Presented to President.</text>
+        <type>President</type>
+        <actionCode>28000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-18</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Message on Senate action sent to the House.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-18</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Passed Senate without amendment by Yea-Nay Vote. 88 - 9. Record Vote Number: 317.</text>
+        <type>Floor</type>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>317</rollNumber>
+            <url>https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml</url>
+            <chamber>Senate</chamber>
+            <congress>119</congress>
+            <date>2026-12-18T15:47:44Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-18</actionDate>
+        <text>Passed Senate: Passed Senate without amendment by Yea-Nay Vote. 88 - 9. Record Vote Number: 317.</text>
+        <type>Floor</type>
+        <actionCode>17000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <recordedVotes>
+          <recordedVote>
+            <rollNumber>317</rollNumber>
+            <url>https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml</url>
+            <chamber>Senate</chamber>
+            <congress>119</congress>
+            <date>2026-12-18T15:47:44Z</date>
+            <sessionNumber>2</sessionNumber>
+          </recordedVote>
+        </recordedVotes>
+      </item>
+      <item>
+        <actionDate>2026-12-18</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Considered by Senate (Message from the House considered).</text>
+        <type>Floor</type>
+      </item>
+      <item>
         <actionDate>2026-12-17</actionDate>
         <committees>
           <item>
@@ -1545,7 +1619,7 @@
       <item>
         <actionDate>2026-12-11</actionDate>
         <actionTime>10:54:22</actionTime>
-        <text>Passed/agreed to in House: On passage Passed by the Yeas and Nays: 376 - 43 (Roll no. 355).</text>
+        <text>Passed House: On passage Passed by the Yeas and Nays: 376 - 43 (Roll no. 355). (text: CR H6875-7012)</text>
         <type>Floor</type>
         <actionCode>8000</actionCode>
         <sourceSystem>
@@ -2205,6 +2279,16 @@
     <title>Farm, Food, and National Security Act of 2026</title>
     <titles>
       <item>
+        <titleType>Short Titles from ENR (Enrolled) bill text</titleType>
+        <titleTypeCode>147</titleTypeCode>
+        <title>Farm, Food, and National Security Act of 2026</title>
+        <updateDate>2026-12-19T07:08:48Z</updateDate>
+        <chamberCode>J</chamberCode>
+        <chamberName>Joint</chamberName>
+        <billTextVersionName>Enrolled Bill</billTextVersionName>
+        <billTextVersionCode>ENR</billTextVersionCode>
+      </item>
+      <item>
         <titleType>Short Title(s) as Passed House</titleType>
         <titleTypeCode>104</titleTypeCode>
         <title>Farm, Food, and National Security Act of 2026</title>
@@ -2272,7 +2356,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -2298,6 +2382,9 @@
             </item>
           </actions>
         </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
       </amendment>
       <amendment>
         <number>7108</number>
@@ -2323,7 +2410,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -2349,6 +2436,9 @@
             </item>
           </actions>
         </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
       </amendment>
       <amendment>
         <number>7107</number>
@@ -2374,7 +2464,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -2400,6 +2490,9 @@
             </item>
           </actions>
         </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
       </amendment>
       <amendment>
         <number>7106</number>
@@ -2426,7 +2519,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -2452,6 +2545,9 @@
             </item>
           </actions>
         </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
       </amendment>
       <amendment>
         <number>7105</number>
@@ -2478,7 +2574,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -2504,6 +2600,9 @@
             </item>
           </actions>
         </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
       </amendment>
       <amendment>
         <number>7104</number>
@@ -2529,7 +2628,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -2555,6 +2654,9 @@
             </item>
           </actions>
         </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
       </amendment>
       <amendment>
         <number>7103</number>
@@ -2580,7 +2682,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -2606,6 +2708,9 @@
             </item>
           </actions>
         </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
       </amendment>
       <amendment>
         <number>7102</number>
@@ -2631,7 +2736,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -2657,6 +2762,9 @@
             </item>
           </actions>
         </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
       </amendment>
       <amendment>
         <number>7101</number>
@@ -2682,7 +2790,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -2708,6 +2816,9 @@
             </item>
           </actions>
         </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
       </amendment>
       <amendment>
         <number>7100</number>
@@ -2748,7 +2859,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -2774,13 +2885,16 @@
             </item>
           </actions>
         </actions>
+        <textVersions>
+          <count>1</count>
+        </textVersions>
       </amendment>
       <amendment>
         <number>7099</number>
         <congress>119</congress>
         <type>SAMDT</type>
         <purpose>To improve the bill.</purpose>
-        <updateDate>2026-12-18T12:08:29Z</updateDate>
+        <updateDate>2026-12-17T20:01:16Z</updateDate>
         <latestAction>
           <actionDate>2026-12-17</actionDate>
           <text>SA 7099 fell when SA 7098 fell.</text>
@@ -2826,7 +2940,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <amendedAmendment>
           <number>7098</number>
@@ -2905,7 +3019,7 @@
         <congress>119</congress>
         <type>SAMDT</type>
         <purpose>To improve the bill.</purpose>
-        <updateDate>2026-12-18T12:08:29Z</updateDate>
+        <updateDate>2026-12-17T20:01:07Z</updateDate>
         <latestAction>
           <actionDate>2026-12-17</actionDate>
           <text>SA 7098 fell when SA 7097 (the instructions of the motion to commit) fell.</text>
@@ -2951,7 +3065,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <amendedAmendment>
           <number>7097</number>
@@ -3033,7 +3147,7 @@
         <congress>119</congress>
         <type>SAMDT</type>
         <purpose>To improve the bill.</purpose>
-        <updateDate>2026-12-18T12:08:29Z</updateDate>
+        <updateDate>2026-12-17T20:01:37Z</updateDate>
         <latestAction>
           <actionDate>2026-12-17</actionDate>
           <text>SA 7097 (the instructions of the motion to commit) fell when cloture invoked on the measure.</text>
@@ -3075,7 +3189,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <amendmentsToAmendment>
           <count>1</count>
@@ -3150,10 +3264,20 @@
         <congress>119</congress>
         <type>SAMDT</type>
         <purpose>To improve the bill.</purpose>
-        <updateDate>2026-12-18T12:08:29Z</updateDate>
+        <updateDate>2026-12-19T12:08:33Z</updateDate>
         <latestAction>
-          <actionDate>2026-12-17</actionDate>
-          <text>Considered by Senate (Message from the House considered).</text>
+          <actionDate>2026-12-18</actionDate>
+          <text>SA 7096 fell when SA 7095 withdrawn.</text>
+          <links>
+            <link>
+              <name>SA 7095</name>
+              <url>https://www.congress.gov/amendment/119th-congress/senate-amendment/7095</url>
+            </link>
+            <link>
+              <name>SA 7096</name>
+              <url>https://www.congress.gov/amendment/119th-congress/senate-amendment/7096</url>
+            </link>
+          </links>
         </latestAction>
         <sponsors>
           <item>
@@ -3186,18 +3310,36 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <amendedAmendment>
           <number>7095</number>
           <congress>119</congress>
           <type>SAMDT</type>
           <purpose>To improve the bill.</purpose>
-          <updateDate>2026-12-17T16:12:24Z</updateDate>
+          <updateDate>2026-12-19T12:08:33Z</updateDate>
         </amendedAmendment>
         <actions>
-          <count>5</count>
+          <count>7</count>
           <actions>
+            <item>
+              <actionDate>2026-12-18</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>SA 7096 fell when SA 7095 withdrawn.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-18</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Considered by Senate (Message from the House considered).</text>
+              <type>Floor</type>
+            </item>
             <item>
               <actionDate>2026-12-17</actionDate>
               <sourceSystem>
@@ -3256,10 +3398,16 @@
         <congress>119</congress>
         <type>SAMDT</type>
         <purpose>To improve the bill.</purpose>
-        <updateDate>2026-12-18T12:08:29Z</updateDate>
+        <updateDate>2026-12-19T12:08:33Z</updateDate>
         <latestAction>
-          <actionDate>2026-12-17</actionDate>
-          <text>Considered by Senate (Message from the House considered).</text>
+          <actionDate>2026-12-18</actionDate>
+          <text>Proposed amendment SA 7095 withdrawn in Senate.</text>
+          <links>
+            <link>
+              <name>SA 7095</name>
+              <url>https://www.congress.gov/amendment/119th-congress/senate-amendment/7095</url>
+            </link>
+          </links>
         </latestAction>
         <sponsors>
           <item>
@@ -3292,14 +3440,32 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <amendmentsToAmendment>
           <count>1</count>
         </amendmentsToAmendment>
         <actions>
-          <count>5</count>
+          <count>7</count>
           <actions>
+            <item>
+              <actionDate>2026-12-18</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Proposed amendment SA 7095 withdrawn in Senate.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-18</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Considered by Senate (Message from the House considered).</text>
+              <type>Floor</type>
+            </item>
             <item>
               <actionDate>2026-12-17</actionDate>
               <sourceSystem>
@@ -3402,7 +3568,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -3456,7 +3622,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -3510,7 +3676,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -3564,7 +3730,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -3598,7 +3764,7 @@
         <number>7089</number>
         <congress>119</congress>
         <type>SAMDT</type>
-        <updateDate>2026-12-17T19:24:40Z</updateDate>
+        <updateDate>2026-12-18T17:31:23Z</updateDate>
         <sponsors>
           <item>
             <bioguideId>C001098</bioguideId>
@@ -3610,8 +3776,8 @@
           </item>
         </sponsors>
         <cosponsors>
-          <countIncludingWithdrawnCosponsors>3</countIncludingWithdrawnCosponsors>
-          <count>3</count>
+          <countIncludingWithdrawnCosponsors>4</countIncludingWithdrawnCosponsors>
+          <count>4</count>
           <item>
             <bioguideId>L000575</bioguideId>
             <fullName>Sen. Lankford, James [R-OK]</fullName>
@@ -3643,6 +3809,16 @@
             <sponsorshipDate>2026-12-17</sponsorshipDate>
             <isOriginalCosponsor>False</isOriginalCosponsor>
           </item>
+          <item>
+            <bioguideId>M001244</bioguideId>
+            <fullName>Sen. Moody, Ashley [R-FL]</fullName>
+            <firstName>Ashley</firstName>
+            <lastName>Moody</lastName>
+            <party>R</party>
+            <state>FL</state>
+            <sponsorshipDate>2026-12-18</sponsorshipDate>
+            <isOriginalCosponsor>False</isOriginalCosponsor>
+          </item>
         </cosponsors>
         <submittedDate>2026-12-15T05:00:00Z</submittedDate>
         <chamber>Senate</chamber>
@@ -3653,7 +3829,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -3707,7 +3883,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -3761,7 +3937,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -3815,7 +3991,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -3883,7 +4059,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -3937,7 +4113,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -4005,7 +4181,7 @@
           <originChamberCode>H</originChamberCode>
           <number>11270</number>
           <title>Farm, Food, and National Security Act of 2026</title>
-          <updateDateIncludingText>2026-12-18</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-19</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>2</count>
@@ -4038,6 +4214,19 @@
     </amendments>
     <textVersions>
       <item>
+        <type>Enrolled Bill</type>
+        <date/>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/uslm/BILLS-119hr11270enr.xml</url>
+            <type>United States Legislative Markup</type>
+          </item>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/xml/BILLS-119hr11270enr.xml</url>
+          </item>
+        </formats>
+      </item>
+      <item>
         <type>Engrossed in House</type>
         <date>2026-12-11T05:00:00Z</date>
         <formats>
@@ -4066,8 +4255,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-12-17</actionDate>
-      <text>Motion by Senator Thune to commit to Senate Committee on Agriculture, Nutrition, and Forestry with instructions to report back forthwith with the following amendment (SA 7097) fell when cloture was invoked on the measure in Senate.</text>
+      <actionDate>2026-12-18</actionDate>
+      <text>Presented to President.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

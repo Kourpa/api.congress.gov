@@ -1,12 +1,13 @@
-<bill session="119" type="h" number="11270" updated="2026-12-18T15:05:53Z">
-  <state datetime="2026-12-11T10:54:22-05:00">PASS_OVER:HOUSE</state>
+<bill session="119" type="h" number="11270" updated="2026-12-19T12:08:33Z">
+  <state datetime="2026-12-18">PASSED:BILL</state>
   <status>
-    <unknown datetime="2026-12-11T10:54:22-05:00"/>
+    <unknown datetime="2026-12-18"/>
   </status>
   <introduced datetime="2026-12-09"/>
   <titles>
     <title type="short" as="introduced">Farm, Food, and National Security Act of 2026</title>
     <title type="short" as="passed house">Farm, Food, and National Security Act of 2026</title>
+    <title type="short">Farm, Food, and National Security Act of 2026</title>
     <title type="official" as="introduced">To provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.</title>
     <title type="official">To provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.</title>
     <title type="display">Farm, Food, and National Security Act of 2026</title>
@@ -98,6 +99,18 @@
     <action datetime="2026-12-17">
       <text>Motion by Senator Thune to commit to Senate Committee on Agriculture, Nutrition, and Forestry with instructions to report back forthwith with the following amendment (SA 7097) fell when cloture was invoked on the measure in Senate.</text>
     </action>
+    <action datetime="2026-12-18">
+      <text>Considered by Senate (Message from the House considered).</text>
+    </action>
+    <vote how="roll" type="vote2" roll="317" datetime="2026-12-18" where="s" result="pass" state="PASSED:BILL">
+      <text>Passed Senate without amendment by Yea-Nay Vote. 88 - 9. Record Vote Number: 317.</text>
+    </vote>
+    <action datetime="2026-12-18">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
+    <topresident datetime="2026-12-18">
+      <text>Presented to President.</text>
+    </topresident>
   </actions>
   <committees>
     <committee code="HSAG" name="House Agriculture" subcommittee="" activity="Referred To"/>
