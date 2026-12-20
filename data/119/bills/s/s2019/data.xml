@@ -1,7 +1,7 @@
-<bill session="119" type="s" number="2019" updated="2026-12-13T12:08:25Z">
-  <state datetime="2025-06-10">REFERRED</state>
+<bill session="119" type="s" number="2019" updated="2026-12-20T12:08:52Z">
+  <state datetime="2026-12-20">PASS_OVER:SENATE</state>
   <status>
-    <introduced datetime="2025-06-10"/>
+    <unknown datetime="2026-12-20"/>
   </status>
   <introduced datetime="2025-06-10"/>
   <titles>
@@ -32,9 +32,18 @@
     <action datetime="2025-06-10" state="REFERRED">
       <text>Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.</text>
     </action>
+    <action datetime="2026-12-20">
+      <text>Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous Consent.</text>
+    </action>
+    <action datetime="2026-12-20">
+      <text>Measure laid before Senate by unanimous consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-20" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate with an amendment by Unanimous Consent.</text>
+    </vote>
   </actions>
   <committees>
-    <committee code="SSBK" name="Senate Banking, Housing, and Urban Affairs" subcommittee="" activity="Referred To, Referred To"/>
+    <committee code="SSBK" name="Senate Banking, Housing, and Urban Affairs" subcommittee="" activity="Discharged From, Referred To, Referred To"/>
   </committees>
   <relatedbills>
     <bill session="119" type="h" number="4936" relation="identical"/>
@@ -43,6 +52,7 @@
     <term name="Finance and financial sector"/>
   </subjects>
   <amendments>
+    <amendment number="s7146"/>
     <amendment number="s7076"/>
   </amendments>
 </bill>

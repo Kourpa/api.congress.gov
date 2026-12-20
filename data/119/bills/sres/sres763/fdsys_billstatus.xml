@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>763</number>
-    <updateDate>2026-08-17T21:05:04Z</updateDate>
-    <updateDateIncludingText>2026-08-17T21:05:04Z</updateDateIncludingText>
+    <updateDate>2026-12-20T12:08:52Z</updateDate>
+    <updateDateIncludingText>2026-12-20T12:08:52Z</updateDateIncludingText>
     <originChamber>Senate</originChamber>
     <originChamberCode>S</originChamberCode>
     <type>SRES</type>
@@ -19,6 +19,10 @@
         <type>Standing</type>
         <activities>
           <item>
+            <name>Discharged From</name>
+            <date>2026-12-20T09:48:10Z</date>
+          </item>
+          <item>
             <name>Referred To</name>
             <date>2026-06-09T18:32:46Z</date>
           </item>
@@ -26,6 +30,62 @@
       </item>
     </committees>
     <actions>
+      <item>
+        <actionDate>2026-12-20</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Resolution agreed to in Senate with an amendment and an amended preamble by Unanimous Consent.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-20</actionDate>
+        <text>Agreed to in Senate: Resolution agreed to in Senate with an amendment and an amended preamble by Unanimous Consent.</text>
+        <type>Floor</type>
+        <actionCode>17000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-20</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Measure laid before Senate by unanimous consent.</text>
+        <type>Floor</type>
+      </item>
+      <item>
+        <actionDate>2026-12-20</actionDate>
+        <committees>
+          <item>
+            <systemCode>ssfr00</systemCode>
+            <name>Foreign Relations Committee</name>
+          </item>
+        </committees>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Senate Committee on Foreign Relations discharged by Unanimous Consent.</text>
+        <type>Discharge</type>
+      </item>
+      <item>
+        <actionDate>2026-12-20</actionDate>
+        <text>Senate Committee on Foreign Relations discharged by Unanimous Consent.</text>
+        <type>Committee</type>
+        <actionCode>14500</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>ssfr00</systemCode>
+            <name>Foreign Relations Committee</name>
+          </item>
+        </committees>
+      </item>
       <item>
         <actionDate>2026-06-09</actionDate>
         <committees>
@@ -178,6 +238,250 @@
         <updateDate>2026-06-10T10:56:25Z</updateDate>
       </item>
     </titles>
+    <amendments>
+      <amendment>
+        <number>7148</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <purpose>To amend the preamble.</purpose>
+        <updateDate>2026-12-20T12:08:51Z</updateDate>
+        <latestAction>
+          <actionDate>2026-12-20</actionDate>
+          <text>Amendment SA 7148 agreed to in Senate by Unanimous Consent.</text>
+          <links>
+            <link>
+              <name>SA 7148</name>
+              <url>https://www.congress.gov/amendment/119th-congress/senate-amendment/7148</url>
+            </link>
+          </links>
+        </latestAction>
+        <sponsors>
+          <item>
+            <bioguideId>M001153</bioguideId>
+            <fullName>Sen. Murkowski, Lisa [R-AK]</fullName>
+            <firstName>Lisa</firstName>
+            <lastName>Murkowski</lastName>
+            <party>R</party>
+            <state>AK</state>
+          </item>
+        </sponsors>
+        <onBehalfOfSponsor>
+          <item>
+            <bioguideId>C001114</bioguideId>
+            <fullName>Rep. Curtis, John R. [R-UT-3]</fullName>
+            <firstName>John</firstName>
+            <lastName>Curtis</lastName>
+            <party>R</party>
+            <state>UT</state>
+            <type>Submitted on behalf of</type>
+          </item>
+          <item>
+            <bioguideId>C001114</bioguideId>
+            <fullName>Rep. Curtis, John R. [R-UT-3]</fullName>
+            <firstName>John</firstName>
+            <lastName>Curtis</lastName>
+            <party>R</party>
+            <state>UT</state>
+            <type>Proposed on behalf of</type>
+          </item>
+        </onBehalfOfSponsor>
+        <proposedDate>2026-12-20T05:00:00Z</proposedDate>
+        <submittedDate>2026-12-20T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>SRES</type>
+          <originChamber>Senate</originChamber>
+          <originChamberCode>S</originChamberCode>
+          <number>763</number>
+          <title>A resolution recognizing the strategic importance of the Arctic region and supporting continued congressional engagement with Arctic allies and partners.</title>
+          <updateDateIncludingText>2026-12-20</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>6</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-20</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Amendment SA 7148 agreed to in Senate by Unanimous Consent.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-20</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Amendment SA 7148 proposed by Senator Curtis for Senator Murkowski. To amend the preamble.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-20</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-20</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-20</actionDate>
+              <text>Senate amendment proposed (on the floor): Amendment SA 7148 proposed by Senator Curtis for Senator Murkowski.</text>
+              <type>Floor</type>
+              <actionCode>93000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-20</actionDate>
+              <text>Senate amendment agreed to: Amendment SA 7148 agreed to in Senate by Unanimous Consent.</text>
+              <type>Floor</type>
+              <actionCode>94000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+      </amendment>
+      <amendment>
+        <number>7147</number>
+        <congress>119</congress>
+        <type>SAMDT</type>
+        <purpose>In the nature of a substitute.</purpose>
+        <updateDate>2026-12-20T12:08:52Z</updateDate>
+        <latestAction>
+          <actionDate>2026-12-20</actionDate>
+          <text>Amendment SA 7147 agreed to in Senate by Unanimous Consent.</text>
+          <links>
+            <link>
+              <name>SA 7147</name>
+              <url>https://www.congress.gov/amendment/119th-congress/senate-amendment/7147</url>
+            </link>
+          </links>
+        </latestAction>
+        <sponsors>
+          <item>
+            <bioguideId>M001153</bioguideId>
+            <fullName>Sen. Murkowski, Lisa [R-AK]</fullName>
+            <firstName>Lisa</firstName>
+            <lastName>Murkowski</lastName>
+            <party>R</party>
+            <state>AK</state>
+          </item>
+        </sponsors>
+        <onBehalfOfSponsor>
+          <item>
+            <bioguideId>C001114</bioguideId>
+            <fullName>Rep. Curtis, John R. [R-UT-3]</fullName>
+            <firstName>John</firstName>
+            <lastName>Curtis</lastName>
+            <party>R</party>
+            <state>UT</state>
+            <type>Submitted on behalf of</type>
+          </item>
+          <item>
+            <bioguideId>C001114</bioguideId>
+            <fullName>Rep. Curtis, John R. [R-UT-3]</fullName>
+            <firstName>John</firstName>
+            <lastName>Curtis</lastName>
+            <party>R</party>
+            <state>UT</state>
+            <type>Proposed on behalf of</type>
+          </item>
+        </onBehalfOfSponsor>
+        <proposedDate>2026-12-20T05:00:00Z</proposedDate>
+        <submittedDate>2026-12-20T05:00:00Z</submittedDate>
+        <chamber>Senate</chamber>
+        <amendedBill>
+          <congress>119</congress>
+          <type>SRES</type>
+          <originChamber>Senate</originChamber>
+          <originChamberCode>S</originChamberCode>
+          <number>763</number>
+          <title>A resolution recognizing the strategic importance of the Arctic region and supporting continued congressional engagement with Arctic allies and partners.</title>
+          <updateDateIncludingText>2026-12-20</updateDateIncludingText>
+        </amendedBill>
+        <actions>
+          <count>6</count>
+          <actions>
+            <item>
+              <actionDate>2026-12-20</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Amendment SA 7147 agreed to in Senate by Unanimous Consent.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-20</actionDate>
+              <sourceSystem>
+                <code>0</code>
+                <name>Senate</name>
+              </sourceSystem>
+              <text>Amendment SA 7147 proposed by Senator Curtis for Senator Murkowski. In the nature of a substitute.</text>
+              <type>Floor</type>
+            </item>
+            <item>
+              <actionDate>2026-12-20</actionDate>
+              <type>IntroReferral</type>
+              <actionCode>Intro-S</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-20</actionDate>
+              <text>Senate amendment submitted</text>
+              <type>Floor</type>
+              <actionCode>91000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-20</actionDate>
+              <text>Senate amendment proposed (on the floor): Amendment SA 7147 proposed by Senator Curtis for Senator Murkowski.</text>
+              <type>Floor</type>
+              <actionCode>93000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+            <item>
+              <actionDate>2026-12-20</actionDate>
+              <text>Senate amendment agreed to: Amendment SA 7147 agreed to in Senate by Unanimous Consent.</text>
+              <type>Floor</type>
+              <actionCode>94000</actionCode>
+              <sourceSystem>
+                <code>9</code>
+                <name>Library of Congress</name>
+              </sourceSystem>
+            </item>
+          </actions>
+        </actions>
+      </amendment>
+    </amendments>
     <textVersions>
       <item>
         <type>Introduced in Senate</type>
@@ -190,8 +494,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-06-09</actionDate>
-      <text>Referred to the Committee on Foreign Relations. (text: CR S2702)</text>
+      <actionDate>2026-12-20</actionDate>
+      <text>Resolution agreed to in Senate with an amendment and an amended preamble by Unanimous Consent.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

@@ -1,7 +1,7 @@
-<bill session="119" type="s" number="1874" updated="2026-12-17T12:03:24Z">
-  <state datetime="2026-07-22">REPORTED</state>
+<bill session="119" type="s" number="1874" updated="2026-12-20T12:08:51Z">
+  <state datetime="2026-12-19">PASS_OVER:SENATE</state>
   <status>
-    <unknown datetime="2026-07-22"/>
+    <unknown datetime="2026-12-19"/>
   </status>
   <introduced datetime="2025-05-22"/>
   <titles>
@@ -47,6 +47,15 @@
     <calendar datetime="2026-07-28" calendar="Senate Legislative" under="General Orders" number="527">
       <text>Placed on Senate Legislative Calendar under General Orders. Calendar No. 527.</text>
     </calendar>
+    <action datetime="2026-12-19">
+      <text>The committee substitute withdrawn by Unanimous Consent.</text>
+    </action>
+    <action datetime="2026-12-19">
+      <text>Measure laid before Senate by unanimous consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-19" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate with an amendment by Unanimous Consent.</text>
+    </vote>
   </actions>
   <committees>
     <committee code="SSHR" name="Senate Health, Education, Labor, and Pensions" subcommittee="" activity="Reported By, Markup By, Referred To, Referred To"/>
@@ -62,7 +71,9 @@
     <term name="Medical education"/>
     <term name="Nursing"/>
   </subjects>
-  <amendments/>
+  <amendments>
+    <amendment number="s7144"/>
+  </amendments>
   <summary date="2026-09-24T20:08:44Z" status="Reported to Senate">Title VIII Nursing Workforce Reauthorization Act of 2026
 
 This bill reauthorizes through FY2031, revises, and establishes programs that support recruitment, education, retention, and advanced practices of nurses and nursing school faculty.

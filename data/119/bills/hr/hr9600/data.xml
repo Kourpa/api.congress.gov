@@ -1,7 +1,7 @@
-<bill session="119" type="h" number="9600" updated="2026-12-15T19:36:27Z">
-  <state datetime="2026-11-17T19:05:36-05:00">PASS_OVER:HOUSE</state>
+<bill session="119" type="h" number="9600" updated="2026-12-20T12:08:52Z">
+  <state datetime="2026-12-20">PASS_BACK:SENATE</state>
   <status>
-    <unknown datetime="2026-11-17T19:05:36-05:00"/>
+    <unknown datetime="2026-12-20"/>
   </status>
   <introduced datetime="2026-07-06"/>
   <titles>
@@ -72,9 +72,18 @@
     <action datetime="2026-11-18">
       <text>Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.</text>
     </action>
+    <action datetime="2026-12-20">
+      <text>Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.</text>
+    </action>
+    <action datetime="2026-12-20">
+      <text>Measure laid before Senate by unanimous consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote2" datetime="2026-12-20" where="s" result="pass" state="PASS_BACK:SENATE">
+      <text>Passed Senate with an amendment by Unanimous Consent.</text>
+    </vote>
   </actions>
   <committees>
-    <committee code="SSEG" name="Senate Energy and Natural Resources" subcommittee="" activity="Referred To"/>
+    <committee code="SSEG" name="Senate Energy and Natural Resources" subcommittee="" activity="Discharged From, Referred To"/>
     <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Reported By, Markup By, Referred To"/>
     <committee code="HSII10" name="House Natural Resources" subcommittee="Federal Lands" activity="Discharged, Hearings By (Subcommittee), Referral"/>
   </committees>
@@ -86,7 +95,9 @@
     <term name="District of Columbia"/>
     <term name="Monuments and memorials"/>
   </subjects>
-  <amendments/>
+  <amendments>
+    <amendment number="s7149"/>
+  </amendments>
   <summary date="2026-11-12T21:26:08Z" status="Reported to House">Common Sense 250 Act of 2026
 
 This bill requires the authorized monument honoring Thomas Paine to be located in Area 1 of the National Mall, which is reserved for commemorative works of preeminent historical and lasting significance to the United States. Thomas Paine was a philosopher and writer whose pamphlet, Common Sense, advocated&#160;for American independence from Great Britain.</summary>

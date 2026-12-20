@@ -1,7 +1,7 @@
-<bill session="119" type="sr" number="763" updated="2026-08-17T21:05:04Z">
-  <state datetime="2026-06-09">REFERRED</state>
+<bill session="119" type="sr" number="763" updated="2026-12-20T12:08:52Z">
+  <state datetime="2026-12-20">PASSED:SIMPLERES</state>
   <status>
-    <introduced datetime="2026-06-09"/>
+    <unknown datetime="2026-12-20"/>
   </status>
   <introduced datetime="2026-06-09"/>
   <titles>
@@ -26,14 +26,26 @@
       <text>Referred to the Committee on Foreign Relations.</text>
       <reference ref="CR S2702" label="text"/>
     </action>
+    <action datetime="2026-12-20">
+      <text>Senate Committee on Foreign Relations discharged by Unanimous Consent.</text>
+    </action>
+    <action datetime="2026-12-20">
+      <text>Measure laid before Senate by unanimous consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-20" where="s" result="pass" state="PASSED:SIMPLERES">
+      <text>Resolution agreed to in Senate with an amendment and an amended preamble by Unanimous Consent.</text>
+    </vote>
   </actions>
   <committees>
-    <committee code="SSFR" name="Senate Foreign Relations" subcommittee="" activity="Referred To"/>
+    <committee code="SSFR" name="Senate Foreign Relations" subcommittee="" activity="Discharged From, Referred To"/>
   </committees>
   <relatedbills/>
   <subjects>
     <term name="International affairs"/>
   </subjects>
-  <amendments/>
+  <amendments>
+    <amendment number="s7148"/>
+    <amendment number="s7147"/>
+  </amendments>
   <summary date="2026-08-17T21:04:50Z" status="Introduced in Senate">This resolution recognizes the strategic importance of the Arctic region to U.S.&#160;interests and highlights the importance of cooperation with Arctic allies. The resolution also emphasizes engagement with Indigenous peoples in Arctic governance.</summary>
 </bill>

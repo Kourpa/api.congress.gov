@@ -17,9 +17,44 @@
       "status": "REFERRED",
       "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
       "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-20",
+      "action_code": "",
+      "committees": [
+        "SSBK"
+      ],
+      "references": [],
+      "text": "Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous Consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-20",
+      "action_code": "",
+      "references": [],
+      "text": "Measure laid before Senate by unanimous consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-20",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [],
+      "result": "pass",
+      "status": "PASS_OVER:SENATE",
+      "text": "Passed Senate with an amendment by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "s"
     }
   ],
   "amendments": [
+    {
+      "amendment_id": "samdt7146-119",
+      "amendment_type": "samdt",
+      "chamber": "s",
+      "number": "7146"
+    },
     {
       "amendment_id": "samdt7076-119",
       "amendment_type": "samdt",
@@ -34,6 +69,7 @@
   "committees": [
     {
       "activity": [
+        "Discharged From",
         "Referred To",
         "Referred To"
       ],
@@ -166,9 +202,12 @@
   ],
   "enacted_as": null,
   "history": {
-    "active": false,
+    "active": true,
+    "active_at": "2026-12-20",
     "awaiting_signature": false,
     "enacted": false,
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-20",
     "vetoed": false
   },
   "introduced_at": "2025-06-10",
@@ -192,8 +231,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "REFERRED",
-  "status_at": "2025-06-10",
+  "status": "PASS_OVER:SENATE",
+  "status_at": "2026-12-20",
   "subjects": [
     "Finance and financial sector"
   ],
@@ -229,6 +268,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-13T12:08:25Z",
+  "updated_at": "2026-12-20T12:08:52Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2019.xml"
 }
