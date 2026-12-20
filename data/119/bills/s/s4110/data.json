@@ -54,9 +54,42 @@
       "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 529.",
       "type": "calendar",
       "under": "General Orders"
+    },
+    {
+      "acted_at": "2026-12-18",
+      "action_code": "",
+      "references": [],
+      "text": "The committee substitute withdrawn by Unanimous Consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-18",
+      "action_code": "",
+      "references": [],
+      "text": "Measure laid before Senate by unanimous consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-18",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [],
+      "result": "pass",
+      "status": "PASS_OVER:SENATE",
+      "text": "Passed Senate with an amendment by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "s"
     }
   ],
-  "amendments": [],
+  "amendments": [
+    {
+      "amendment_id": "samdt7143-119",
+      "amendment_type": "samdt",
+      "chamber": "s",
+      "number": "7143"
+    }
+  ],
   "bill_id": "s4110-119",
   "bill_type": "s",
   "by_request": false,
@@ -91,6 +124,8 @@
     "active_at": "2026-07-22",
     "awaiting_signature": false,
     "enacted": false,
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-18",
     "vetoed": false
   },
   "introduced_at": "2026-03-17",
@@ -107,8 +142,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "REPORTED",
-  "status_at": "2026-07-22",
+  "status": "PASS_OVER:SENATE",
+  "status_at": "2026-12-18",
   "subjects": [
     "Child health",
     "Government lending and loan guarantees",
@@ -127,34 +162,6 @@
   },
   "titles": [
     {
-      "as": "introduced",
-      "is_for_portion": false,
-      "textVersionCode": null,
-      "title": "Educating Medical Professionals and Optimizing Workforce Efficiency and Readiness for Health Act",
-      "type": "short"
-    },
-    {
-      "as": "introduced",
-      "is_for_portion": false,
-      "textVersionCode": null,
-      "title": "EMPOWER for Health Act",
-      "type": "short"
-    },
-    {
-      "as": "reported to senate",
-      "is_for_portion": false,
-      "textVersionCode": null,
-      "title": "Educating Medical Professionals and Optimizing Workforce Efficiency and Readiness for Health Act",
-      "type": "short"
-    },
-    {
-      "as": "reported to senate",
-      "is_for_portion": false,
-      "textVersionCode": null,
-      "title": "EMPOWER for Health Act",
-      "type": "short"
-    },
-    {
       "as": null,
       "is_for_portion": false,
       "textVersionCode": null,
@@ -165,10 +172,52 @@
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
+      "title": "Educating Medical Professionals and Optimizing Workforce Efficiency and Readiness for Health Act",
+      "type": "short"
+    },
+    {
+      "as": "introduced",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "EMPOWER for Health Act",
+      "type": "short"
+    },
+    {
+      "as": "reported to senate",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Educating Medical Professionals and Optimizing Workforce Efficiency and Readiness for Health Act",
+      "type": "short"
+    },
+    {
+      "as": "reported to senate",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "EMPOWER for Health Act",
+      "type": "short"
+    },
+    {
+      "as": "passed senate",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Educating Medical Professionals and Optimizing Workforce Efficiency and Readiness for Health Act",
+      "type": "short"
+    },
+    {
+      "as": "passed senate",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "EMPOWER for Health Act",
+      "type": "short"
+    },
+    {
+      "as": "introduced",
+      "is_for_portion": false,
+      "textVersionCode": null,
       "title": "A bill to revise and extend health workforce programs under title VII of the Public Health Service Act.",
       "type": "official"
     }
   ],
-  "updated_at": "2026-09-22T15:30:24Z",
+  "updated_at": "2026-12-19T12:08:33Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4110.xml"
 }

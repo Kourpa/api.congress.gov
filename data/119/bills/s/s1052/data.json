@@ -28,9 +28,45 @@
       "references": [],
       "text": "Committee on Energy and Natural Resources. Hearings held.",
       "type": "hearings"
+    },
+    {
+      "acted_at": "2026-12-18",
+      "action_code": "",
+      "committees": [
+        "SSEG"
+      ],
+      "references": [],
+      "text": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-18",
+      "action_code": "",
+      "references": [],
+      "text": "Measure laid before Senate by unanimous consent.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-18",
+      "action_code": "",
+      "how": "by Unanimous Consent",
+      "references": [],
+      "result": "pass",
+      "status": "PASS_OVER:SENATE",
+      "text": "Passed Senate with an amendment by Unanimous Consent.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "s"
     }
   ],
-  "amendments": [],
+  "amendments": [
+    {
+      "amendment_id": "samdt7142-119",
+      "amendment_type": "samdt",
+      "chamber": "s",
+      "number": "7142"
+    }
+  ],
   "bill_id": "s1052-119",
   "bill_type": "s",
   "by_request": false,
@@ -38,6 +74,7 @@
   "committees": [
     {
       "activity": [
+        "Discharged From",
         "Hearings By (full committee)",
         "Referred To"
       ],
@@ -84,6 +121,8 @@
     "active_at": "2026-12-09",
     "awaiting_signature": false,
     "enacted": false,
+    "senate_passage_result": "pass",
+    "senate_passage_result_at": "2026-12-18",
     "vetoed": false
   },
   "introduced_at": "2025-03-13",
@@ -100,10 +139,19 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "REFERRED",
-  "status_at": "2025-03-13",
+  "status": "PASS_OVER:SENATE",
+  "status_at": "2026-12-18",
   "subjects": [
-    "Emergency management"
+    "Advisory bodies",
+    "Earth sciences",
+    "Emergency communications systems",
+    "Emergency management",
+    "Emergency planning and evacuation",
+    "Environmental assessment, monitoring, research",
+    "Higher education",
+    "Intergovernmental relations",
+    "Natural disasters",
+    "State and local government operations"
   ],
   "subjects_top_term": "Emergency management",
   "summary": null,
@@ -123,6 +171,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-10T11:56:42Z",
+  "updated_at": "2026-12-19T12:08:33Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1052.xml"
 }

@@ -1,7 +1,7 @@
-<bill session="119" type="s" number="1052" updated="2026-12-10T11:56:42Z">
-  <state datetime="2025-03-13">REFERRED</state>
+<bill session="119" type="s" number="1052" updated="2026-12-19T12:08:33Z">
+  <state datetime="2026-12-18">PASS_OVER:SENATE</state>
   <status>
-    <introduced datetime="2025-03-13"/>
+    <unknown datetime="2026-12-18"/>
   </status>
   <introduced datetime="2025-03-13"/>
   <titles>
@@ -24,13 +24,33 @@
     <action datetime="2026-12-09">
       <text>Committee on Energy and Natural Resources. Hearings held.</text>
     </action>
+    <action datetime="2026-12-18">
+      <text>Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.</text>
+    </action>
+    <action datetime="2026-12-18">
+      <text>Measure laid before Senate by unanimous consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-18" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate with an amendment by Unanimous Consent.</text>
+    </vote>
   </actions>
   <committees>
-    <committee code="SSEG" name="Senate Energy and Natural Resources" subcommittee="" activity="Hearings By (Full Committee), Referred To"/>
+    <committee code="SSEG" name="Senate Energy and Natural Resources" subcommittee="" activity="Discharged From, Hearings By (Full Committee), Referred To"/>
   </committees>
   <relatedbills/>
   <subjects>
     <term name="Emergency management"/>
+    <term name="Advisory bodies"/>
+    <term name="Earth sciences"/>
+    <term name="Emergency communications systems"/>
+    <term name="Emergency planning and evacuation"/>
+    <term name="Environmental assessment, monitoring, research"/>
+    <term name="Higher education"/>
+    <term name="Intergovernmental relations"/>
+    <term name="Natural disasters"/>
+    <term name="State and local government operations"/>
   </subjects>
-  <amendments/>
+  <amendments>
+    <amendment number="s7142"/>
+  </amendments>
 </bill>

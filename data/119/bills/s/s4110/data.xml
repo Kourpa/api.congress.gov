@@ -1,15 +1,17 @@
-<bill session="119" type="s" number="4110" updated="2026-09-22T15:30:24Z">
-  <state datetime="2026-07-22">REPORTED</state>
+<bill session="119" type="s" number="4110" updated="2026-12-19T12:08:33Z">
+  <state datetime="2026-12-18">PASS_OVER:SENATE</state>
   <status>
-    <unknown datetime="2026-07-22"/>
+    <unknown datetime="2026-12-18"/>
   </status>
   <introduced datetime="2026-03-17"/>
   <titles>
+    <title type="display">EMPOWER for Health Act</title>
     <title type="short" as="introduced">Educating Medical Professionals and Optimizing Workforce Efficiency and Readiness for Health Act</title>
     <title type="short" as="introduced">EMPOWER for Health Act</title>
     <title type="short" as="reported to senate">Educating Medical Professionals and Optimizing Workforce Efficiency and Readiness for Health Act</title>
     <title type="short" as="reported to senate">EMPOWER for Health Act</title>
-    <title type="display">EMPOWER for Health Act</title>
+    <title type="short" as="passed senate">Educating Medical Professionals and Optimizing Workforce Efficiency and Readiness for Health Act</title>
+    <title type="short" as="passed senate">EMPOWER for Health Act</title>
     <title type="official" as="introduced">A bill to revise and extend health workforce programs under title VII of the Public Health Service Act.</title>
   </titles>
   <sponsor bioguide_id="R000122"/>
@@ -33,6 +35,15 @@
     <calendar datetime="2026-07-28" calendar="Senate Legislative" under="General Orders" number="529">
       <text>Placed on Senate Legislative Calendar under General Orders. Calendar No. 529.</text>
     </calendar>
+    <action datetime="2026-12-18">
+      <text>The committee substitute withdrawn by Unanimous Consent.</text>
+    </action>
+    <action datetime="2026-12-18">
+      <text>Measure laid before Senate by unanimous consent.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="vote" datetime="2026-12-18" where="s" result="pass" state="PASS_OVER:SENATE">
+      <text>Passed Senate with an amendment by Unanimous Consent.</text>
+    </vote>
   </actions>
   <committees>
     <committee code="SSHR" name="Senate Health, Education, Labor, and Pensions" subcommittee="" activity="Reported By, Markup By, Referred To"/>
@@ -47,7 +58,9 @@
     <term name="Medical education"/>
     <term name="Student aid and college costs"/>
   </subjects>
-  <amendments/>
+  <amendments>
+    <amendment number="s7143"/>
+  </amendments>
   <summary date="2026-09-22T15:26:05Z" status="Reported to Senate">Educating Medical Professionals and Optimizing Workforce Efficiency and Readiness for Health Act or the EMPOWER for Health Act
 
 This bill reauthorizes through FY2031 and revises a range of programs that provide funding and other resources to support recruiting, training, and retaining individuals&#160;to work or teach in the health professions. These programs are administered by the Health Resources and Services Administration (HRSA).
