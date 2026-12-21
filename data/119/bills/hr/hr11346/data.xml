@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="11346" updated="2026-12-19T07:08:50Z">
+<bill session="119" type="h" number="11346" updated="2026-12-21T16:21:31Z">
   <state datetime="2026-12-16T23:08:31-05:00">PROV_KILL:SUSPENSIONFAILED</state>
   <status>
     <unknown datetime="2026-12-16T23:08:31-05:00"/>
@@ -23,6 +23,8 @@
     </action>
     <action datetime="2026-12-16T19:00:56-05:00">
       <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H7398-7400" label="consideration"/>
+      <reference ref="CR H7398" label="text"/>
     </action>
     <action datetime="2026-12-16T19:00:58-05:00">
       <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 11346.</text>
@@ -41,6 +43,8 @@
     <committee code="HSGO" name="House Oversight and Government Reform" subcommittee="" activity="Referred To"/>
   </committees>
   <relatedbills/>
-  <subjects/>
+  <subjects>
+    <term name="Crime and law enforcement"/>
+  </subjects>
   <amendments/>
 </bill>

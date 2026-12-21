@@ -54,7 +54,16 @@
       "acted_at": "2026-12-17",
       "action_code": "",
       "how": "by Unanimous Consent",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR S6632",
+          "type": "consideration"
+        },
+        {
+          "reference": "CR S6632",
+          "type": "text"
+        }
+      ],
       "result": "pass",
       "status": "PASS_OVER:SENATE",
       "text": "Passed Senate without amendment by Unanimous Consent.",
@@ -133,6 +142,12 @@
       "identified_by": "CRS",
       "reason": "related",
       "type": "bill"
+    },
+    {
+      "bill_id": "s5595-118",
+      "identified_by": "CRS",
+      "reason": "cross-congress related",
+      "type": "bill"
     }
   ],
   "short_title": null,
@@ -174,6 +189,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-20T22:50:25Z",
+  "updated_at": "2026-12-21T20:50:27Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s638.xml"
 }

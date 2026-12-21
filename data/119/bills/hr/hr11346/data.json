@@ -28,7 +28,16 @@
     {
       "acted_at": "2026-12-16T19:00:56-05:00",
       "action_code": "H30000",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H7398-7400",
+          "type": "consideration"
+        },
+        {
+          "reference": "CR H7398",
+          "type": "text"
+        }
+      ],
       "text": "Considered under suspension of the rules.",
       "type": "action"
     },
@@ -110,8 +119,10 @@
   },
   "status": "PROV_KILL:SUSPENSIONFAILED",
   "status_at": "2026-12-16T23:08:31-05:00",
-  "subjects": [],
-  "subjects_top_term": null,
+  "subjects": [
+    "Crime and law enforcement"
+  ],
+  "subjects_top_term": "Crime and law enforcement",
   "summary": null,
   "titles": [
     {
@@ -136,6 +147,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-19T07:08:50Z",
+  "updated_at": "2026-12-21T16:21:31Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11346.xml"
 }

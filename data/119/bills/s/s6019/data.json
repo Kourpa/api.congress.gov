@@ -50,7 +50,12 @@
     {
       "acted_at": "2026-12-16T21:11:49-05:00",
       "action_code": "H30000",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H7497-7500",
+          "type": "consideration"
+        }
+      ],
       "text": "Considered under suspension of the rules.",
       "type": "action"
     },
@@ -71,7 +76,12 @@
     {
       "acted_at": "2026-12-16T23:08:33-05:00",
       "action_code": "H30000",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H7511-7512",
+          "type": "consideration"
+        }
+      ],
       "text": "Considered as unfinished business.",
       "type": "action"
     },
@@ -79,7 +89,12 @@
       "acted_at": "2026-12-16T23:12:12-05:00",
       "action_code": "H37300",
       "how": "roll",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H7497-7499",
+          "type": "text"
+        }
+      ],
       "result": "pass",
       "roll": "375",
       "status": "PASSED:BILL",
@@ -140,7 +155,38 @@
   "number": "6019",
   "official_title": "A bill to prohibit threats to a minor, and for other purposes.",
   "popular_title": null,
-  "related_bills": [],
+  "related_bills": [
+    {
+      "bill_id": "s3398-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s3394-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr6719-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s5823-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr11244-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    }
+  ],
   "short_title": "James T. Woods Act",
   "sponsor": {
     "bioguide_id": "G000386",
@@ -212,6 +258,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-19T09:07:00Z",
+  "updated_at": "2026-12-21T16:49:24Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6019.xml"
 }

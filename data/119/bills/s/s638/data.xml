@@ -1,4 +1,4 @@
-<bill session="119" type="s" number="638" updated="2026-12-20T22:50:25Z">
+<bill session="119" type="s" number="638" updated="2026-12-21T20:50:27Z">
   <state datetime="2026-12-17">PASS_OVER:SENATE</state>
   <status>
     <unknown datetime="2026-12-17"/>
@@ -30,6 +30,8 @@
     </calendar>
     <vote how="by Unanimous Consent" type="vote" datetime="2026-12-17" where="s" result="pass" state="PASS_OVER:SENATE">
       <text>Passed Senate without amendment by Unanimous Consent.</text>
+      <reference ref="CR S6632" label="consideration"/>
+      <reference ref="CR S6632" label="text"/>
     </vote>
     <action datetime="2026-12-17T11:12:33-05:00">
       <text>Received in the House.</text>
@@ -46,6 +48,7 @@
   </committees>
   <relatedbills>
     <bill session="119" type="s" number="5526" relation="unknown"/>
+    <bill session="118" type="s" number="5595" relation="cross-congress related"/>
   </relatedbills>
   <subjects>
     <term name="Public lands and natural resources"/>

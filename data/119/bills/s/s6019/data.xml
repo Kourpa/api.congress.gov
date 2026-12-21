@@ -1,4 +1,4 @@
-<bill session="119" type="s" number="6019" updated="2026-12-19T09:07:00Z">
+<bill session="119" type="s" number="6019" updated="2026-12-21T16:49:24Z">
   <state datetime="2026-12-16T23:12:12-05:00">PASSED:BILL</state>
   <status>
     <unknown datetime="2026-12-16T23:12:12-05:00"/>
@@ -37,6 +37,7 @@
     </action>
     <action datetime="2026-12-16T21:11:49-05:00">
       <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H7497-7500" label="consideration"/>
     </action>
     <action datetime="2026-12-16T21:11:50-05:00">
       <text>DEBATE - The House proceeded with forty minutes of debate on S. 6019.</text>
@@ -46,9 +47,11 @@
     </action>
     <action datetime="2026-12-16T23:08:33-05:00">
       <text>Considered as unfinished business.</text>
+      <reference ref="CR H7511-7512" label="consideration"/>
     </action>
     <vote how="roll" type="vote2" roll="375" datetime="2026-12-16T23:12:12-05:00" where="h" result="pass" suspension="1" state="PASSED:BILL">
       <text>On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 423 - 0 (Roll no. 375).</text>
+      <reference ref="CR H7497-7499" label="text"/>
     </vote>
     <action datetime="2026-12-16T23:12:13-05:00">
       <text>Motion to reconsider laid on the table Agreed to without objection.</text>
@@ -58,7 +61,13 @@
     </topresident>
   </actions>
   <committees/>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="119" type="s" number="3398" relation="unknown"/>
+    <bill session="119" type="s" number="3394" relation="unknown"/>
+    <bill session="119" type="h" number="6719" relation="unknown"/>
+    <bill session="119" type="s" number="5823" relation="unknown"/>
+    <bill session="119" type="h" number="11244" relation="unknown"/>
+  </relatedbills>
   <subjects>
     <term name="Crime and law enforcement"/>
     <term name="Administrative law and regulatory procedures"/>

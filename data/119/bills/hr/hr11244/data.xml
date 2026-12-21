@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="11244" updated="2026-12-18T01:10:35Z">
+<bill session="119" type="h" number="11244" updated="2026-12-21T17:06:18Z">
   <state datetime="2026-12-16T22:38:25-05:00">PROV_KILL:SUSPENSIONFAILED</state>
   <status>
     <unknown datetime="2026-12-16T22:38:25-05:00"/>
@@ -64,6 +64,8 @@
     </action>
     <action datetime="2026-12-16T12:50:21-05:00">
       <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H7266-7271" label="consideration"/>
+      <reference ref="CR H7525-8030" label="text"/>
     </action>
     <action datetime="2026-12-16T12:50:23-05:00">
       <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 11244.</text>
@@ -76,6 +78,7 @@
     </action>
     <action datetime="2026-12-16T22:32:13-05:00">
       <text>Considered as unfinished business.</text>
+      <reference ref="CR H7505-7506" label="consideration"/>
     </action>
     <vote how="roll" type="vote" roll="366" datetime="2026-12-16T22:38:25-05:00" where="h" result="fail" suspension="1" state="PROV_KILL:SUSPENSIONFAILED">
       <text>On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 205 - 216 (Roll no. 366).</text>
@@ -98,6 +101,7 @@
     <bill session="119" type="h" number="11310" relation="unknown"/>
     <bill session="119" type="h" number="7613" relation="unknown"/>
     <bill session="119" type="h" number="11219" relation="unknown"/>
+    <bill session="119" type="s" number="6019" relation="unknown"/>
   </relatedbills>
   <subjects>
     <term name="Armed forces and national security"/>
