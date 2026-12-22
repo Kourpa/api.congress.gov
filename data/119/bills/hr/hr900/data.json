@@ -166,7 +166,12 @@
       "acted_at": "2026-12-16",
       "action_code": "",
       "how": "by Voice Vote",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR S6609-6610",
+          "type": "consideration"
+        }
+      ],
       "result": "pass",
       "status": "PASSED:BILL",
       "text": "Passed Senate without amendment by Voice Vote.",
@@ -360,6 +365,13 @@
       "type": "short"
     },
     {
+      "as": "reported to senate",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Sinkhole Mapping Act of 2025",
+      "type": "short"
+    },
+    {
       "as": null,
       "is_for_portion": false,
       "textVersionCode": null,
@@ -367,7 +379,7 @@
       "type": "short"
     },
     {
-      "as": "reported to senate",
+      "as": null,
       "is_for_portion": false,
       "textVersionCode": null,
       "title": "Sinkhole Mapping Act of 2025",
@@ -395,6 +407,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-17T11:56:46Z",
+  "updated_at": "2026-12-22T07:23:30Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr900.xml"
 }

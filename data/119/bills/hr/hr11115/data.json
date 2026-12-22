@@ -28,7 +28,16 @@
     {
       "acted_at": "2026-12-16T17:20:38-05:00",
       "action_code": "H30000",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H7305-7308",
+          "type": "consideration"
+        },
+        {
+          "reference": "CR H7305",
+          "type": "text"
+        }
+      ],
       "text": "Considered under suspension of the rules.",
       "type": "action"
     },
@@ -49,7 +58,12 @@
     {
       "acted_at": "2026-12-16T22:52:53-05:00",
       "action_code": "H30000",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H7509",
+          "type": "consideration"
+        }
+      ],
       "text": "Considered as unfinished business.",
       "type": "action"
     },
@@ -164,6 +178,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-17T12:30:21Z",
+  "updated_at": "2026-12-21T16:47:33Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11115.xml"
 }

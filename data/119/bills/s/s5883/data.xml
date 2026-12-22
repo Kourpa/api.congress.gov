@@ -1,4 +1,4 @@
-<bill session="119" type="s" number="5883" updated="2026-12-15T06:23:23Z">
+<bill session="119" type="s" number="5883" updated="2026-12-21T19:21:17Z">
   <state datetime="2026-12-09">REFERRED</state>
   <status>
     <introduced datetime="2026-12-09"/>
@@ -25,7 +25,14 @@
   <committees>
     <committee code="SSGA" name="Senate Homeland Security and Governmental Affairs" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
-  <subjects/>
+  <relatedbills>
+    <bill session="119" type="h" number="3011" relation="unknown"/>
+    <bill session="117" type="h" number="3287" relation="cross-congress related"/>
+    <bill session="118" type="h" number="3721" relation="cross-congress related"/>
+    <bill session="118" type="s" number="5069" relation="cross-congress related"/>
+  </relatedbills>
+  <subjects>
+    <term name="Crime and law enforcement"/>
+  </subjects>
   <amendments/>
 </bill>

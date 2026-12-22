@@ -386,7 +386,12 @@
     {
       "acted_at": "2026-12-17T09:13:35-05:00",
       "action_code": "H8D000",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H8032-8040",
+          "type": "consideration"
+        }
+      ],
       "text": "DEBATE - Pursuant to a previous order of the House of December 16, 2026, the unfinished business is the further consideration of the veto message of the President on H.R. 185. The House proceeded with one hour of debate on the objections of the President to the contrary notwithstanding.",
       "type": "action"
     },
@@ -396,20 +401,6 @@
       "references": [],
       "text": "The previous question was ordered without objection.",
       "type": "action"
-    },
-    {
-      "acted_at": "2026-12-17",
-      "action_code": "33000",
-      "how": "roll",
-      "references": [],
-      "result": "pass",
-      "roll": "379",
-      "status": "VETOED:OVERRIDE_PASS_OVER:HOUSE",
-      "suspension": null,
-      "text": "Failed of passage in House over veto Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5 (Roll no. 379).",
-      "type": "vote",
-      "vote_type": "override",
-      "where": "h"
     },
     {
       "acted_at": "2026-12-17",
@@ -858,6 +849,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-19T09:05:30Z",
+  "updated_at": "2026-12-21T18:41:23Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr185.xml"
 }

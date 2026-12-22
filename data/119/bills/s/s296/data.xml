@@ -1,7 +1,7 @@
-<bill session="119" type="s" number="296" updated="2026-12-17T18:23:23Z">
-  <state datetime="2026-12-16">PASS_OVER:SENATE</state>
+<bill session="119" type="s" number="296" updated="2026-12-22T09:05:57Z">
+  <state datetime="2026-12-21T12:09:43-05:00">PASSED:BILL</state>
   <status>
-    <unknown datetime="2026-12-16"/>
+    <unknown datetime="2026-12-21T12:09:43-05:00"/>
   </status>
   <introduced datetime="2025-01-29"/>
   <titles>
@@ -26,6 +26,8 @@
     </action>
     <vote how="by Unanimous Consent" type="vote" datetime="2026-12-16" where="s" result="pass" state="PASS_OVER:SENATE">
       <text>Passed Senate without amendment by Unanimous Consent.</text>
+      <reference ref="CR S6610" label="consideration"/>
+      <reference ref="CR S6610" label="text"/>
     </vote>
     <action datetime="2026-12-16">
       <text>Message on Senate action sent to the House.</text>
@@ -35,6 +37,21 @@
     </action>
     <action datetime="2026-12-16T23:54:14-05:00">
       <text>Held at the desk.</text>
+    </action>
+    <action datetime="2026-12-21T11:53:11-05:00">
+      <text>Mr. Westerman moved to suspend the rules and pass the bill.</text>
+    </action>
+    <action datetime="2026-12-21T11:53:22-05:00">
+      <text>Considered under suspension of the rules.</text>
+    </action>
+    <action datetime="2026-12-21T11:53:23-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on S. 296.</text>
+    </action>
+    <vote how="by voice vote" type="vote2" datetime="2026-12-21T12:09:43-05:00" where="h" result="pass" state="PASSED:BILL">
+      <text>On motion to suspend the rules and pass the bill Agreed to by voice vote.</text>
+    </vote>
+    <action datetime="2026-12-21T12:09:49-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
     </action>
   </actions>
   <committees>

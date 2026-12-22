@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="11270" updated="2026-12-20T12:08:43Z">
+<bill session="119" type="h" number="11270" updated="2026-12-21T18:29:01Z">
   <state datetime="2026-12-18">PASSED:BILL</state>
   <status>
     <unknown datetime="2026-12-18"/>
@@ -92,9 +92,11 @@
     </action>
     <action datetime="2026-12-17">
       <text>Considered by Senate (Message from the House considered).</text>
+      <reference ref="CR S6637" label="consideration"/>
     </action>
     <vote-aux how="roll" type="cloture" roll="315" datetime="2026-12-17" where="s" result="pass">
       <text>Cloture invoked in Senate by Yea-Nay Vote. 92 - 7. Record Vote Number: 315.</text>
+      <reference ref="CR S6641"/>
     </vote-aux>
     <action datetime="2026-12-17">
       <text>Motion by Senator Thune to commit to Senate Committee on Agriculture, Nutrition, and Forestry with instructions to report back forthwith with the following amendment (SA 7097) fell when cloture was invoked on the measure in Senate.</text>
@@ -200,6 +202,12 @@
     <bill session="119" type="h" number="5010" relation="unknown"/>
     <bill session="119" type="h" number="204" relation="unknown"/>
     <bill session="119" type="s" number="581" relation="unknown"/>
+    <bill session="119" type="h" number="985" relation="unknown"/>
+    <bill session="119" type="s" number="2282" relation="unknown"/>
+    <bill session="119" type="s" number="2395" relation="unknown"/>
+    <bill session="119" type="h" number="5614" relation="unknown"/>
+    <bill session="119" type="h" number="5854" relation="unknown"/>
+    <bill session="119" type="s" number="4841" relation="unknown"/>
   </relatedbills>
   <subjects>
     <term name="Agriculture and food"/>

@@ -58,7 +58,12 @@
     {
       "acted_at": "2026-12-16T23:05:31-05:00",
       "action_code": "H30000",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H7511",
+          "type": "consideration"
+        }
+      ],
       "text": "Considered as unfinished business.",
       "type": "action"
     },
@@ -147,6 +152,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-21T16:21:31Z",
+  "updated_at": "2026-12-21T18:06:39Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11346.xml"
 }

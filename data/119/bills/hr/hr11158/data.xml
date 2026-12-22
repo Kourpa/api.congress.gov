@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="11158" updated="2026-12-17T12:30:39Z">
+<bill session="119" type="h" number="11158" updated="2026-12-21T16:47:11Z">
   <state datetime="2026-12-16T22:52:51-05:00">PROV_KILL:SUSPENSIONFAILED</state>
   <status>
     <unknown datetime="2026-12-16T22:52:51-05:00"/>
@@ -23,6 +23,8 @@
     </action>
     <action datetime="2026-12-16T14:05:14-05:00">
       <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H7275-7279" label="consideration"/>
+      <reference ref="CR H7275-7276" label="text"/>
     </action>
     <action datetime="2026-12-16T14:05:17-05:00">
       <text>DEBATE - The House proceeded with forty minutes of debate on H.R. 11158.</text>
@@ -32,6 +34,7 @@
     </action>
     <action datetime="2026-12-16T22:50:05-05:00">
       <text>Considered as unfinished business.</text>
+      <reference ref="CR H7508-7509" label="consideration"/>
     </action>
     <vote how="roll" type="vote" roll="370" datetime="2026-12-16T22:52:51-05:00" where="h" result="fail" suspension="1" state="PROV_KILL:SUSPENSIONFAILED">
       <text>On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 204 - 213 (Roll no. 370).</text>

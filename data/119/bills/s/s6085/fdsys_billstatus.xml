@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>6085</number>
-    <updateDate>2026-12-19T12:08:24Z</updateDate>
-    <updateDateIncludingText>2026-12-19T19:18:40Z</updateDateIncludingText>
+    <updateDate>2026-12-22T12:33:26Z</updateDate>
+    <updateDateIncludingText>2026-12-22T12:33:26Z</updateDateIncludingText>
     <originChamber>Senate</originChamber>
     <originChamberCode>S</originChamberCode>
     <type>S</type>
@@ -12,6 +12,36 @@
     <congress>119</congress>
     <legislationUrl>https://www.congress.gov/bill/119th-congress/senate-bill/6085</legislationUrl>
     <actions>
+      <item>
+        <actionDate>2026-12-21</actionDate>
+        <actionTime>10:13:11</actionTime>
+        <text>Held at the desk.</text>
+        <type>Floor</type>
+        <actionCode>H15000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-21</actionDate>
+        <actionTime>10:00:33</actionTime>
+        <text>Received in the House.</text>
+        <type>Floor</type>
+        <actionCode>H14000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-21</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Message on Senate action sent to the House.</text>
+        <type>Floor</type>
+      </item>
       <item>
         <actionDate>2026-12-18</actionDate>
         <sourceSystem>
@@ -81,7 +111,7 @@
         <titleType>Display Title</titleType>
         <titleTypeCode>45</titleTypeCode>
         <title>NDO Fairness Act</title>
-        <updateDate>2026-12-19T12:08:24Z</updateDate>
+        <updateDate>2026-12-22T12:03:19Z</updateDate>
       </item>
       <item>
         <titleType>Short Title(s) as Passed Senate</titleType>
@@ -110,10 +140,20 @@
           </item>
         </formats>
       </item>
+      <item>
+        <type>Considered and Passed Senate</type>
+        <date>2026-12-18T05:00:00Z</date>
+        <formats>
+          <item>
+            <url>https://www.govinfo.gov/content/pkg/BILLS-119s6085cps/xml/BILLS-119s6085cps.xml</url>
+          </item>
+        </formats>
+      </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-12-18</actionDate>
-      <text>Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.</text>
+      <actionDate>2026-12-21</actionDate>
+      <text>Held at the desk.</text>
+      <actionTime>10:13:11</actionTime>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

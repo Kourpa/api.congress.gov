@@ -1,4 +1,4 @@
-<bill session="119" type="s" number="1784" updated="2026-12-19T12:08:25Z">
+<bill session="119" type="s" number="1784" updated="2026-12-21T18:33:14Z">
   <state datetime="2026-12-17">PASS_OVER:SENATE</state>
   <status>
     <unknown datetime="2026-12-17"/>
@@ -37,12 +37,20 @@
     </action>
     <action datetime="2026-12-17">
       <text>Measure laid before Senate by unanimous consent.</text>
+      <reference ref="CR S6654-6656" label="consideration"/>
     </action>
     <vote how="by Unanimous Consent" type="vote" datetime="2026-12-17" where="s" result="pass" state="PASS_OVER:SENATE">
       <text>Passed Senate with an amendment by Unanimous Consent.</text>
+      <reference ref="CR S6655-6656" label="text of amendment in the nature of a substitute"/>
     </vote>
     <action datetime="2026-12-18">
       <text>Message on Senate action sent to the House.</text>
+    </action>
+    <action datetime="2026-12-21T09:03:20-05:00">
+      <text>Received in the House.</text>
+    </action>
+    <action datetime="2026-12-21T09:25:04-05:00">
+      <text>Held at the desk.</text>
     </action>
   </actions>
   <committees>

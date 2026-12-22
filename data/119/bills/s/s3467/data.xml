@@ -1,7 +1,7 @@
-<bill session="119" type="s" number="3467" updated="2026-12-15T13:26:32Z">
-  <state datetime="2026-12-11">PASS_OVER:SENATE</state>
+<bill session="119" type="s" number="3467" updated="2026-12-22T09:05:48Z">
+  <state datetime="2026-12-21T10:41:51-05:00">PASSED:BILL</state>
   <status>
-    <unknown datetime="2026-12-11"/>
+    <unknown datetime="2026-12-21T10:41:51-05:00"/>
   </status>
   <introduced datetime="2025-12-11"/>
   <titles>
@@ -45,11 +45,30 @@
     <action datetime="2026-12-14T16:11:05-05:00">
       <text>Held at the desk.</text>
     </action>
+    <action datetime="2026-12-21T10:32:33-05:00">
+      <text>Mr. Guthrie moved to suspend the rules and pass the bill.</text>
+    </action>
+    <action datetime="2026-12-21T10:32:48-05:00">
+      <text>Considered under suspension of the rules.</text>
+    </action>
+    <action datetime="2026-12-21T10:32:50-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on S. 3467.</text>
+    </action>
+    <vote how="by voice vote" type="vote2" datetime="2026-12-21T10:41:51-05:00" where="h" result="pass" state="PASSED:BILL">
+      <text>On motion to suspend the rules and pass the bill Agreed to by voice vote.</text>
+    </vote>
+    <action datetime="2026-12-21T10:42:24-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+    </action>
   </actions>
   <committees>
     <committee code="SSCM" name="Senate Commerce, Science, and Transportation" subcommittee="" activity="Reported By, Markup By, Referred To"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="118" type="h" number="5202" relation="cross-congress related"/>
+    <bill session="118" type="h" number="4313" relation="cross-congress related"/>
+    <bill session="118" type="s" number="5155" relation="cross-congress related"/>
+  </relatedbills>
   <subjects>
     <term name="Commerce"/>
     <term name="Congressional oversight"/>
@@ -63,6 +82,13 @@
     <term name="State and local government operations"/>
   </subjects>
   <amendments/>
+  <summary date="2026-12-21T19:09:21Z" status="Passed Senate">Virginia Graeme Baker Pool and Spa Safety Reauthorization Act
+
+This bill reauthorizes through FY2030 and expands the Pool Safely Grant Program and related education and awareness activities. The grant program assists states and tribes that have enacted certain safety requirements for&#160;swimming pools and spas (e.g. barriers to prevent drowning and drain entrapment of small children).
+
+Specifically, the bill requires the Consumer Product Safety Commission to (1) prioritize awarding grants in areas with a high number of drowning or entrapment incidents, and (2) conduct outreach about the availability of the grants. Grant recipients must report to the commission specified information about the use of grant funds.
+
+The bill also specifies the&#160;information that must be included in the commission's annual report on the grant program, such as how many applicants applied for grants and an evaluation of the effectiveness of the program.</summary>
   <committee-reports>
     <report>S. Rept. 119-171</report>
   </committee-reports>

@@ -228,7 +228,12 @@
     {
       "acted_at": "2026-12-17",
       "action_code": "",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR S6637",
+          "type": "consideration"
+        }
+      ],
       "text": "Considered by Senate (Message from the House considered).",
       "type": "action"
     },
@@ -236,7 +241,12 @@
       "acted_at": "2026-12-17",
       "action_code": "",
       "how": "roll",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR S6641",
+          "type": null
+        }
+      ],
       "result": "pass",
       "roll": "315",
       "text": "Cloture invoked in Senate by Yea-Nay Vote. 92 - 7. Record Vote Number: 315.",
@@ -996,6 +1006,42 @@
       "identified_by": "CRS",
       "reason": "related",
       "type": "bill"
+    },
+    {
+      "bill_id": "hr985-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s2282-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s2395-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr5614-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr5854-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s4841-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
     }
   ],
   "short_title": "Farm, Food, and National Security Act of 2026",
@@ -1183,6 +1229,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-20T12:08:43Z",
+  "updated_at": "2026-12-21T18:29:01Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11270.xml"
 }
