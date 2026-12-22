@@ -1,7 +1,7 @@
-<bill session="119" type="s" number="2440" updated="2026-12-21T17:50:21Z">
-  <state datetime="2026-12-17">PASS_OVER:SENATE</state>
+<bill session="119" type="s" number="2440" updated="2026-12-22T15:50:22Z">
+  <state datetime="2026-12-21T16:26:48-05:00">PROV_KILL:SUSPENSIONFAILED</state>
   <status>
-    <unknown datetime="2026-12-17"/>
+    <unknown datetime="2026-12-21T16:26:48-05:00"/>
   </status>
   <introduced datetime="2025-07-24"/>
   <titles>
@@ -28,22 +28,43 @@
     </calendar>
     <action datetime="2026-12-17">
       <text>Measure laid before Senate by unanimous consent.</text>
+      <reference ref="CR S6633-6634" label="consideration"/>
     </action>
     <action datetime="2026-12-17">
       <text>The committee substitute as amended agreed to by Unanimous Consent.</text>
+      <reference ref="CR S6633-6634" label="text"/>
     </action>
     <vote how="by Unanimous Consent" type="vote" datetime="2026-12-17" where="s" result="pass" state="PASS_OVER:SENATE">
       <text>Passed Senate with an amendment by Unanimous Consent.</text>
+      <reference ref="CR S6634" label="text"/>
     </vote>
-    <action datetime="2026-12-17T11:12:35-05:00">
-      <text>Received in the House.</text>
-    </action>
     <action datetime="2026-12-17">
       <text>Message on Senate action sent to the House.</text>
+    </action>
+    <action datetime="2026-12-17T11:12:35-05:00">
+      <text>Received in the House.</text>
     </action>
     <action datetime="2026-12-17T11:22:19-05:00">
       <text>Held at the desk.</text>
     </action>
+    <action datetime="2026-12-21T12:57:11-05:00">
+      <text>Mr. Nunn (IA) moved to suspend the rules and pass the bill.</text>
+    </action>
+    <action datetime="2026-12-21T12:57:22-05:00">
+      <text>Considered under suspension of the rules.</text>
+    </action>
+    <action datetime="2026-12-21T12:57:24-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on S. 2440.</text>
+    </action>
+    <action datetime="2026-12-21T13:15:21-05:00">
+      <text>At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.</text>
+    </action>
+    <action datetime="2026-12-21T16:01:08-05:00">
+      <text>Considered as unfinished business.</text>
+    </action>
+    <vote how="roll" type="vote2" roll="381" datetime="2026-12-21T16:26:48-05:00" where="h" result="fail" suspension="1" state="PROV_KILL:SUSPENSIONFAILED">
+      <text>On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 159 - 173 (Roll no. 381).</text>
+    </vote>
   </actions>
   <committees>
     <committee code="SSAF" name="Senate Agriculture, Nutrition, and Forestry" subcommittee="" activity="Reported By, Markup By, Referred To"/>
