@@ -97,6 +97,20 @@
       "type": "vote",
       "vote_type": "vote2",
       "where": "s"
+    },
+    {
+      "acted_at": "2026-12-21",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-22",
+      "action_code": "E20000",
+      "references": [],
+      "text": "Presented to President.",
+      "type": "topresident"
     }
   ],
   "amendments": [],
@@ -139,7 +153,8 @@
   "history": {
     "active": true,
     "active_at": "2026-12-08T16:38:15-05:00",
-    "awaiting_signature": false,
+    "awaiting_signature": true,
+    "awaiting_signature_since": "2026-12-22",
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-12-08T16:48:39-05:00",
@@ -217,6 +232,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-19T11:56:49Z",
+  "updated_at": "2026-12-23T09:06:19Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1964.xml"
 }

@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>2019</number>
-    <updateDate>2026-12-21T12:08:25Z</updateDate>
-    <updateDateIncludingText>2026-12-21T12:08:25Z</updateDateIncludingText>
+    <updateDate>2026-12-23T09:06:12Z</updateDate>
+    <updateDateIncludingText>2026-12-23T09:06:12Z</updateDateIncludingText>
     <originChamber>Senate</originChamber>
     <originChamberCode>S</originChamberCode>
     <type>S</type>
@@ -48,10 +48,44 @@
             <type>Identical bill</type>
             <identifiedBy>CRS</identifiedBy>
           </item>
+          <item>
+            <type>Related bill</type>
+            <identifiedBy>House</identifiedBy>
+          </item>
         </relationshipDetails>
       </item>
     </relatedBills>
     <actions>
+      <item>
+        <actionDate>2026-12-21</actionDate>
+        <actionTime>10:12:10</actionTime>
+        <text>Held at the desk.</text>
+        <type>Floor</type>
+        <actionCode>H15000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-21</actionDate>
+        <actionTime>10:00:26</actionTime>
+        <text>Received in the House.</text>
+        <type>Floor</type>
+        <actionCode>H14000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-21</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Message on Senate action sent to the House.</text>
+        <type>Floor</type>
+      </item>
       <item>
         <actionDate>2026-12-20</actionDate>
         <sourceSystem>
@@ -280,6 +314,12 @@
     <title>TRAPS Act</title>
     <titles>
       <item>
+        <titleType>Display Title</titleType>
+        <titleTypeCode>45</titleTypeCode>
+        <title>TRAPS Act</title>
+        <updateDate>2026-12-22T12:03:19Z</updateDate>
+      </item>
+      <item>
         <titleType>Short Title(s) as Passed Senate</titleType>
         <titleTypeCode>105</titleTypeCode>
         <title>TRAPS Act</title>
@@ -298,12 +338,6 @@
         <chamberName>Senate</chamberName>
         <billTextVersionName>Engrossed in Senate</billTextVersionName>
         <billTextVersionCode>ES</billTextVersionCode>
-      </item>
-      <item>
-        <titleType>Display Title</titleType>
-        <titleTypeCode>45</titleTypeCode>
-        <title>TRAPS Act</title>
-        <updateDate>2026-12-20T12:03:49Z</updateDate>
       </item>
       <item>
         <titleType>Short Title(s) as Introduced</titleType>
@@ -422,7 +456,7 @@
           <originChamberCode>S</originChamberCode>
           <number>2019</number>
           <title>TRAPS Act</title>
-          <updateDateIncludingText>2026-12-21</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-23</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>6</count>
@@ -554,7 +588,7 @@
           <originChamberCode>S</originChamberCode>
           <number>2019</number>
           <title>TRAPS Act</title>
-          <updateDateIncludingText>2026-12-21</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-23</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>3</count>
@@ -621,8 +655,9 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-12-20</actionDate>
-      <text>Passed Senate with an amendment by Unanimous Consent.</text>
+      <actionDate>2026-12-21</actionDate>
+      <text>Held at the desk.</text>
+      <actionTime>10:12:10</actionTime>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

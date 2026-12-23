@@ -1,4 +1,4 @@
-<bill session="119" type="s" number="4846" updated="2026-12-19T11:58:32Z">
+<bill session="119" type="s" number="4846" updated="2026-12-22T12:39:07Z">
   <state datetime="2026-12-18">PASS_OVER:SENATE</state>
   <status>
     <unknown datetime="2026-12-18"/>
@@ -40,6 +40,15 @@
     <vote how="by Unanimous Consent" type="vote" datetime="2026-12-18" where="s" result="pass" state="PASS_OVER:SENATE">
       <text>Passed Senate without amendment by Unanimous Consent.</text>
     </vote>
+    <action datetime="2026-12-21">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
+    <action datetime="2026-12-21T10:00:28-05:00">
+      <text>Received in the House.</text>
+    </action>
+    <action datetime="2026-12-21T10:12:21-05:00">
+      <text>Held at the desk.</text>
+    </action>
   </actions>
   <committees>
     <committee code="SSEG" name="Senate Energy and Natural Resources" subcommittee="" activity="Reported By, Markup By, Hearings By (Full Committee), Referred To"/>

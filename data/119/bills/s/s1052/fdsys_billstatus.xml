@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>1052</number>
-    <updateDate>2026-12-20T12:08:44Z</updateDate>
-    <updateDateIncludingText>2026-12-20T12:08:44Z</updateDateIncludingText>
+    <updateDate>2026-12-22T12:50:39Z</updateDate>
+    <updateDateIncludingText>2026-12-22T12:50:39Z</updateDateIncludingText>
     <originChamber>Senate</originChamber>
     <originChamberCode>S</originChamberCode>
     <type>S</type>
@@ -34,6 +34,36 @@
       </item>
     </committees>
     <actions>
+      <item>
+        <actionDate>2026-12-21</actionDate>
+        <actionTime>10:11:43</actionTime>
+        <text>Held at the desk.</text>
+        <type>Floor</type>
+        <actionCode>H15000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-21</actionDate>
+        <actionTime>10:00:22</actionTime>
+        <text>Received in the House.</text>
+        <type>Floor</type>
+        <actionCode>H14000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-21</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Message on Senate action sent to the House.</text>
+        <type>Floor</type>
+      </item>
       <item>
         <actionDate>2026-12-18</actionDate>
         <sourceSystem>
@@ -294,7 +324,7 @@
           <originChamberCode>S</originChamberCode>
           <number>1052</number>
           <title>A bill to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to reauthorize the National Volcano Early Warning and Monitoring System, and for other purposes.</title>
-          <updateDateIncludingText>2026-12-20</updateDateIncludingText>
+          <updateDateIncludingText>2026-12-22</updateDateIncludingText>
         </amendedBill>
         <actions>
           <count>6</count>
@@ -384,8 +414,9 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-12-18</actionDate>
-      <text>Passed Senate with an amendment by Unanimous Consent.</text>
+      <actionDate>2026-12-21</actionDate>
+      <text>Held at the desk.</text>
+      <actionTime>10:11:43</actionTime>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">
