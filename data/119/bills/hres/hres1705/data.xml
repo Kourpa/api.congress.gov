@@ -1,12 +1,14 @@
-<bill session="119" type="hr" number="1705" updated="2026-12-18T16:45:44Z">
-  <state datetime="2026-12-16">REFERRED</state>
+<bill session="119" type="hr" number="1705" updated="2026-12-22T22:05:00Z">
+  <state datetime="2026-12-21T11:00:02-05:00">PASSED:SIMPLERES</state>
   <status>
-    <introduced datetime="2026-12-16"/>
+    <unknown datetime="2026-12-21T11:00:02-05:00"/>
   </status>
   <introduced datetime="2026-12-16"/>
   <titles>
     <title type="official" as="introduced">Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian-American community.</title>
-    <title type="display">Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian-American community.</title>
+    <title type="official">Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian American community.</title>
+    <title type="official" as="amended by house">Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian American community.</title>
+    <title type="display">Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian American community.</title>
   </titles>
   <sponsor bioguide_id="K000391"/>
   <cosponsors/>
@@ -17,6 +19,23 @@
     <action datetime="2026-12-16" state="REFERRED">
       <text>Referred to the House Committee on Oversight and Government Reform.</text>
     </action>
+    <action datetime="2026-12-21T10:50:07-05:00">
+      <text>Mr. McCormick moved to suspend the rules and agree to the resolution, as amended.</text>
+    </action>
+    <action datetime="2026-12-21T10:50:34-05:00">
+      <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H8118-8119" label="consideration"/>
+    </action>
+    <action datetime="2026-12-21T10:50:36-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on H. Res. 1705.</text>
+    </action>
+    <vote how="by voice vote" type="vote" datetime="2026-12-21T11:00:02-05:00" where="h" result="pass" state="PASSED:SIMPLERES">
+      <text>On motion to suspend the rules and agree to the resolution, as amended Agreed to by voice vote.</text>
+      <reference ref="CR H8118" label="text"/>
+    </vote>
+    <action datetime="2026-12-21T11:00:28-05:00">
+      <text>The title of the measure was amended. Agreed to without objection.</text>
+    </action>
   </actions>
   <committees>
     <committee code="HSGO" name="House Oversight and Government Reform" subcommittee="" activity="Referred To"/>
@@ -26,4 +45,5 @@
     <term name="Arts, culture, religion"/>
   </subjects>
   <amendments/>
+  <summary date="2026-12-21T17:03:27Z" status="Introduced in House">This resolution (1) calls on the executive branch and state and local leaders to educate the public on the contributions of the Indian American community and highlight its stories and voices; and (2) honors the contributions of Indian American servicemembers.&#160;</summary>
 </bill>

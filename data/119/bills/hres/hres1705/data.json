@@ -17,6 +17,57 @@
       "status": "REFERRED",
       "text": "Referred to the House Committee on Oversight and Government Reform.",
       "type": "referral"
+    },
+    {
+      "acted_at": "2026-12-21T10:50:07-05:00",
+      "action_code": "H30300",
+      "references": [],
+      "text": "Mr. McCormick moved to suspend the rules and agree to the resolution, as amended.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-21T10:50:34-05:00",
+      "action_code": "H30000",
+      "references": [
+        {
+          "reference": "CR H8118-8119",
+          "type": "consideration"
+        }
+      ],
+      "text": "Considered under suspension of the rules.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-21T10:50:36-05:00",
+      "action_code": "H8D000",
+      "references": [],
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H. Res. 1705.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-21T11:00:02-05:00",
+      "action_code": "H37300",
+      "how": "by voice vote",
+      "references": [
+        {
+          "reference": "CR H8118",
+          "type": "text"
+        }
+      ],
+      "result": "pass",
+      "status": "PASSED:SIMPLERES",
+      "suspension": null,
+      "text": "On motion to suspend the rules and agree to the resolution, as amended Agreed to by voice vote.",
+      "type": "vote",
+      "vote_type": "vote",
+      "where": "h"
+    },
+    {
+      "acted_at": "2026-12-21T11:00:28-05:00",
+      "action_code": "H38800",
+      "references": [],
+      "text": "The title of the measure was amended. Agreed to without objection.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -37,14 +88,17 @@
   "cosponsors": [],
   "enacted_as": null,
   "history": {
-    "active": false,
+    "active": true,
+    "active_at": "2026-12-21T10:50:07-05:00",
     "awaiting_signature": false,
     "enacted": false,
+    "house_passage_result": "pass",
+    "house_passage_result_at": "2026-12-21T11:00:02-05:00",
     "vetoed": false
   },
   "introduced_at": "2026-12-16",
   "number": "1705",
-  "official_title": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian-American community.",
+  "official_title": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian American community.",
   "popular_title": null,
   "related_bills": [],
   "short_title": null,
@@ -56,13 +110,18 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "REFERRED",
-  "status_at": "2026-12-16",
+  "status": "PASSED:SIMPLERES",
+  "status_at": "2026-12-21T11:00:02-05:00",
   "subjects": [
     "Arts, culture, religion"
   ],
   "subjects_top_term": "Arts, culture, religion",
-  "summary": null,
+  "summary": {
+    "as": "Introduced in House",
+    "asOf": "2026-12-16",
+    "date": "2026-12-21T17:03:27Z",
+    "text": "This resolution (1) calls on the executive branch and state and local leaders to educate the public on the contributions of the Indian American community and highlight its stories and voices; and (2) honors the contributions of Indian American servicemembers.\u00a0"
+  },
   "titles": [
     {
       "as": "introduced",
@@ -75,10 +134,24 @@
       "as": null,
       "is_for_portion": false,
       "textVersionCode": null,
-      "title": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian-American community.",
+      "title": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian American community.",
+      "type": "official"
+    },
+    {
+      "as": "amended by house",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian American community.",
+      "type": "official"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian American community.",
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-18T16:45:44Z",
+  "updated_at": "2026-12-22T22:05:00Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1705.xml"
 }

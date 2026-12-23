@@ -1,7 +1,7 @@
-<bill session="119" type="s" number="4784" updated="2026-12-19T17:50:23Z">
-  <state datetime="2026-07-14">PROV_KILL:CLOTUREFAILED</state>
+<bill session="119" type="s" number="4784" updated="2026-12-21T08:50:22Z">
+  <state datetime="2026-12-20">PROV_KILL:CLOTUREFAILED</state>
   <status>
-    <unknown datetime="2026-07-14"/>
+    <unknown datetime="2026-12-20"/>
   </status>
   <introduced datetime="2026-06-15"/>
   <titles>
@@ -54,6 +54,12 @@
       <text>Motion to proceed to consideration of measure made in Senate.</text>
       <reference ref="CR S4276"/>
     </action>
+    <action datetime="2026-12-20">
+      <text>Motion by Senator Thune to reconsider the vote (Record Vote No. 195) by which cloture was not invoked on the motion to proceed to the measure agreed to in Senate by Voice Vote.</text>
+    </action>
+    <vote-aux how="roll" type="cloture" roll="340" datetime="2026-12-20" where="s" result="fail" state="PROV_KILL:CLOTUREFAILED">
+      <text>Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340.</text>
+    </vote-aux>
   </actions>
   <committees>
     <committee code="SSAS" name="Senate Armed Services" subcommittee="" activity="Reported Original Measure"/>
