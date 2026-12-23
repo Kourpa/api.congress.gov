@@ -39,6 +39,27 @@
       "type": "vote",
       "vote_type": "vote",
       "where": "s"
+    },
+    {
+      "acted_at": "2026-12-21",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-21T10:00:29-05:00",
+      "action_code": "H14000",
+      "references": [],
+      "text": "Received in the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-21T10:12:28-05:00",
+      "action_code": "H15000",
+      "references": [],
+      "text": "Held at the desk.",
+      "type": "action"
     }
   ],
   "amendments": [],
@@ -83,7 +104,14 @@
   "number": "5241",
   "official_title": "A bill to designate the facility of the United States Postal Service located at 200 1st Avenue Southeast in Austin, Minnesota, as the \"John Madden Memorial Post Office\".",
   "popular_title": null,
-  "related_bills": [],
+  "related_bills": [
+    {
+      "bill_id": "hr9025-119",
+      "identified_by": "CRS",
+      "reason": "identical",
+      "type": "bill"
+    }
+  ],
   "short_title": null,
   "sponsor": {
     "bioguide_id": "K000367",
@@ -96,7 +124,11 @@
   "status": "PASS_OVER:SENATE",
   "status_at": "2026-12-18",
   "subjects": [
-    "Government operations and politics"
+    "Congressional tributes",
+    "Government buildings, facilities, and property",
+    "Government operations and politics",
+    "Minnesota",
+    "Postal service"
   ],
   "subjects_top_term": "Government operations and politics",
   "summary": {
@@ -121,6 +153,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-19T11:56:34Z",
+  "updated_at": "2026-12-23T17:37:51Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5241.xml"
 }

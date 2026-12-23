@@ -1,4 +1,4 @@
-<bill session="119" type="s" number="1787" updated="2026-12-19T11:58:32Z">
+<bill session="119" type="s" number="1787" updated="2026-12-22T17:45:40Z">
   <state datetime="2026-12-18">PASS_OVER:SENATE</state>
   <status>
     <unknown datetime="2026-12-18"/>
@@ -34,11 +34,25 @@
     <vote how="by Unanimous Consent" type="vote" datetime="2026-12-18" where="s" result="pass" state="PASS_OVER:SENATE">
       <text>Passed Senate without amendment by Unanimous Consent.</text>
     </vote>
+    <action datetime="2026-12-21">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
+    <action datetime="2026-12-21T10:00:24-05:00">
+      <text>Received in the House.</text>
+    </action>
+    <action datetime="2026-12-21T10:11:59-05:00">
+      <text>Held at the desk.</text>
+    </action>
   </actions>
   <committees>
     <committee code="SSEG" name="Senate Energy and Natural Resources" subcommittee="" activity="Reported By, Markup By, Referred To"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="117" type="s" number="4542" relation="cross-congress related"/>
+    <bill session="118" type="s" number="636" relation="cross-congress related"/>
+    <bill session="117" type="h" number="8601" relation="cross-congress related"/>
+    <bill session="118" type="h" number="1534" relation="cross-congress related"/>
+  </relatedbills>
   <subjects>
     <term name="Public lands and natural resources"/>
     <term name="Advisory bodies"/>

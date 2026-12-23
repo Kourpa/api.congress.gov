@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="8770" updated="2026-12-22T09:05:50Z">
+<bill session="119" type="h" number="8770" updated="2026-12-23T09:06:19Z">
   <state datetime="2026-12-21T10:07:58-05:00">PASSED:BILL</state>
   <status>
     <unknown datetime="2026-12-21T10:07:58-05:00"/>
@@ -88,16 +88,21 @@
     </action>
     <action datetime="2026-12-21T10:02:08-05:00">
       <text>Mr. Strong moved that the House suspend the rules and agree to the Senate amendment.</text>
+      <reference ref="CR H8071-8072" label="consideration"/>
     </action>
     <action datetime="2026-12-21T10:02:40-05:00">
       <text>DEBATE - The House proceeded with 40 minutes of debate on the motion to suspend the rules and agree to the Senate amendment to H.R. 8770.</text>
     </action>
     <vote how="by voice vote" type="pingpong" datetime="2026-12-21T10:07:58-05:00" where="h" result="pass" state="PASSED:BILL">
       <text>On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.</text>
+      <reference ref="CR H8071" label="text"/>
     </vote>
     <action datetime="2026-12-21T10:07:59-05:00">
       <text>Motion to reconsider laid on the table Agreed to without objection.</text>
     </action>
+    <topresident datetime="2026-12-22">
+      <text>Presented to President.</text>
+    </topresident>
   </actions>
   <committees>
     <committee code="SSCM" name="Senate Commerce, Science, and Transportation" subcommittee="" activity="Discharged From, Referred To"/>

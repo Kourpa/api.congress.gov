@@ -1,4 +1,4 @@
-<bill session="119" type="s" number="5416" updated="2026-12-19T11:56:34Z">
+<bill session="119" type="s" number="5416" updated="2026-12-23T17:38:46Z">
   <state datetime="2026-12-18">PASS_OVER:SENATE</state>
   <status>
     <unknown datetime="2026-12-18"/>
@@ -25,13 +25,28 @@
     <vote how="by Unanimous Consent" type="vote" datetime="2026-12-18" where="s" result="pass" state="PASS_OVER:SENATE">
       <text>Passed Senate without amendment by Unanimous Consent.</text>
     </vote>
+    <action datetime="2026-12-21">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
+    <action datetime="2026-12-21T10:00:30-05:00">
+      <text>Received in the House.</text>
+    </action>
+    <action datetime="2026-12-21T10:12:33-05:00">
+      <text>Held at the desk.</text>
+    </action>
   </actions>
   <committees>
     <committee code="SSGA" name="Senate Homeland Security and Governmental Affairs" subcommittee="" activity="Discharged From, Referred To"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="119" type="h" number="10429" relation="identical"/>
+  </relatedbills>
   <subjects>
     <term name="Government operations and politics"/>
+    <term name="Congressional tributes"/>
+    <term name="Government buildings, facilities, and property"/>
+    <term name="Illinois"/>
+    <term name="Postal service"/>
   </subjects>
   <amendments/>
   <summary date="2026-10-03T04:21:17Z" status="Introduced in Senate">This bill designates the facility of the United States Postal Service located at 901 Lake Street in Oak Park, Illinois, as the "Detective Allan Reddins Post Office Building".</summary>

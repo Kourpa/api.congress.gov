@@ -1,4 +1,4 @@
-<bill session="119" type="s" number="5921" updated="2026-12-19T06:53:38Z">
+<bill session="119" type="s" number="5921" updated="2026-12-22T18:18:47Z">
   <state datetime="2026-12-10">REFERRED</state>
   <status>
     <introduced datetime="2026-12-10"/>
@@ -30,7 +30,13 @@
   <committees>
     <committee code="SSEV" name="Senate Environment and Public Works" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
-  <subjects/>
+  <relatedbills>
+    <bill session="119" type="h" number="11319" relation="unknown"/>
+    <bill session="118" type="h" number="10173" relation="cross-congress related"/>
+    <bill session="118" type="s" number="5363" relation="cross-congress related"/>
+  </relatedbills>
+  <subjects>
+    <term name="Environmental protection"/>
+  </subjects>
   <amendments/>
 </bill>

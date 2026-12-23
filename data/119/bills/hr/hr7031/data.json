@@ -170,6 +170,13 @@
       "references": [],
       "text": "Message on Senate action sent to the House.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-22",
+      "action_code": "E20000",
+      "references": [],
+      "text": "Presented to President.",
+      "type": "topresident"
     }
   ],
   "amendments": [],
@@ -216,7 +223,8 @@
   "history": {
     "active": true,
     "active_at": "2026-03-18",
-    "awaiting_signature": false,
+    "awaiting_signature": true,
+    "awaiting_signature_since": "2026-12-22",
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-12-09T20:09:34-05:00",
@@ -256,10 +264,10 @@
   ],
   "subjects_top_term": "Public lands and natural resources",
   "summary": {
-    "as": "Introduced in House",
-    "asOf": "2026-01-13",
-    "date": "2026-12-04T16:29:40Z",
-    "text": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\n\nMaking National Parks Safer Act\n\nThis bill directs the National Park Service (NPS) to assess the implementation status and estimated costs of Next Generation 911 (NG911) systems\u00a0at existing emergency communications centers in NPS units. NG911 systems are certain interoperable, digital, and secure Internet Protocol-based systems for receiving 9-1-1 calls."
+    "as": "Passed House",
+    "asOf": "2026-12-10",
+    "date": "2026-12-22T20:18:16Z",
+    "text": "Making National Parks Safer Act\n\nThis bill directs the National Park Service (NPS) to assess the implementation status and estimated costs of Next Generation 911 (NG911) systems\u00a0at existing emergency communications centers in NPS units. NG911 systems are certain interoperable, digital, and secure Internet Protocol-based systems for receiving 9-1-1 calls."
   },
   "titles": [
     {
@@ -312,6 +320,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-22T07:23:30Z",
+  "updated_at": "2026-12-23T09:06:10Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7031.xml"
 }
