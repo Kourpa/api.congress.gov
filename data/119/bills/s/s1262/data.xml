@@ -1,7 +1,7 @@
-<bill session="119" type="s" number="1262" updated="2026-12-22T00:50:25Z">
-  <state datetime="2026-12-11">PASS_OVER:SENATE</state>
+<bill session="119" type="s" number="1262" updated="2026-12-22T23:50:26Z">
+  <state datetime="2026-12-21T13:22:22-05:00">PASSED:BILL</state>
   <status>
-    <unknown datetime="2026-12-11"/>
+    <unknown datetime="2026-12-21T13:22:22-05:00"/>
   </status>
   <introduced datetime="2025-04-02"/>
   <titles>
@@ -33,14 +33,31 @@
       <reference ref="CR S6403-6404" label="consideration"/>
       <reference ref="CR S6403-6404" label="text"/>
     </vote>
+    <action datetime="2026-12-14">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
     <action datetime="2026-12-14T16:04:28-05:00">
       <text>Received in the House.</text>
     </action>
     <action datetime="2026-12-14T16:10:59-05:00">
       <text>Held at the desk.</text>
     </action>
-    <action datetime="2026-12-14">
-      <text>Message on Senate action sent to the House.</text>
+    <action datetime="2026-12-21T13:15:48-05:00">
+      <text>Mr. Nunn (IA) moved to suspend the rules and pass the bill.</text>
+    </action>
+    <action datetime="2026-12-21T13:15:57-05:00">
+      <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H8147-8148" label="consideration"/>
+    </action>
+    <action datetime="2026-12-21T13:15:58-05:00">
+      <text>DEBATE - The House proceeded with forty minutes of debate on S. 1262.</text>
+    </action>
+    <vote how="by voice vote" type="vote2" datetime="2026-12-21T13:22:22-05:00" where="h" result="pass" state="PASSED:BILL">
+      <text>On motion to suspend the rules and pass the bill Agreed to by voice vote.</text>
+      <reference ref="CR H8147" label="text"/>
+    </vote>
+    <action datetime="2026-12-21T13:22:24-05:00">
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
     </action>
   </actions>
   <committees>

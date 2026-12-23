@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>1262</number>
-    <updateDate>2026-12-22T00:50:25Z</updateDate>
-    <updateDateIncludingText>2026-12-22T00:50:25Z</updateDateIncludingText>
+    <updateDate>2026-12-22T23:50:26Z</updateDate>
+    <updateDateIncludingText>2026-12-22T23:50:26Z</updateDateIncludingText>
     <originChamber>Senate</originChamber>
     <originChamberCode>S</originChamberCode>
     <type>S</type>
@@ -85,12 +85,70 @@
     </relatedBills>
     <actions>
       <item>
-        <actionDate>2026-12-14</actionDate>
-        <sourceSystem>
-          <name>Senate</name>
-        </sourceSystem>
-        <text>Message on Senate action sent to the House.</text>
+        <actionDate>2026-12-21</actionDate>
+        <actionTime>13:22:24</actionTime>
+        <text>Motion to reconsider laid on the table Agreed to without objection.</text>
         <type>Floor</type>
+        <actionCode>H38310</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-21</actionDate>
+        <actionTime>13:22:22</actionTime>
+        <text>On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H8147)</text>
+        <type>Floor</type>
+        <actionCode>H37300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-21</actionDate>
+        <actionTime>13:22:22</actionTime>
+        <text>Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote.</text>
+        <type>Floor</type>
+        <actionCode>8000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-21</actionDate>
+        <actionTime>13:15:58</actionTime>
+        <text>DEBATE - The House proceeded with forty minutes of debate on S. 1262.</text>
+        <type>Floor</type>
+        <actionCode>H8D000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-21</actionDate>
+        <actionTime>13:15:57</actionTime>
+        <text>Considered under suspension of the rules. (consideration: CR H8147-8148)</text>
+        <type>Floor</type>
+        <actionCode>H30000</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-21</actionDate>
+        <actionTime>13:15:48</actionTime>
+        <text>Mr. Nunn (IA) moved to suspend the rules and pass the bill.</text>
+        <type>Floor</type>
+        <actionCode>H30300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
       </item>
       <item>
         <actionDate>2026-12-14</actionDate>
@@ -113,6 +171,14 @@
           <code>2</code>
           <name>House floor actions</name>
         </sourceSystem>
+      </item>
+      <item>
+        <actionDate>2026-12-14</actionDate>
+        <sourceSystem>
+          <name>Senate</name>
+        </sourceSystem>
+        <text>Message on Senate action sent to the House.</text>
+        <type>Floor</type>
       </item>
       <item>
         <actionDate>2026-12-11</actionDate>
@@ -319,8 +385,9 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-12-14</actionDate>
-      <text>Message on Senate action sent to the House.</text>
+      <actionDate>2026-12-21</actionDate>
+      <text>Motion to reconsider laid on the table Agreed to without objection.</text>
+      <actionTime>13:22:24</actionTime>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">
