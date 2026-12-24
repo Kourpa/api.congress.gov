@@ -327,6 +327,13 @@
       "references": [],
       "text": "Message on Senate action sent to the House.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-22",
+      "action_code": "E20000",
+      "references": [],
+      "text": "Presented to President.",
+      "type": "topresident"
     }
   ],
   "amendments": [
@@ -830,7 +837,8 @@
   "history": {
     "active": true,
     "active_at": "2025-07-16",
-    "awaiting_signature": false,
+    "awaiting_signature": true,
+    "awaiting_signature_since": "2026-12-22",
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2025-12-09T16:05:43-05:00",
@@ -913,7 +921,28 @@
       "as": null,
       "is_for_portion": false,
       "textVersionCode": null,
+      "title": "Health Care Extenders and Improvement Act",
+      "type": "short"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
       "title": "Pandemic and All-Hazards Preparedness and Response Act of 2026",
+      "type": "short"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Pandemic and All-Hazards Preparedness and Response Act of 2026",
+      "type": "short"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "World War II Women's Memorial Location Act",
       "type": "short"
     },
     {
@@ -945,6 +974,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-23T04:50:27Z",
+  "updated_at": "2026-12-24T06:50:28Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2290.xml"
 }
