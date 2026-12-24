@@ -189,7 +189,16 @@
     {
       "acted_at": "2026-12-21T13:32:32-05:00",
       "action_code": "H40140",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H8150-8152, H8154-8155",
+          "type": "consideration"
+        },
+        {
+          "reference": "CR H8150",
+          "type": "text"
+        }
+      ],
       "text": "Mr. Smith (MO) moved that the House suspend the rules and agree to the Senate amendments.",
       "type": "action"
     },
@@ -392,6 +401,6 @@
       "type": "short"
     }
   ],
-  "updated_at": "2026-12-22T09:05:33Z",
+  "updated_at": "2026-12-22T22:28:44Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6504.xml"
 }

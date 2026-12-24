@@ -1,4 +1,4 @@
-<bill session="119" type="s" number="3493" updated="2026-12-22T17:50:22Z">
+<bill session="119" type="s" number="3493" updated="2026-12-24T00:50:20Z">
   <state datetime="2026-11-12">PASS_OVER:SENATE</state>
   <status>
     <unknown datetime="2026-11-12"/>
@@ -51,7 +51,9 @@
     <committee code="SSEG" name="Senate Energy and Natural Resources" subcommittee="" activity="Reported By, Markup By, Referred To"/>
     <committee code="SSEG03" name="Senate Energy and Natural Resources" subcommittee="Public Lands, Forests, and Mining" activity="Hearings By (Subcommittee)"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="119" type="h" number="2317" relation="unknown"/>
+  </relatedbills>
   <subjects>
     <term name="Public lands and natural resources"/>
     <term name="Bank accounts, deposits, capital"/>

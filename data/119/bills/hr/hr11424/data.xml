@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="11424" updated="2026-12-22T11:56:17Z">
+<bill session="119" type="h" number="11424" updated="2026-12-23T09:06:17Z">
   <state datetime="2026-12-19">PASSED:BILL</state>
   <status>
     <unknown datetime="2026-12-19"/>
@@ -65,13 +65,34 @@
     <action datetime="2026-12-21">
       <text>Message on Senate action sent to the House.</text>
     </action>
+    <topresident datetime="2026-12-22">
+      <text>Presented to President.</text>
+    </topresident>
   </actions>
   <committees>
     <committee code="HSIF" name="House Energy and Commerce" subcommittee="" activity="Referred To"/>
     <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Referred To"/>
     <committee code="HSPW" name="House Transportation and Infrastructure" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="119" type="s" number="351" relation="unknown"/>
+    <bill session="119" type="h" number="2145" relation="unknown"/>
+    <bill session="119" type="h" number="2344" relation="unknown"/>
+    <bill session="119" type="s" number="1118" relation="unknown"/>
+    <bill session="119" type="h" number="4109" relation="unknown"/>
+    <bill session="119" type="s" number="3317" relation="unknown"/>
+    <bill session="119" type="h" number="6422" relation="unknown"/>
+    <bill session="119" type="h" number="6480" relation="unknown"/>
+    <bill session="119" type="h" number="7268" relation="unknown"/>
+    <bill session="119" type="s" number="4350" relation="unknown"/>
+    <bill session="119" type="h" number="9617" relation="unknown"/>
+    <bill session="119" type="h" number="9616" relation="unknown"/>
+    <bill session="119" type="h" number="10305" relation="unknown"/>
+    <bill session="119" type="h" number="10387" relation="unknown"/>
+    <bill session="119" type="h" number="10383" relation="unknown"/>
+    <bill session="119" type="h" number="10382" relation="unknown"/>
+    <bill session="119" type="h" number="11244" relation="unknown"/>
+  </relatedbills>
   <subjects>
     <term name="Water resources development"/>
   </subjects>

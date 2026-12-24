@@ -1,4 +1,4 @@
-<bill session="119" type="s" number="2440" updated="2026-12-22T15:50:22Z">
+<bill session="119" type="s" number="2440" updated="2026-12-24T00:50:19Z">
   <state datetime="2026-12-21T16:26:48-05:00">PROV_KILL:SUSPENSIONFAILED</state>
   <status>
     <unknown datetime="2026-12-21T16:26:48-05:00"/>
@@ -52,6 +52,8 @@
     </action>
     <action datetime="2026-12-21T12:57:22-05:00">
       <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H8144-8147" label="consideration"/>
+      <reference ref="CR H8144-8145" label="text"/>
     </action>
     <action datetime="2026-12-21T12:57:24-05:00">
       <text>DEBATE - The House proceeded with forty minutes of debate on S. 2440.</text>
@@ -61,6 +63,7 @@
     </action>
     <action datetime="2026-12-21T16:01:08-05:00">
       <text>Considered as unfinished business.</text>
+      <reference ref="CR H8153" label="consideration"/>
     </action>
     <vote how="roll" type="vote2" roll="381" datetime="2026-12-21T16:26:48-05:00" where="h" result="fail" suspension="1" state="PROV_KILL:SUSPENSIONFAILED">
       <text>On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 159 - 173 (Roll no. 381).</text>

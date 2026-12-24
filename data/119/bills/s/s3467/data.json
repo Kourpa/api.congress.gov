@@ -102,7 +102,12 @@
     {
       "acted_at": "2026-12-21T10:32:48-05:00",
       "action_code": "H30000",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H8114-8117",
+          "type": "consideration"
+        }
+      ],
       "text": "Considered under suspension of the rules.",
       "type": "action"
     },
@@ -117,7 +122,12 @@
       "acted_at": "2026-12-21T10:41:51-05:00",
       "action_code": "H37300",
       "how": "by voice vote",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H8114-8115",
+          "type": "text"
+        }
+      ],
       "result": "pass",
       "status": "PASSED:BILL",
       "suspension": null,
@@ -233,13 +243,6 @@
   },
   "titles": [
     {
-      "as": null,
-      "is_for_portion": false,
-      "textVersionCode": null,
-      "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
-      "type": "display"
-    },
-    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -261,6 +264,20 @@
       "type": "short"
     },
     {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
+      "type": "short"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
+      "type": "display"
+    },
+    {
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
@@ -268,6 +285,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-22T09:05:48Z",
+  "updated_at": "2026-12-23T09:05:38Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3467.xml"
 }

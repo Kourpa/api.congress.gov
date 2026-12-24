@@ -1,4 +1,4 @@
-<bill session="119" type="s" number="6088" updated="2026-12-22T11:58:23Z">
+<bill session="119" type="s" number="6088" updated="2026-12-23T09:06:01Z">
   <state datetime="2026-12-21T16:34:23-05:00">PASSED:BILL</state>
   <status>
     <unknown datetime="2026-12-21T16:34:23-05:00"/>
@@ -38,6 +38,7 @@
     </action>
     <action datetime="2026-12-21T11:01:25-05:00">
       <text>Considered under suspension of the rules.</text>
+      <reference ref="CR H8119-8134" label="consideration"/>
     </action>
     <action datetime="2026-12-21T11:01:27-05:00">
       <text>DEBATE - The House proceeded with forty minutes of debate on S. 6088.</text>
@@ -50,13 +51,18 @@
     </action>
     <action datetime="2026-12-21T16:27:08-05:00">
       <text>Considered as unfinished business.</text>
+      <reference ref="CR H8153-8154" label="consideration"/>
     </action>
     <vote how="roll" type="vote2" roll="382" datetime="2026-12-21T16:34:23-05:00" where="h" result="pass" suspension="1" state="PASSED:BILL">
       <text>On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 331 - 0 (Roll no. 382).</text>
+      <reference ref="CR H8119-8129" label="text"/>
     </vote>
     <action datetime="2026-12-21T16:34:25-05:00">
       <text>Motion to reconsider laid on the table Agreed to without objection.</text>
     </action>
+    <topresident datetime="2026-12-21">
+      <text>Presented to President.</text>
+    </topresident>
   </actions>
   <committees/>
   <relatedbills/>

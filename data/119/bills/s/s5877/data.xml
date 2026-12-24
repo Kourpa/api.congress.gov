@@ -1,4 +1,4 @@
-<bill session="119" type="s" number="5877" updated="2026-12-15T06:23:23Z">
+<bill session="119" type="s" number="5877" updated="2026-12-23T02:46:21Z">
   <state datetime="2026-12-09">REFERRED</state>
   <status>
     <introduced datetime="2026-12-09"/>
@@ -22,7 +22,12 @@
   <committees>
     <committee code="SSGA" name="Senate Homeland Security and Governmental Affairs" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
-  <subjects/>
+  <relatedbills>
+    <bill session="119" type="h" number="152" relation="identical"/>
+    <bill session="119" type="h" number="4669" relation="unknown"/>
+  </relatedbills>
+  <subjects>
+    <term name="Emergency management"/>
+  </subjects>
   <amendments/>
 </bill>

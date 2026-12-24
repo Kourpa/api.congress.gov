@@ -1,13 +1,13 @@
-<bill session="119" type="s" number="4274" updated="2026-04-21T14:33:51Z">
+<bill session="119" type="s" number="4274" updated="2026-12-23T03:10:32Z">
   <state datetime="2026-03-26">REFERRED</state>
   <status>
     <introduced datetime="2026-03-26"/>
   </status>
   <introduced datetime="2026-03-26"/>
   <titles>
-    <title type="display">WINGS Act</title>
     <title type="short" as="introduced">Wildfire Investment and Next Generation Stewardship Act</title>
     <title type="short" as="introduced">WINGS Act</title>
+    <title type="display">WINGS Act</title>
     <title type="official" as="introduced">A bill to authorize the Secretary of Agriculture to transfer title to certain aircraft and related parts loaned under the Federal Excess Personal Property program to authorized users after a qualifying period of use, and for other purposes.</title>
   </titles>
   <sponsor bioguide_id="S001232"/>
@@ -25,7 +25,9 @@
   <committees>
     <committee code="SSAF" name="Senate Agriculture, Nutrition, and Forestry" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="119" type="h" number="11482" relation="identical"/>
+  </relatedbills>
   <subjects>
     <term name="Agriculture and food"/>
   </subjects>

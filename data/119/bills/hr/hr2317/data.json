@@ -237,6 +237,20 @@
       "type": "vote",
       "vote_type": "pingpong",
       "where": "s"
+    },
+    {
+      "acted_at": "2026-12-21",
+      "action_code": "",
+      "references": [],
+      "text": "Message on Senate action sent to the House.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-22",
+      "action_code": "E20000",
+      "references": [],
+      "text": "Presented to President.",
+      "type": "topresident"
     }
   ],
   "amendments": [
@@ -287,7 +301,8 @@
   "history": {
     "active": true,
     "active_at": "2026-07-15",
-    "awaiting_signature": false,
+    "awaiting_signature": true,
+    "awaiting_signature_since": "2026-12-22",
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-09-14T18:04:36-04:00",
@@ -299,7 +314,26 @@
   "number": "2317",
   "official_title": "To provide for transfer of ownership of certain Federal lands in northern Nevada, to authorize the disposal of certain Federal lands in northern Nevada for economic development, to promote conservation in northern Nevada, and for other purposes.",
   "popular_title": null,
-  "related_bills": [],
+  "related_bills": [
+    {
+      "bill_id": "s1195-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s3493-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "s4200-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    }
+  ],
   "short_title": "Elko Economic Development Act",
   "sponsor": {
     "bioguide_id": "A000369",
@@ -506,6 +540,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-19T11:56:47Z",
+  "updated_at": "2026-12-23T09:06:24Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2317.xml"
 }

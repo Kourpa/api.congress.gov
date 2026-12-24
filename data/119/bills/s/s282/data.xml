@@ -1,16 +1,17 @@
-<bill session="119" type="s" number="282" updated="2026-12-23T04:08:18Z">
-  <state datetime="2026-12-21T12:28:47-05:00">PASS_BACK:HOUSE</state>
+<bill session="119" type="s" number="282" updated="2026-12-23T11:58:24Z">
+  <state datetime="2026-12-22">PASSED:BILL</state>
   <status>
-    <unknown datetime="2026-12-21T12:28:47-05:00"/>
+    <unknown datetime="2026-12-22"/>
   </status>
   <introduced datetime="2025-01-28"/>
   <titles>
+    <title type="display">Katahdin Woods and Waters National Monument Access Act</title>
     <title type="short" as="introduced">Katahdin Woods and Waters National Monument Access Act</title>
     <title type="short" as="passed senate">Katahdin Woods and Waters National Monument Access Act</title>
     <title type="short">Katahdin Woods and Waters National Monument Access Act</title>
     <title type="short">Katahdin Woods and Waters National Monument Access Act</title>
     <title type="short">Katahdin Woods and Waters National Monument Access Act</title>
-    <title type="display">Katahdin Woods and Waters National Monument Access Act</title>
+    <title type="short" as="reported to house">Katahdin Woods and Waters National Monument Access Act</title>
     <title type="official" as="introduced">A bill to provide greater regional access to the Katahdin Woods and Waters National Monument in the State of Maine, and for other purposes.</title>
   </titles>
   <sponsor bioguide_id="K000383"/>
@@ -80,6 +81,15 @@
     <action datetime="2026-12-21T12:28:48-05:00">
       <text>Motion to reconsider laid on the table Agreed to without objection.</text>
     </action>
+    <action datetime="2026-12-22">
+      <text>Message on Senate action sent to the House.</text>
+    </action>
+    <action datetime="2026-12-22">
+      <text>Message on House action received in Senate and at desk: House amendment to Senate bill.</text>
+    </action>
+    <vote how="by Unanimous Consent" type="pingpong" datetime="2026-12-22" where="s" result="pass" state="PASSED:BILL">
+      <text>Senate agreed to the House amendment to S. 282, under the order of 12/19/26, by Unanimous Consent.</text>
+    </vote>
   </actions>
   <committees>
     <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Reported By, Markup By, Referred To"/>

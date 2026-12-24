@@ -80,7 +80,12 @@
     {
       "acted_at": "2026-12-21T11:53:22-05:00",
       "action_code": "H30000",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H8135-8137",
+          "type": "consideration"
+        }
+      ],
       "text": "Considered under suspension of the rules.",
       "type": "action"
     },
@@ -95,7 +100,12 @@
       "acted_at": "2026-12-21T12:09:43-05:00",
       "action_code": "H37300",
       "how": "by voice vote",
-      "references": [],
+      "references": [
+        {
+          "reference": "CR H8135",
+          "type": "text"
+        }
+      ],
       "result": "pass",
       "status": "PASSED:BILL",
       "suspension": null,
@@ -209,6 +219,13 @@
       "is_for_portion": false,
       "textVersionCode": null,
       "title": "Finish the Arkansas Valley Conduit Act",
+      "type": "short"
+    },
+    {
+      "as": null,
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Finish the Arkansas Valley Conduit Act",
       "type": "display"
     },
     {
@@ -219,6 +236,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-22T09:05:57Z",
+  "updated_at": "2026-12-23T09:06:13Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s296.xml"
 }
