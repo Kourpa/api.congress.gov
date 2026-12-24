@@ -150,6 +150,13 @@
       "references": [],
       "text": "Message on Senate action sent to the House.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-22",
+      "action_code": "E20000",
+      "references": [],
+      "text": "Presented to President.",
+      "type": "topresident"
     }
   ],
   "amendments": [],
@@ -215,7 +222,8 @@
   "history": {
     "active": true,
     "active_at": "2026-09-01",
-    "awaiting_signature": false,
+    "awaiting_signature": true,
+    "awaiting_signature_since": "2026-12-22",
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-12-14T15:28:33-05:00",
@@ -275,10 +283,10 @@
   ],
   "subjects_top_term": "Science, technology, communications",
   "summary": {
-    "as": "Ordered to be Reported, House",
-    "asOf": "2026-09-16",
-    "date": "2026-12-10T17:47:30Z",
-    "text": "The following analysis is based on draft bill text that was made available by the House of Representatives. \n\nProper Leadership to Align Networks for Broadband Act or the PLAN for Broadband Act\n\nThis bill requires the National Telecommunications and Information Administration (NTIA) to develop and implement a national strategy to improve the coordination and management of federal broadband programs to meet the goal of providing high-speed, affordable broadband service across the United States. The strategy must also address barriers, costs, and administrative burdens for state, local, and tribal governments participating in these programs.\n\nThe NTIA must also develop and publish for public comment a plan for the implementation of the national strategy. Among other requirements, the implementation plan must (1) describe the roles and responsibilities of relevant agencies and interagency mechanisms,\u00a0and (2) provide a plan for holding agencies accountable for objectives identified in the strategy.\n\nThe NTIA must submit the strategy and implementation plan to Congress and must periodically brief Congress on implementation progress.\n\nFinally, the Government Accountability Office must submit a report to Congress that assesses the efficacy of the strategy and implementation plan and makes recommendations for improving them."
+    "as": "Passed House",
+    "asOf": "2026-12-14",
+    "date": "2026-12-23T17:29:39Z",
+    "text": "Proper Leadership to Align Networks for Broadband Act or the PLAN for Broadband Act\n\nThis bill requires the National Telecommunications and Information Administration (NTIA) to develop and implement a national strategy to improve the coordination and management of federal broadband programs to meet the goal of providing high-speed, affordable broadband service across the United States. The strategy must also address barriers, costs, and administrative burdens for state, local, and tribal governments participating in these programs.\n\nThe NTIA must also develop and publish for public comment a plan for the implementation of the national strategy. Among other requirements, the implementation plan must (1) describe the roles and responsibilities of relevant agencies and interagency mechanisms,\u00a0and (2) provide a plan for holding agencies accountable for objectives identified in the strategy.\n\nThe NTIA must submit the strategy and implementation plan to Congress and must periodically brief Congress on implementation progress.\n\nFinally, the Government Accountability Office must submit a report to Congress that assesses the efficacy of the strategy and implementation plan and makes recommendations for improving them."
   },
   "titles": [
     {
@@ -345,6 +353,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-22T07:23:32Z",
+  "updated_at": "2026-12-23T17:29:45Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2805.xml"
 }

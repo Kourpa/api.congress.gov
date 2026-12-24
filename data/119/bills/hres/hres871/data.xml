@@ -1,4 +1,4 @@
-<bill session="119" type="hr" number="871" updated="2025-11-19T16:57:33Z">
+<bill session="119" type="hr" number="871" updated="2026-12-23T19:13:12Z">
   <state datetime="2025-11-10">REFERRED</state>
   <status>
     <introduced datetime="2025-11-10"/>
@@ -41,7 +41,12 @@
     <committee code="HSRU" name="House Rules" subcommittee="" activity="Referred To"/>
     <committee code="HSGO" name="House Oversight and Government Reform" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="118" type="hr" number="855" relation="cross-congress related"/>
+    <bill session="117" type="hr" number="787" relation="cross-congress related"/>
+    <bill session="117" type="hr" number="1461" relation="cross-congress related"/>
+    <bill session="118" type="hr" number="1567" relation="cross-congress related"/>
+  </relatedbills>
   <subjects>
     <term name="Armed forces and national security"/>
   </subjects>

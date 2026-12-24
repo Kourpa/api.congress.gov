@@ -170,6 +170,13 @@
       "references": [],
       "text": "Message on Senate action sent to the House.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-22",
+      "action_code": "E20000",
+      "references": [],
+      "text": "Presented to President.",
+      "type": "topresident"
     }
   ],
   "amendments": [],
@@ -256,7 +263,8 @@
   "history": {
     "active": true,
     "active_at": "2026-03-18",
-    "awaiting_signature": false,
+    "awaiting_signature": true,
+    "awaiting_signature_since": "2026-12-22",
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-12-09T19:53:58-05:00",
@@ -296,10 +304,10 @@
   ],
   "subjects_top_term": "Public lands and natural resources",
   "summary": {
-    "as": "Introduced in House",
-    "asOf": "2025-05-08",
-    "date": "2026-12-03T23:12:23Z",
-    "text": "The following analysis is based on draft bill\u00a0text that was made available by the House of Representatives and may differ from the bill text as introduced.\n\nMammoth Cave National Park Boundary Adjustment Act of 2026\n\nThis bill authorizes the National Park Service (NPS) to expand the\u00a0boundary of Mammoth Cave National Park in Kentucky. Specifically, the bill authorizes the NPS to acquire approximately 551.14 acres of land and land interests for\u00a0the park. The NPS may only obtain such land and interests from a willing seller, donation, or exchange."
+    "as": "Passed House",
+    "asOf": "2026-12-10",
+    "date": "2026-12-23T16:16:21Z",
+    "text": "Mammoth Cave National Park Boundary Adjustment Act of 2026\n\nThis bill authorizes the National Park Service (NPS) to expand the\u00a0boundary of Mammoth Cave National Park in Kentucky. Specifically, the bill authorizes the NPS to acquire approximately 551.14 acres of land and land interests for\u00a0the park. The NPS may only obtain such land and interests from a willing seller, donation, or exchange."
   },
   "titles": [
     {
@@ -352,6 +360,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-22T07:28:32Z",
+  "updated_at": "2026-12-23T16:16:31Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3286.xml"
 }
