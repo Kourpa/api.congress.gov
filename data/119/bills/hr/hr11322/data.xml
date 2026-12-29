@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="11322" updated="2026-12-21T19:39:23Z">
+<bill session="119" type="h" number="11322" updated="2026-12-28T19:31:57Z">
   <state datetime="2026-12-10">REFERRED</state>
   <status>
     <introduced datetime="2026-12-10"/>
@@ -28,7 +28,11 @@
   <committees>
     <committee code="HSAG" name="House Agriculture" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
+  <relatedbills>
+    <bill session="119" type="h" number="11270" relation="unknown"/>
+    <bill session="118" type="s" number="2058" relation="cross-congress related"/>
+    <bill session="118" type="h" number="4236" relation="cross-congress related"/>
+  </relatedbills>
   <subjects>
     <term name="Agriculture and food"/>
   </subjects>
