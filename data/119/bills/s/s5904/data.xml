@@ -1,11 +1,12 @@
-<bill session="119" type="s" number="5904" updated="2026-12-11T11:56:30Z">
+<bill session="119" type="s" number="5904" updated="2026-12-29T21:17:13Z">
   <state datetime="2026-12-10">REFERRED</state>
   <status>
     <introduced datetime="2026-12-10"/>
   </status>
   <introduced datetime="2026-12-10"/>
   <titles>
-    <title type="display">A bill to establish a Federal Public Defender Commission, and for other purposes.</title>
+    <title type="display">Federal Public Defense Commission Act of 2026</title>
+    <title type="short" as="introduced">Federal Public Defense Commission Act of 2026</title>
     <title type="official" as="introduced">A bill to establish a Federal Public Defender Commission, and for other purposes.</title>
   </titles>
   <sponsor bioguide_id="W000800"/>
@@ -21,7 +22,13 @@
   <committees>
     <committee code="SSJU" name="Senate Judiciary" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
-  <subjects/>
+  <relatedbills>
+    <bill session="119" type="h" number="11331" relation="unknown"/>
+    <bill session="118" type="h" number="10379" relation="cross-congress related"/>
+    <bill session="118" type="s" number="5526" relation="cross-congress related"/>
+  </relatedbills>
+  <subjects>
+    <term name="Crime and law enforcement"/>
+  </subjects>
   <amendments/>
 </bill>
