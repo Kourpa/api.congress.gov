@@ -142,6 +142,21 @@
       "references": [],
       "text": "Motion to reconsider laid on the table Agreed to without objection.",
       "type": "action"
+    },
+    {
+      "acted_at": "2026-12-18",
+      "action_code": "E20000",
+      "references": [],
+      "text": "Presented to President.",
+      "type": "topresident"
+    },
+    {
+      "acted_at": "2026-12-30",
+      "action_code": "E30000",
+      "references": [],
+      "status": "ENACTED:SIGNED",
+      "text": "Signed by President.",
+      "type": "signed"
     }
   ],
   "amendments": [],
@@ -177,7 +192,8 @@
   "history": {
     "active": true,
     "active_at": "2026-06-17",
-    "awaiting_signature": false,
+    "awaiting_signature": true,
+    "awaiting_signature_since": "2026-12-30",
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-12-09T18:25:38-05:00",
@@ -206,8 +222,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "PASSED:BILL",
-  "status_at": "2026-12-09T18:25:38-05:00",
+  "status": "ENACTED:SIGNED",
+  "status_at": "2026-12-30",
   "subjects": [
     "Cancer",
     "Health",
@@ -268,6 +284,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-12T05:53:24Z",
+  "updated_at": "2026-12-30T21:27:27Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2339.xml"
 }
