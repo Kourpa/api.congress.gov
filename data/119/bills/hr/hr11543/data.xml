@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="11543" updated="2026-12-22T07:34:05Z">
+<bill session="119" type="h" number="11543" updated="2026-12-30T22:07:03Z">
   <state datetime="2026-12-17">REFERRED</state>
   <status>
     <introduced datetime="2026-12-17"/>
@@ -26,7 +26,14 @@
     <committee code="HSBU" name="House Budget" subcommittee="" activity="Referred To"/>
     <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
-  <subjects/>
+  <relatedbills>
+    <bill session="118" type="h" number="10390" relation="cross-congress related"/>
+    <bill session="118" type="s" number="1149" relation="cross-congress related"/>
+    <bill session="117" type="s" number="2372" relation="cross-congress related"/>
+    <bill session="117" type="h" number="2773" relation="cross-congress related"/>
+  </relatedbills>
+  <subjects>
+    <term name="Environmental protection"/>
+  </subjects>
   <amendments/>
 </bill>

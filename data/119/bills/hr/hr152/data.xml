@@ -1,7 +1,7 @@
-<bill session="119" type="h" number="152" updated="2026-12-23T02:46:00Z">
-  <state datetime="2026-12-11">PASSED:BILL</state>
+<bill session="119" type="h" number="152" updated="2026-12-30T23:20:36Z">
+  <state datetime="2026-12-30">ENACTED:SIGNED</state>
   <status>
-    <unknown datetime="2026-12-11"/>
+    <unknown datetime="2026-12-30"/>
   </status>
   <introduced datetime="2025-01-03"/>
   <titles>
@@ -68,6 +68,9 @@
     <topresident datetime="2026-12-18">
       <text>Presented to President.</text>
     </topresident>
+    <signed datetime="2026-12-30" state="ENACTED:SIGNED">
+      <text>Signed by President.</text>
+    </signed>
   </actions>
   <committees>
     <committee code="SSGA" name="Senate Homeland Security and Governmental Affairs" subcommittee="" activity="Discharged From, Referred To"/>
@@ -75,7 +78,7 @@
     <committee code="HSPW13" name="House Transportation and Infrastructure" subcommittee="Economic Development, Public Buildings, and Emergency Management" activity="Referral"/>
   </committees>
   <relatedbills>
-    <bill session="119" type="h" number="4669" relation="unknown"/>
+    <bill session="119" type="h" number="4669" relation="identical"/>
     <bill session="119" type="s" number="5877" relation="identical"/>
   </relatedbills>
   <subjects>
