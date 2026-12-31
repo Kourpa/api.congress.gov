@@ -16,12 +16,7 @@
       "committees": [
         "SSAS"
       ],
-      "references": [
-        {
-          "reference": "CR S6824",
-          "type": "text"
-        }
-      ],
+      "references": [],
       "status": "REFERRED",
       "text": "Referred to the Committee on Armed Services.",
       "type": "referral"
@@ -65,7 +60,14 @@
   "number": "1013",
   "official_title": "A resolution commending the unwavering service and commitment of the South Carolina Air National Guard.",
   "popular_title": null,
-  "related_bills": [],
+  "related_bills": [
+    {
+      "bill_id": "hres1709-119",
+      "identified_by": "CRS",
+      "reason": "identical",
+      "type": "bill"
+    }
+  ],
   "short_title": null,
   "sponsor": {
     "bioguide_id": "S001184",
@@ -77,8 +79,10 @@
   },
   "status": "REFERRED",
   "status_at": "2026-12-20",
-  "subjects": [],
-  "subjects_top_term": null,
+  "subjects": [
+    "Armed forces and national security"
+  ],
+  "subjects_top_term": "Armed forces and national security",
   "summary": null,
   "titles": [
     {
@@ -96,6 +100,6 @@
       "type": "display"
     }
   ],
-  "updated_at": "2026-12-28T18:14:20Z",
+  "updated_at": "2026-12-30T19:27:45Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sres/BILLSTATUS-119sres1013.xml"
 }
