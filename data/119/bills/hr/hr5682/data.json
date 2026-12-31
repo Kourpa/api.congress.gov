@@ -211,6 +211,14 @@
       "references": [],
       "text": "Presented to President.",
       "type": "topresident"
+    },
+    {
+      "acted_at": "2026-12-30",
+      "action_code": "E30000",
+      "references": [],
+      "status": "PROV_KILL:VETO",
+      "text": "Vetoed by President.",
+      "type": "vetoed"
     }
   ],
   "amendments": [],
@@ -258,14 +266,14 @@
   "history": {
     "active": true,
     "active_at": "2025-11-19",
-    "awaiting_signature": true,
-    "awaiting_signature_since": "2026-12-18",
+    "awaiting_signature": false,
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-06-02T14:39:19-04:00",
     "senate_passage_result": "pass",
     "senate_passage_result_at": "2026-12-14",
-    "vetoed": false
+    "vetoed": true,
+    "vetoed_at": "2026-12-30"
   },
   "introduced_at": "2025-10-03",
   "number": "5682",
@@ -288,8 +296,8 @@
     "title": "Rep.",
     "type": "person"
   },
-  "status": "PASSED:BILL",
-  "status_at": "2026-12-14",
+  "status": "PROV_KILL:VETO",
+  "status_at": "2026-12-30",
   "subjects": [
     "California",
     "Congressional oversight",
@@ -328,6 +336,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-19T09:06:28Z",
+  "updated_at": "2026-12-31T09:05:24Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5682.xml"
 }

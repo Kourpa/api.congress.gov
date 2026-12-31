@@ -106,6 +106,14 @@
       "references": [],
       "text": "Presented to President.",
       "type": "topresident"
+    },
+    {
+      "acted_at": "2026-12-30",
+      "action_code": "E30000",
+      "references": [],
+      "status": "ENACTED:SIGNED",
+      "text": "Signed by President.",
+      "type": "signed"
     }
   ],
   "amendments": [],
@@ -132,7 +140,7 @@
     "active": true,
     "active_at": "2026-12-16",
     "awaiting_signature": true,
-    "awaiting_signature_since": "2026-12-18",
+    "awaiting_signature_since": "2026-12-30",
     "enacted": false,
     "house_passage_result": "pass",
     "house_passage_result_at": "2026-12-16T19:33:02-05:00",
@@ -148,6 +156,48 @@
     {
       "bill_id": "hr11467-119",
       "identified_by": "CRS",
+      "reason": "identical",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr11244-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr11414-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr11512-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr11450-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr11530-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr11531-119",
+      "identified_by": "CRS",
+      "reason": "related",
+      "type": "bill"
+    },
+    {
+      "bill_id": "hr11527-119",
+      "identified_by": "CRS",
       "reason": "related",
       "type": "bill"
     }
@@ -161,8 +211,8 @@
     "title": "Sen.",
     "type": "person"
   },
-  "status": "PASSED:BILL",
-  "status_at": "2026-12-16T19:33:02-05:00",
+  "status": "ENACTED:SIGNED",
+  "status_at": "2026-12-30",
   "subjects": [
     "Foreign trade and international finance"
   ],
@@ -184,6 +234,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-22T21:50:04Z",
+  "updated_at": "2026-12-31T06:07:57Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5985.xml"
 }
