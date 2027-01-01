@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>7103</number>
-    <updateDate>2026-09-19T23:39:17Z</updateDate>
-    <updateDateIncludingText>2026-09-19T23:39:17Z</updateDateIncludingText>
+    <updateDate>2027-01-01T09:05:40Z</updateDate>
+    <updateDateIncludingText>2027-01-01T09:05:40Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -13,6 +13,22 @@
     <legislationUrl>https://www.congress.gov/bill/119th-congress/house-bill/7103</legislationUrl>
     <constitutionalAuthorityStatementText><![CDATA[<pre>[Congressional Record Volume 172, Number 11 (Thursday, January 15, 2026)][House]From the Congressional Record Online through the Government Publishing Office [<a href="https://www.gpo.gov">www.gpo.gov</a>]By Mr. HAMADEH of Arizona:H.R. 7103.Congress has the power to enact this legislation pursuantto the following:Article I, Section 8, Clause 12 of the U.S. Constitution:`To raise and support Armies, but no Appropriation of Moneyto that Use shall be for a longer Term than two Years.'Article I, Section 8, Clause 13 of the U.S. Constitution:`To provide and maintain a Navy.'Article I, Section 8, Clause 18 of the U.S. Constitution:`To make all Laws which shall be necessary and proper forcarrying into Execution the foregoing Powers, and all otherPowers vested by this Constitution in the Government of theUnited States, or in any Department or Officer thereof.'[Page H921]</pre>]]></constitutionalAuthorityStatementText>
     <committees>
+      <item>
+        <systemCode>hsas00</systemCode>
+        <name>Armed Services Committee</name>
+        <chamber>House</chamber>
+        <type>Standing</type>
+        <activities>
+          <item>
+            <name>Discharged From</name>
+            <date>2026-12-31T20:10:36Z</date>
+          </item>
+          <item>
+            <name>Referred To</name>
+            <date>2026-01-15T14:00:50Z</date>
+          </item>
+        </activities>
+      </item>
       <item>
         <systemCode>hsvr00</systemCode>
         <name>Veterans' Affairs Committee</name>
@@ -40,6 +56,10 @@
         </subcommittees>
         <activities>
           <item>
+            <name>Reported By</name>
+            <date>2026-12-31T20:10:15Z</date>
+          </item>
+          <item>
             <name>Markup By</name>
             <date>2026-05-14T21:09:28Z</date>
           </item>
@@ -49,20 +69,85 @@
           </item>
         </activities>
       </item>
-      <item>
-        <systemCode>hsas00</systemCode>
-        <name>Armed Services Committee</name>
-        <chamber>House</chamber>
-        <type>Standing</type>
-        <activities>
-          <item>
-            <name>Referred To</name>
-            <date>2026-01-15T14:00:50Z</date>
-          </item>
-        </activities>
-      </item>
     </committees>
     <actions>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Placed on the Union Calendar, Calendar No. 854.</text>
+        <type>Calendars</type>
+        <actionCode>H12410</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <calendarNumber>
+          <calendar>U00854</calendar>
+        </calendarNumber>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Committee on Armed Services discharged.</text>
+        <type>Discharge</type>
+        <actionCode>H12300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsas00</systemCode>
+            <name>Armed Services Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Committee on Armed Services discharged.</text>
+        <type>Committee</type>
+        <actionCode>5500</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsas00</systemCode>
+            <name>Armed Services Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Reported (Amended) by the Committee on Veterans' Affairs. H. Rept. 119-981, Part I.</text>
+        <type>Committee</type>
+        <actionCode>H12200</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsvr00</systemCode>
+            <name>Veterans' Affairs Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Reported (Amended) by the Committee on Veterans' Affairs. H. Rept. 119-981, Part I.</text>
+        <type>Committee</type>
+        <actionCode>5000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsvr00</systemCode>
+            <name>Veterans' Affairs Committee</name>
+          </item>
+        </committees>
+      </item>
       <item>
         <actionDate>2026-05-14</actionDate>
         <committees>
@@ -320,8 +405,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-05-14</actionDate>
-      <text>Ordered to be Reported in the Nature of a Substitute by Voice Vote.</text>
+      <actionDate>2026-12-31</actionDate>
+      <text>Placed on the Union Calendar, Calendar No. 854.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

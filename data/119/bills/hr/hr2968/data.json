@@ -48,6 +48,36 @@
       "status": "REPORTED",
       "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 15 - 11.",
       "type": "ordered-reported"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12200",
+      "committees": [
+        "HSSM"
+      ],
+      "references": [],
+      "text": "Reported (Amended) by the Committee on Small Business. H. Rept. 119-975, Part I.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12300",
+      "committees": [
+        "HSHA"
+      ],
+      "references": [],
+      "text": "Committee on House Administration discharged.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12410",
+      "calendar": "Union",
+      "number": "848",
+      "references": [],
+      "text": "Placed on the Union Calendar, Calendar No. 848.",
+      "type": "calendar",
+      "under": null
     }
   ],
   "amendments": [],
@@ -58,18 +88,20 @@
   "committees": [
     {
       "activity": [
+        "Discharged From",
+        "Referred To"
+      ],
+      "committee": "House Committee on House Administration",
+      "committee_id": "HSHA"
+    },
+    {
+      "activity": [
+        "Reported By",
         "Markup By",
         "Referred To"
       ],
       "committee": "House Small Business",
       "committee_id": "HSSM"
-    },
-    {
-      "activity": [
-        "Referred To"
-      ],
-      "committee": "House Committee on House Administration",
-      "committee_id": "HSHA"
     }
   ],
   "congress": "119",
@@ -260,6 +292,13 @@
   "summary": null,
   "titles": [
     {
+      "as": "introduced",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "Business over Ballots Act",
+      "type": "short"
+    },
+    {
       "as": null,
       "is_for_portion": false,
       "textVersionCode": null,
@@ -270,17 +309,10 @@
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
-      "title": "Business over Ballots Act",
-      "type": "short"
-    },
-    {
-      "as": "introduced",
-      "is_for_portion": false,
-      "textVersionCode": null,
       "title": "To limit the authority of the Small Business Administration to facilitate access to voter registration, and for other purposes.",
       "type": "official"
     }
   ],
-  "updated_at": "2025-10-22T08:05:35Z",
+  "updated_at": "2027-01-01T09:05:33Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2968.xml"
 }

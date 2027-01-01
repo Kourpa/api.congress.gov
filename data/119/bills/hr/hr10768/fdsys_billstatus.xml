@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>10768</number>
-    <updateDate>2026-10-10T08:05:48Z</updateDate>
-    <updateDateIncludingText>2026-10-10T11:43:27Z</updateDateIncludingText>
+    <updateDate>2027-01-01T09:05:26Z</updateDate>
+    <updateDateIncludingText>2027-01-01T09:05:26Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -23,13 +23,101 @@
             <name>Referred To</name>
             <date>2026-10-09T16:32:10Z</date>
           </item>
+          <item>
+            <name>Referred To</name>
+            <date>2026-10-09T04:00:05Z</date>
+          </item>
+        </activities>
+      </item>
+      <item>
+        <systemCode>hsed00</systemCode>
+        <name>Education and Workforce Committee</name>
+        <chamber>House</chamber>
+        <type>Standing</type>
+        <activities>
+          <item>
+            <name>Referred To</name>
+            <date>2026-10-09T04:00:20Z</date>
+          </item>
+        </activities>
+      </item>
+      <item>
+        <systemCode>hsfa00</systemCode>
+        <name>Foreign Affairs Committee</name>
+        <chamber>House</chamber>
+        <type>Standing</type>
+        <activities>
+          <item>
+            <name>Referred To</name>
+            <date>2026-10-09T04:00:15Z</date>
+          </item>
+        </activities>
+      </item>
+      <item>
+        <systemCode>hssy00</systemCode>
+        <name>Science, Space, and Technology Committee</name>
+        <chamber>House</chamber>
+        <type>Standing</type>
+        <activities>
+          <item>
+            <name>Referred To</name>
+            <date>2026-10-09T04:00:10Z</date>
+          </item>
         </activities>
       </item>
     </committees>
     <actions>
       <item>
         <actionDate>2026-10-09</actionDate>
-        <text>Referred to the House Committee on Energy and Commerce.</text>
+        <text>Referred to the Committee on Energy and Commerce, and in addition to the Committees on Science, Space, and Technology, Foreign Affairs, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text>
+        <type>IntroReferral</type>
+        <actionCode>H11100</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsed00</systemCode>
+            <name>Education and Workforce Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-10-09</actionDate>
+        <text>Referred to the Committee on Energy and Commerce, and in addition to the Committees on Science, Space, and Technology, Foreign Affairs, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text>
+        <type>IntroReferral</type>
+        <actionCode>H11100</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsfa00</systemCode>
+            <name>Foreign Affairs Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-10-09</actionDate>
+        <text>Referred to the Committee on Energy and Commerce, and in addition to the Committees on Science, Space, and Technology, Foreign Affairs, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text>
+        <type>IntroReferral</type>
+        <actionCode>H11100</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hssy00</systemCode>
+            <name>Science, Space, and Technology Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-10-09</actionDate>
+        <text>Referred to the Committee on Energy and Commerce, and in addition to the Committees on Science, Space, and Technology, Foreign Affairs, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text>
         <type>IntroReferral</type>
         <actionCode>H11100</actionCode>
         <sourceSystem>
@@ -93,7 +181,7 @@
     </titles>
     <latestAction>
       <actionDate>2026-10-09</actionDate>
-      <text>Referred to the House Committee on Energy and Commerce.</text>
+      <text>Referred to the Committee on Energy and Commerce, and in addition to the Committees on Science, Space, and Technology, Foreign Affairs, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

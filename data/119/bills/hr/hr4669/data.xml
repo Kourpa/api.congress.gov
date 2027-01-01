@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="4669" updated="2026-12-23T02:46:03Z">
+<bill session="119" type="h" number="4669" updated="2027-01-01T09:05:46Z">
   <state datetime="2025-09-03">REPORTED</state>
   <status>
     <unknown datetime="2025-09-03"/>
@@ -138,12 +138,21 @@
     <action datetime="2025-09-03" state="REPORTED">
       <text>Ordered to be Reported (Amended) by the Yeas and Nays: 57 - 3.</text>
     </action>
+    <action datetime="2026-12-31">
+      <text>Reported (Amended) by the Committee on Transportation and Infrastructure. H. Rept. 119-990, Part I.</text>
+    </action>
+    <action datetime="2026-12-31">
+      <text>Committee on Homeland Security discharged.</text>
+    </action>
+    <calendar datetime="2026-12-31" calendar="Union" number="863">
+      <text>Placed on the Union Calendar, Calendar No. 863.</text>
+    </calendar>
   </actions>
   <committees>
-    <committee code="HSPW" name="House Transportation and Infrastructure" subcommittee="" activity="Markup By, Discharged, Referred To"/>
-    <committee code="HSPW13" name="House Transportation and Infrastructure" subcommittee="Economic Development, Public Buildings, and Emergency Management" activity="Referral"/>
-    <committee code="HSHM" name="House Homeland Security" subcommittee="" activity="Referred To"/>
+    <committee code="HSHM" name="House Homeland Security" subcommittee="" activity="Discharged From, Referred To"/>
     <committee code="HSHM12" name="House Homeland Security" subcommittee="Emergency Management and Technology" activity="Referral"/>
+    <committee code="HSPW" name="House Transportation and Infrastructure" subcommittee="" activity="Reported By, Markup By, Discharged, Referred To"/>
+    <committee code="HSPW13" name="House Transportation and Infrastructure" subcommittee="Economic Development, Public Buildings, and Emergency Management" activity="Referral"/>
   </committees>
   <relatedbills>
     <bill session="119" type="h" number="3957" relation="unknown"/>

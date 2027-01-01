@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>9720</number>
-    <updateDate>2026-10-16T17:05:21Z</updateDate>
-    <updateDateIncludingText>2026-10-16T17:05:21Z</updateDateIncludingText>
+    <updateDate>2027-01-01T09:05:29Z</updateDate>
+    <updateDateIncludingText>2027-01-01T09:05:29Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -14,11 +14,31 @@
     <constitutionalAuthorityStatementText><![CDATA[<pre>[Congressional Record Volume 172, Number 116 (Thursday, July 16, 2026)][House]From the Congressional Record Online through the Government Publishing Office [<a href="https://www.gpo.gov">www.gpo.gov</a>]By Mr. COMER:H.R. 9720.Congress has the power to enact this legislation pursuantto the following:Article I, Section 8, Clause 17, provides Congress with theexclusive jurisdiction over the District of Columbia andArticle I, Section 8, Clause 1, provides Congress withjurisdiction over taxation.[Page H4623]</pre>]]></constitutionalAuthorityStatementText>
     <committees>
       <item>
+        <systemCode>hsru00</systemCode>
+        <name>Rules Committee</name>
+        <chamber>House</chamber>
+        <type>Standing</type>
+        <activities>
+          <item>
+            <name>Discharged From</name>
+            <date>2026-12-31T20:02:00Z</date>
+          </item>
+          <item>
+            <name>Referred To</name>
+            <date>2026-07-16T13:02:25Z</date>
+          </item>
+        </activities>
+      </item>
+      <item>
         <systemCode>hsgo00</systemCode>
         <name>Oversight and Government Reform Committee</name>
         <chamber>House</chamber>
         <type>Standing</type>
         <activities>
+          <item>
+            <name>Reported By</name>
+            <date>2026-12-31T20:01:00Z</date>
+          </item>
           <item>
             <name>Markup By</name>
             <date>2026-07-22T14:41:29Z</date>
@@ -29,20 +49,85 @@
           </item>
         </activities>
       </item>
-      <item>
-        <systemCode>hsru00</systemCode>
-        <name>Rules Committee</name>
-        <chamber>House</chamber>
-        <type>Standing</type>
-        <activities>
-          <item>
-            <name>Referred To</name>
-            <date>2026-07-16T13:02:25Z</date>
-          </item>
-        </activities>
-      </item>
     </committees>
     <actions>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Placed on the Union Calendar, Calendar No. 859.</text>
+        <type>Calendars</type>
+        <actionCode>H12410</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <calendarNumber>
+          <calendar>U00859</calendar>
+        </calendarNumber>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Committee on Rules discharged.</text>
+        <type>Discharge</type>
+        <actionCode>H12300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsru00</systemCode>
+            <name>Rules Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Committee on Rules discharged.</text>
+        <type>Committee</type>
+        <actionCode>5500</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsru00</systemCode>
+            <name>Rules Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Reported (Amended) by the Committee on Oversight and Government Reform. H. Rept. 119-986, Part I.</text>
+        <type>Committee</type>
+        <actionCode>H12200</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsgo00</systemCode>
+            <name>Oversight and Government Reform Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Reported (Amended) by the Committee on Oversight and Government Reform. H. Rept. 119-986, Part I.</text>
+        <type>Committee</type>
+        <actionCode>5000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsgo00</systemCode>
+            <name>Oversight and Government Reform Committee</name>
+          </item>
+        </committees>
+      </item>
       <item>
         <actionDate>2026-07-22</actionDate>
         <committees>
@@ -452,8 +537,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-07-22</actionDate>
-      <text>Ordered to be Reported (Amended) by the Yeas and Nays: 23 - 18.</text>
+      <actionDate>2026-12-31</actionDate>
+      <text>Placed on the Union Calendar, Calendar No. 859.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

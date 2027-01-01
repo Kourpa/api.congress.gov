@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="8210" updated="2026-11-28T22:41:38Z">
+<bill session="119" type="h" number="8210" updated="2027-01-01T09:05:27Z">
   <state datetime="2026-04-21">REPORTED</state>
   <status>
     <unknown datetime="2026-04-21"/>
@@ -29,10 +29,19 @@
     <action datetime="2026-04-21" state="REPORTED">
       <text>Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 14.</text>
     </action>
+    <action datetime="2026-12-31">
+      <text>Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-985, Part I.</text>
+    </action>
+    <action datetime="2026-12-31">
+      <text>Committee on Ways and Means discharged.</text>
+    </action>
+    <calendar datetime="2026-12-31" calendar="Union" number="858">
+      <text>Placed on the Union Calendar, Calendar No. 858.</text>
+    </calendar>
   </actions>
   <committees>
-    <committee code="HSED" name="House Education and Workforce" subcommittee="" activity="Markup By, Referred To"/>
-    <committee code="HSWM" name="House Ways and Means" subcommittee="" activity="Referred To"/>
+    <committee code="HSWM" name="House Ways and Means" subcommittee="" activity="Discharged From, Referred To"/>
+    <committee code="HSED" name="House Education and Workforce" subcommittee="" activity="Reported By, Markup By, Referred To"/>
   </committees>
   <relatedbills>
     <bill session="119" type="h" number="8102" relation="unknown"/>

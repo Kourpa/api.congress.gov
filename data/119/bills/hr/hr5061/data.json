@@ -88,6 +88,46 @@
       "status": "REPORTED",
       "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 60 - 0.",
       "type": "ordered-reported"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12200",
+      "committees": [
+        "HSPW"
+      ],
+      "references": [],
+      "text": "Reported (Amended) by the Committee on Transportation and Infrastructure. H. Rept. 119-987, Part I.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12300",
+      "committees": [
+        "HSHM"
+      ],
+      "references": [],
+      "text": "Committee on Homeland Security discharged.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12300",
+      "committees": [
+        "HSJU"
+      ],
+      "references": [],
+      "text": "Committee on the Judiciary discharged.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12410",
+      "calendar": "Union",
+      "number": "860",
+      "references": [],
+      "text": "Placed on the Union Calendar, Calendar No. 860.",
+      "type": "calendar",
+      "under": null
     }
   ],
   "amendments": [],
@@ -98,24 +138,15 @@
   "committees": [
     {
       "activity": [
-        "Markup By",
-        "discharged",
+        "Discharged From",
         "Referred To"
       ],
-      "committee": "House Transportation and Infrastructure",
-      "committee_id": "HSPW"
+      "committee": "House Judiciary",
+      "committee_id": "HSJU"
     },
     {
       "activity": [
-        "referral"
-      ],
-      "committee": "House Transportation and Infrastructure",
-      "committee_id": "HSPW",
-      "subcommittee": "Subcommittee on Aviation",
-      "subcommittee_id": "05"
-    },
-    {
-      "activity": [
+        "Discharged From",
         "Referred To"
       ],
       "committee": "House Homeland Security",
@@ -132,10 +163,22 @@
     },
     {
       "activity": [
+        "Reported By",
+        "Markup By",
+        "discharged",
         "Referred To"
       ],
-      "committee": "House Judiciary",
-      "committee_id": "HSJU"
+      "committee": "House Transportation and Infrastructure",
+      "committee_id": "HSPW"
+    },
+    {
+      "activity": [
+        "referral"
+      ],
+      "committee": "House Transportation and Infrastructure",
+      "committee_id": "HSPW",
+      "subcommittee": "Subcommittee on Aviation",
+      "subcommittee_id": "05"
     }
   ],
   "congress": "119",
@@ -279,6 +322,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-09-19T23:39:35Z",
+  "updated_at": "2027-01-01T09:05:38Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5061.xml"
 }

@@ -118,6 +118,66 @@
       "status": "REPORTED",
       "text": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.",
       "type": "ordered-reported"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12200",
+      "committees": [
+        "HSII"
+      ],
+      "references": [],
+      "text": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-999, Part I.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12300",
+      "committees": [
+        "HSFA"
+      ],
+      "references": [],
+      "text": "Committee on Foreign Affairs discharged.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12300",
+      "committees": [
+        "HSPW"
+      ],
+      "references": [],
+      "text": "Committee on Transportation discharged.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12300",
+      "committees": [
+        "HSJU"
+      ],
+      "references": [],
+      "text": "Committee on the Judiciary discharged.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12300",
+      "committees": [
+        "HSWM"
+      ],
+      "references": [],
+      "text": "Committee on Ways and Means discharged.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12410",
+      "calendar": "Union",
+      "number": "872",
+      "references": [],
+      "text": "Placed on the Union Calendar, Calendar No. 872.",
+      "type": "calendar",
+      "under": null
     }
   ],
   "amendments": [],
@@ -128,25 +188,23 @@
   "committees": [
     {
       "activity": [
-        "Markup By",
+        "Discharged From",
         "Referred To"
       ],
-      "committee": "House Natural Resources",
-      "committee_id": "HSII"
+      "committee": "House Ways and Means",
+      "committee_id": "HSWM"
     },
     {
       "activity": [
-        "discharged",
-        "Hearings By (subcommittee)",
-        "referral"
+        "Discharged From",
+        "Referred To"
       ],
-      "committee": "House Natural Resources",
-      "committee_id": "HSII",
-      "subcommittee": "Subcommittee on Water, Wildlife and Fisheries",
-      "subcommittee_id": "13"
+      "committee": "House Judiciary",
+      "committee_id": "HSJU"
     },
     {
       "activity": [
+        "Discharged From",
         "Referred To"
       ],
       "committee": "House Transportation and Infrastructure",
@@ -163,24 +221,31 @@
     },
     {
       "activity": [
-        "Referred To"
-      ],
-      "committee": "House Ways and Means",
-      "committee_id": "HSWM"
-    },
-    {
-      "activity": [
-        "Referred To"
-      ],
-      "committee": "House Judiciary",
-      "committee_id": "HSJU"
-    },
-    {
-      "activity": [
+        "Discharged From",
         "Referred To"
       ],
       "committee": "House Foreign Affairs",
       "committee_id": "HSFA"
+    },
+    {
+      "activity": [
+        "Reported By",
+        "Markup By",
+        "Referred To"
+      ],
+      "committee": "House Natural Resources",
+      "committee_id": "HSII"
+    },
+    {
+      "activity": [
+        "discharged",
+        "Hearings By (subcommittee)",
+        "referral"
+      ],
+      "committee": "House Natural Resources",
+      "committee_id": "HSII",
+      "subcommittee": "Subcommittee on Water, Wildlife and Fisheries",
+      "subcommittee_id": "13"
     }
   ],
   "congress": "119",
@@ -328,6 +393,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-10-16T13:35:22Z",
+  "updated_at": "2027-01-01T09:05:48Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3756.xml"
 }

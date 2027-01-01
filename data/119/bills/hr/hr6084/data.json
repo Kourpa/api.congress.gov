@@ -48,6 +48,36 @@
       "status": "REPORTED",
       "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 13.",
       "type": "ordered-reported"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12200",
+      "committees": [
+        "HSED"
+      ],
+      "references": [],
+      "text": "Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-980, Part I.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12300",
+      "committees": [
+        "HSJU"
+      ],
+      "references": [],
+      "text": "Committee on the Judiciary discharged.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12410",
+      "calendar": "Union",
+      "number": "853",
+      "references": [],
+      "text": "Placed on the Union Calendar, Calendar No. 853.",
+      "type": "calendar",
+      "under": null
     }
   ],
   "amendments": [],
@@ -58,18 +88,20 @@
   "committees": [
     {
       "activity": [
+        "Discharged From",
+        "Referred To"
+      ],
+      "committee": "House Judiciary",
+      "committee_id": "HSJU"
+    },
+    {
+      "activity": [
+        "Reported By",
         "Markup By",
         "Referred To"
       ],
       "committee": "House Education and Workforce",
       "committee_id": "HSED"
-    },
-    {
-      "activity": [
-        "Referred To"
-      ],
-      "committee": "House Judiciary",
-      "committee_id": "HSJU"
     }
   ],
   "congress": "119",
@@ -120,6 +152,13 @@
   "summary": null,
   "titles": [
     {
+      "as": "introduced",
+      "is_for_portion": false,
+      "textVersionCode": null,
+      "title": "ERISA Litigation Reform Act",
+      "type": "short"
+    },
+    {
       "as": null,
       "is_for_portion": false,
       "textVersionCode": null,
@@ -130,17 +169,10 @@
       "as": "introduced",
       "is_for_portion": false,
       "textVersionCode": null,
-      "title": "ERISA Litigation Reform Act",
-      "type": "short"
-    },
-    {
-      "as": "introduced",
-      "is_for_portion": false,
-      "textVersionCode": null,
       "title": "To amend the Employee Retirement Income Security Act of 1974 to strengthen the pleading standards for certain claims, and for other purposes.",
       "type": "official"
     }
   ],
-  "updated_at": "2026-03-30T18:22:00Z",
+  "updated_at": "2027-01-01T09:05:37Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6084.xml"
 }

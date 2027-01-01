@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>6300</number>
-    <updateDate>2026-09-19T23:38:30Z</updateDate>
-    <updateDateIncludingText>2026-09-19T23:38:30Z</updateDateIncludingText>
+    <updateDate>2027-01-01T09:05:29Z</updateDate>
+    <updateDateIncludingText>2027-01-01T09:05:29Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -13,6 +13,34 @@
     <legislationUrl>https://www.congress.gov/bill/119th-congress/house-bill/6300</legislationUrl>
     <constitutionalAuthorityStatementText><![CDATA[<pre>[Congressional Record Volume 171, Number 198 (Tuesday, November 25, 2025)][House]From the Congressional Record Online through the Government Publishing Office [<a href="https://www.gpo.gov">www.gpo.gov</a>]By Ms. HAGEMAN:H.R. 6300.Congress has the power to enact this legislation pursuantto the following:Article IV, Section 3, Clause 2[Page H4902]</pre>]]></constitutionalAuthorityStatementText>
     <committees>
+      <item>
+        <systemCode>hsag00</systemCode>
+        <name>Agriculture Committee</name>
+        <chamber>House</chamber>
+        <type>Standing</type>
+        <subcommittees>
+          <item>
+            <systemCode>hsag15</systemCode>
+            <name>Forestry and Horticulture Subcommittee</name>
+            <activities>
+              <item>
+                <name>Referred to</name>
+                <date>2026-01-13T20:01:17Z</date>
+              </item>
+            </activities>
+          </item>
+        </subcommittees>
+        <activities>
+          <item>
+            <name>Discharged From</name>
+            <date>2026-12-31T20:31:39Z</date>
+          </item>
+          <item>
+            <name>Referred To</name>
+            <date>2025-11-25T16:02:45Z</date>
+          </item>
+        </activities>
+      </item>
       <item>
         <systemCode>hsii00</systemCode>
         <name>Natural Resources Committee</name>
@@ -36,6 +64,10 @@
         </subcommittees>
         <activities>
           <item>
+            <name>Reported By</name>
+            <date>2026-12-31T20:31:23Z</date>
+          </item>
+          <item>
             <name>Markup By</name>
             <date>2026-02-11T18:45:00Z</date>
           </item>
@@ -46,30 +78,6 @@
           <item>
             <name>Referred To</name>
             <date>2025-11-25T16:02:40Z</date>
-          </item>
-        </activities>
-      </item>
-      <item>
-        <systemCode>hsag00</systemCode>
-        <name>Agriculture Committee</name>
-        <chamber>House</chamber>
-        <type>Standing</type>
-        <subcommittees>
-          <item>
-            <systemCode>hsag15</systemCode>
-            <name>Forestry and Horticulture Subcommittee</name>
-            <activities>
-              <item>
-                <name>Referred to</name>
-                <date>2026-01-13T20:01:17Z</date>
-              </item>
-            </activities>
-          </item>
-        </subcommittees>
-        <activities>
-          <item>
-            <name>Referred To</name>
-            <date>2025-11-25T16:02:45Z</date>
           </item>
         </activities>
       </item>
@@ -109,6 +117,83 @@
       </item>
     </relatedBills>
     <actions>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Placed on the Union Calendar, Calendar No. 877.</text>
+        <type>Calendars</type>
+        <actionCode>H12410</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <calendarNumber>
+          <calendar>U00877</calendar>
+        </calendarNumber>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Committee on Agriculture discharged.</text>
+        <type>Discharge</type>
+        <actionCode>H12300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsag00</systemCode>
+            <name>Agriculture Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Committee on Agriculture discharged.</text>
+        <type>Committee</type>
+        <actionCode>5500</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsag00</systemCode>
+            <name>Agriculture Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-1004, Part I.</text>
+        <type>Committee</type>
+        <actionCode>H12200</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsii00</systemCode>
+            <name>Natural Resources Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-1004, Part I.</text>
+        <type>Committee</type>
+        <actionCode>5000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsii00</systemCode>
+            <name>Natural Resources Committee</name>
+          </item>
+        </committees>
+      </item>
       <item>
         <actionDate>2026-02-11</actionDate>
         <committees>
@@ -332,8 +417,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-02-11</actionDate>
-      <text>Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 25 - 14.</text>
+      <actionDate>2026-12-31</actionDate>
+      <text>Placed on the Union Calendar, Calendar No. 877.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

@@ -68,6 +68,56 @@
       "status": "REPORTED",
       "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 28 - 21.",
       "type": "ordered-reported"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12200",
+      "committees": [
+        "HSBA"
+      ],
+      "references": [],
+      "text": "Reported (Amended) by the Committee on Financial Services. H. Rept. 119-993, Part I.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12300",
+      "committees": [
+        "HSJU"
+      ],
+      "references": [],
+      "text": "Committee on the Judiciary discharged.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12300",
+      "committees": [
+        "HSSM"
+      ],
+      "references": [],
+      "text": "Committee on Small Business discharged.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12300",
+      "committees": [
+        "HSGO"
+      ],
+      "references": [],
+      "text": "Committee on Oversight and Gov Reform discharged.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12410",
+      "calendar": "Union",
+      "number": "866",
+      "references": [],
+      "text": "Placed on the Union Calendar, Calendar No. 866.",
+      "type": "calendar",
+      "under": null
     }
   ],
   "amendments": [],
@@ -78,14 +128,7 @@
   "committees": [
     {
       "activity": [
-        "Markup By",
-        "Referred To"
-      ],
-      "committee": "House Financial Services",
-      "committee_id": "HSBA"
-    },
-    {
-      "activity": [
+        "Discharged From",
         "Referred To"
       ],
       "committee": "House Oversight and Government Reform",
@@ -93,6 +136,7 @@
     },
     {
       "activity": [
+        "Discharged From",
         "Referred To"
       ],
       "committee": "House Small Business",
@@ -100,10 +144,20 @@
     },
     {
       "activity": [
+        "Discharged From",
         "Referred To"
       ],
       "committee": "House Judiciary",
       "committee_id": "HSJU"
+    },
+    {
+      "activity": [
+        "Reported By",
+        "Markup By",
+        "Referred To"
+      ],
+      "committee": "House Financial Services",
+      "committee_id": "HSBA"
     }
   ],
   "congress": "119",
@@ -511,6 +565,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-09-22T15:45:53Z",
+  "updated_at": "2027-01-01T09:05:34Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10184.xml"
 }

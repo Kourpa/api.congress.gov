@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>9644</number>
-    <updateDate>2026-09-02T22:43:49Z</updateDate>
-    <updateDateIncludingText>2026-09-02T22:43:49Z</updateDateIncludingText>
+    <updateDate>2027-01-01T09:05:30Z</updateDate>
+    <updateDateIncludingText>2027-01-01T09:05:30Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -14,11 +14,31 @@
     <constitutionalAuthorityStatementText><![CDATA[<pre>[Congressional Record Volume 172, Number 113 (Monday, July 13, 2026)][House]From the Congressional Record Online through the Government Publishing Office [<a href="https://www.gpo.gov">www.gpo.gov</a>]By Mr. MORAN:H.R. 9644.Congress has the power to enact this legislation pursuantto the following:Article I, Section 8[Page H4408]</pre>]]></constitutionalAuthorityStatementText>
     <committees>
       <item>
+        <systemCode>hsif00</systemCode>
+        <name>Energy and Commerce Committee</name>
+        <chamber>House</chamber>
+        <type>Standing</type>
+        <activities>
+          <item>
+            <name>Discharged From</name>
+            <date>2026-12-31T21:26:07Z</date>
+          </item>
+          <item>
+            <name>Referred To</name>
+            <date>2026-07-13T16:02:10Z</date>
+          </item>
+        </activities>
+      </item>
+      <item>
         <systemCode>hswm00</systemCode>
         <name>Ways and Means Committee</name>
         <chamber>House</chamber>
         <type>Standing</type>
         <activities>
+          <item>
+            <name>Reported By</name>
+            <date>2026-12-31T21:25:52Z</date>
+          </item>
           <item>
             <name>Markup By</name>
             <date>2026-07-15T15:10:00Z</date>
@@ -29,20 +49,85 @@
           </item>
         </activities>
       </item>
-      <item>
-        <systemCode>hsif00</systemCode>
-        <name>Energy and Commerce Committee</name>
-        <chamber>House</chamber>
-        <type>Standing</type>
-        <activities>
-          <item>
-            <name>Referred To</name>
-            <date>2026-07-13T16:02:10Z</date>
-          </item>
-        </activities>
-      </item>
     </committees>
     <actions>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Placed on the Union Calendar, Calendar No. 885.</text>
+        <type>Calendars</type>
+        <actionCode>H12410</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <calendarNumber>
+          <calendar>U00885</calendar>
+        </calendarNumber>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Committee on Energy and Commerce discharged.</text>
+        <type>Discharge</type>
+        <actionCode>H12300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsif00</systemCode>
+            <name>Energy and Commerce Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Committee on Energy and Commerce discharged.</text>
+        <type>Committee</type>
+        <actionCode>5500</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsif00</systemCode>
+            <name>Energy and Commerce Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1015, Part I.</text>
+        <type>Committee</type>
+        <actionCode>H12200</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hswm00</systemCode>
+            <name>Ways and Means Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1015, Part I.</text>
+        <type>Committee</type>
+        <actionCode>5000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hswm00</systemCode>
+            <name>Ways and Means Committee</name>
+          </item>
+        </committees>
+      </item>
       <item>
         <actionDate>2026-07-15</actionDate>
         <committees>
@@ -203,8 +288,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-07-15</actionDate>
-      <text>Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 0.</text>
+      <actionDate>2026-12-31</actionDate>
+      <text>Placed on the Union Calendar, Calendar No. 885.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

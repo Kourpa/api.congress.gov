@@ -1,12 +1,12 @@
-<bill session="119" type="h" number="6084" updated="2026-03-30T18:22:00Z">
+<bill session="119" type="h" number="6084" updated="2027-01-01T09:05:37Z">
   <state datetime="2026-03-17">REPORTED</state>
   <status>
     <unknown datetime="2026-03-17"/>
   </status>
   <introduced datetime="2025-11-18"/>
   <titles>
-    <title type="display">ERISA Litigation Reform Act</title>
     <title type="short" as="introduced">ERISA Litigation Reform Act</title>
+    <title type="display">ERISA Litigation Reform Act</title>
     <title type="official" as="introduced">To amend the Employee Retirement Income Security Act of 1974 to strengthen the pleading standards for certain claims, and for other purposes.</title>
   </titles>
   <sponsor bioguide_id="F000484"/>
@@ -29,10 +29,19 @@
     <action datetime="2026-03-17" state="REPORTED">
       <text>Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 13.</text>
     </action>
+    <action datetime="2026-12-31">
+      <text>Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-980, Part I.</text>
+    </action>
+    <action datetime="2026-12-31">
+      <text>Committee on the Judiciary discharged.</text>
+    </action>
+    <calendar datetime="2026-12-31" calendar="Union" number="853">
+      <text>Placed on the Union Calendar, Calendar No. 853.</text>
+    </calendar>
   </actions>
   <committees>
-    <committee code="HSED" name="House Education and Workforce" subcommittee="" activity="Markup By, Referred To"/>
-    <committee code="HSJU" name="House Judiciary" subcommittee="" activity="Referred To"/>
+    <committee code="HSJU" name="House Judiciary" subcommittee="" activity="Discharged From, Referred To"/>
+    <committee code="HSED" name="House Education and Workforce" subcommittee="" activity="Reported By, Markup By, Referred To"/>
   </committees>
   <relatedbills/>
   <subjects>

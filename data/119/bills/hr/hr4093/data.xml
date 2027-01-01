@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="4093" updated="2026-10-23T21:05:09Z">
+<bill session="119" type="h" number="4093" updated="2027-01-01T09:05:25Z">
   <state datetime="2026-09-16">REPORTED</state>
   <status>
     <unknown datetime="2026-09-16"/>
@@ -53,10 +53,19 @@
     <action datetime="2026-09-16" state="REPORTED">
       <text>Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 25 - 15.</text>
     </action>
+    <action datetime="2026-12-31">
+      <text>Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1020, Part I.</text>
+    </action>
+    <action datetime="2026-12-31">
+      <text>Committee on Energy and Commerce discharged.</text>
+    </action>
+    <calendar datetime="2026-12-31" calendar="Union" number="889">
+      <text>Placed on the Union Calendar, Calendar No. 889.</text>
+    </calendar>
   </actions>
   <committees>
-    <committee code="HSWM" name="House Ways and Means" subcommittee="" activity="Markup By, Referred To"/>
-    <committee code="HSIF" name="House Energy and Commerce" subcommittee="" activity="Referred To"/>
+    <committee code="HSIF" name="House Energy and Commerce" subcommittee="" activity="Discharged From, Referred To"/>
+    <committee code="HSWM" name="House Ways and Means" subcommittee="" activity="Reported By, Markup By, Referred To"/>
   </committees>
   <relatedbills>
     <bill session="119" type="s" number="3848" relation="unknown"/>

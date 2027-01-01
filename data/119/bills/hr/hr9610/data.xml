@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="9610" updated="2026-12-23T02:41:18Z">
+<bill session="119" type="h" number="9610" updated="2027-01-01T09:05:43Z">
   <state datetime="2026-07-15">REPORTED</state>
   <status>
     <unknown datetime="2026-07-15"/>
@@ -35,12 +35,27 @@
     <action datetime="2026-07-15" state="REPORTED">
       <text>Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.</text>
     </action>
+    <action datetime="2026-12-31">
+      <text>Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-983, Part I.</text>
+    </action>
+    <action datetime="2026-12-31">
+      <text>Committee on Oversight and Gov Reform discharged.</text>
+    </action>
+    <action datetime="2026-12-31">
+      <text>Committee on Financial Services discharged.</text>
+    </action>
+    <action datetime="2026-12-31">
+      <text>Committee on Natural Resources discharged.</text>
+    </action>
+    <calendar datetime="2026-12-31" calendar="Union" number="856">
+      <text>Placed on the Union Calendar, Calendar No. 856.</text>
+    </calendar>
   </actions>
   <committees>
-    <committee code="HSED" name="House Education and Workforce" subcommittee="" activity="Markup By, Referred To"/>
-    <committee code="HSGO" name="House Oversight and Government Reform" subcommittee="" activity="Referred To"/>
-    <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Referred To"/>
-    <committee code="HSBA" name="House Financial Services" subcommittee="" activity="Referred To"/>
+    <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Discharged From, Referred To"/>
+    <committee code="HSBA" name="House Financial Services" subcommittee="" activity="Discharged From, Referred To"/>
+    <committee code="HSGO" name="House Oversight and Government Reform" subcommittee="" activity="Discharged From, Referred To"/>
+    <committee code="HSED" name="House Education and Workforce" subcommittee="" activity="Reported By, Markup By, Referred To"/>
   </committees>
   <relatedbills>
     <bill session="119" type="s" number="5742" relation="unknown"/>

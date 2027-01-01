@@ -68,6 +68,56 @@
       "status": "REPORTED",
       "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
       "type": "ordered-reported"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12200",
+      "committees": [
+        "HSED"
+      ],
+      "references": [],
+      "text": "Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-983, Part I.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12300",
+      "committees": [
+        "HSGO"
+      ],
+      "references": [],
+      "text": "Committee on Oversight and Gov Reform discharged.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12300",
+      "committees": [
+        "HSBA"
+      ],
+      "references": [],
+      "text": "Committee on Financial Services discharged.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12300",
+      "committees": [
+        "HSII"
+      ],
+      "references": [],
+      "text": "Committee on Natural Resources discharged.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12410",
+      "calendar": "Union",
+      "number": "856",
+      "references": [],
+      "text": "Placed on the Union Calendar, Calendar No. 856.",
+      "type": "calendar",
+      "under": null
     }
   ],
   "amendments": [],
@@ -78,21 +128,7 @@
   "committees": [
     {
       "activity": [
-        "Markup By",
-        "Referred To"
-      ],
-      "committee": "House Education and Workforce",
-      "committee_id": "HSED"
-    },
-    {
-      "activity": [
-        "Referred To"
-      ],
-      "committee": "House Oversight and Government Reform",
-      "committee_id": "HSGO"
-    },
-    {
-      "activity": [
+        "Discharged From",
         "Referred To"
       ],
       "committee": "House Natural Resources",
@@ -100,10 +136,28 @@
     },
     {
       "activity": [
+        "Discharged From",
         "Referred To"
       ],
       "committee": "House Financial Services",
       "committee_id": "HSBA"
+    },
+    {
+      "activity": [
+        "Discharged From",
+        "Referred To"
+      ],
+      "committee": "House Oversight and Government Reform",
+      "committee_id": "HSGO"
+    },
+    {
+      "activity": [
+        "Reported By",
+        "Markup By",
+        "Referred To"
+      ],
+      "committee": "House Education and Workforce",
+      "committee_id": "HSED"
     }
   ],
   "congress": "119",
@@ -191,6 +245,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-12-23T02:41:18Z",
+  "updated_at": "2027-01-01T09:05:43Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9610.xml"
 }

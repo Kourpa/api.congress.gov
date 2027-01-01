@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>4427</number>
-    <updateDate>2026-07-18T00:01:06Z</updateDate>
-    <updateDateIncludingText>2026-07-18T00:01:06Z</updateDateIncludingText>
+    <updateDate>2027-01-01T09:05:24Z</updateDate>
+    <updateDateIncludingText>2027-01-01T09:05:24Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -14,27 +14,15 @@
     <constitutionalAuthorityStatementText><![CDATA[<pre>[Congressional Record Volume 171, Number 122 (Wednesday, July 16, 2025)][House]From the Congressional Record Online through the Government Publishing Office [<a href="https://www.gpo.gov">www.gpo.gov</a>]By Mr. LAWLER:H.R. 4427.Congress has the power to enact this legislation pursuantto the following:Article I section 8 clause 18 of the U.S. constitution[Page H3368]</pre>]]></constitutionalAuthorityStatementText>
     <committees>
       <item>
-        <systemCode>hsba00</systemCode>
-        <name>Financial Services Committee</name>
-        <chamber>House</chamber>
-        <type>Standing</type>
-        <activities>
-          <item>
-            <name>Markup By</name>
-            <date>2025-07-22T15:50:00Z</date>
-          </item>
-          <item>
-            <name>Referred To</name>
-            <date>2025-07-16T14:04:50Z</date>
-          </item>
-        </activities>
-      </item>
-      <item>
         <systemCode>hsju00</systemCode>
         <name>Judiciary Committee</name>
         <chamber>House</chamber>
         <type>Standing</type>
         <activities>
+          <item>
+            <name>Discharged From</name>
+            <date>2026-12-31T20:05:18Z</date>
+          </item>
           <item>
             <name>Referred To</name>
             <date>2025-07-16T14:05:05Z</date>
@@ -48,13 +36,146 @@
         <type>Standing</type>
         <activities>
           <item>
+            <name>Discharged From</name>
+            <date>2026-12-31T20:05:15Z</date>
+          </item>
+          <item>
             <name>Referred To</name>
             <date>2025-07-16T14:05:00Z</date>
           </item>
         </activities>
       </item>
+      <item>
+        <systemCode>hsba00</systemCode>
+        <name>Financial Services Committee</name>
+        <chamber>House</chamber>
+        <type>Standing</type>
+        <activities>
+          <item>
+            <name>Reported By</name>
+            <date>2026-12-31T20:04:01Z</date>
+          </item>
+          <item>
+            <name>Markup By</name>
+            <date>2025-07-22T15:50:00Z</date>
+          </item>
+          <item>
+            <name>Referred To</name>
+            <date>2025-07-16T14:04:50Z</date>
+          </item>
+        </activities>
+      </item>
     </committees>
     <actions>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Placed on the Union Calendar, Calendar No. 850.</text>
+        <type>Calendars</type>
+        <actionCode>H12410</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <calendarNumber>
+          <calendar>U00850</calendar>
+        </calendarNumber>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Committee on the Judiciary discharged.</text>
+        <type>Discharge</type>
+        <actionCode>H12300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsju00</systemCode>
+            <name>Judiciary Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Committee on the Judiciary discharged.</text>
+        <type>Committee</type>
+        <actionCode>5500</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsju00</systemCode>
+            <name>Judiciary Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Committee on Foreign Affairs discharged.</text>
+        <type>Discharge</type>
+        <actionCode>H12300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsfa00</systemCode>
+            <name>Foreign Affairs Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Committee on Foreign Affairs discharged.</text>
+        <type>Committee</type>
+        <actionCode>5500</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsfa00</systemCode>
+            <name>Foreign Affairs Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Reported (Amended) by the Committee on Financial Services. H. Rept. 119-977, Part I.</text>
+        <type>Committee</type>
+        <actionCode>H12200</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsba00</systemCode>
+            <name>Financial Services Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Reported (Amended) by the Committee on Financial Services. H. Rept. 119-977, Part I.</text>
+        <type>Committee</type>
+        <actionCode>5000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsba00</systemCode>
+            <name>Financial Services Committee</name>
+          </item>
+        </committees>
+      </item>
       <item>
         <actionDate>2025-07-22</actionDate>
         <committees>
@@ -314,8 +435,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2025-07-22</actionDate>
-      <text>Ordered to be Reported (Amended) by the Yeas and Nays: 31 - 23.</text>
+      <actionDate>2026-12-31</actionDate>
+      <text>Placed on the Union Calendar, Calendar No. 850.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

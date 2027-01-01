@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>7362</number>
-    <updateDate>2026-10-06T18:50:24Z</updateDate>
-    <updateDateIncludingText>2026-10-06T18:50:24Z</updateDateIncludingText>
+    <updateDate>2027-01-01T09:05:45Z</updateDate>
+    <updateDateIncludingText>2027-01-01T09:05:45Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -14,11 +14,31 @@
     <constitutionalAuthorityStatementText><![CDATA[<pre>[Congressional Record Volume 172, Number 25 (Wednesday, February 4, 2026)][House]From the Congressional Record Online through the Government Publishing Office [<a href="https://www.gpo.gov">www.gpo.gov</a>]By Mr. GROTHMAN:H.R. 7362.Congress has the power to enact this legislation pursuantto the following:Article 1 Section 8 of the United States Constitution.[Page H2032]</pre>]]></constitutionalAuthorityStatementText>
     <committees>
       <item>
+        <systemCode>hswm00</systemCode>
+        <name>Ways and Means Committee</name>
+        <chamber>House</chamber>
+        <type>Standing</type>
+        <activities>
+          <item>
+            <name>Discharged From</name>
+            <date>2026-12-31T20:02:01Z</date>
+          </item>
+          <item>
+            <name>Referred To</name>
+            <date>2026-02-04T15:05:10Z</date>
+          </item>
+        </activities>
+      </item>
+      <item>
         <systemCode>hsed00</systemCode>
         <name>Education and Workforce Committee</name>
         <chamber>House</chamber>
         <type>Standing</type>
         <activities>
+          <item>
+            <name>Reported By</name>
+            <date>2026-12-31T20:01:00Z</date>
+          </item>
           <item>
             <name>Markup By</name>
             <date>2026-05-21T20:08:08Z</date>
@@ -26,18 +46,6 @@
           <item>
             <name>Referred To</name>
             <date>2026-02-04T15:05:05Z</date>
-          </item>
-        </activities>
-      </item>
-      <item>
-        <systemCode>hswm00</systemCode>
-        <name>Ways and Means Committee</name>
-        <chamber>House</chamber>
-        <type>Standing</type>
-        <activities>
-          <item>
-            <name>Referred To</name>
-            <date>2026-02-04T15:05:10Z</date>
           </item>
         </activities>
       </item>
@@ -61,6 +69,83 @@
       </item>
     </relatedBills>
     <actions>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Placed on the Union Calendar, Calendar No. 857.</text>
+        <type>Calendars</type>
+        <actionCode>H12410</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <calendarNumber>
+          <calendar>U00857</calendar>
+        </calendarNumber>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Committee on Ways and Means discharged.</text>
+        <type>Discharge</type>
+        <actionCode>H12300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hswm00</systemCode>
+            <name>Ways and Means Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Committee on Ways and Means discharged.</text>
+        <type>Committee</type>
+        <actionCode>5500</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hswm00</systemCode>
+            <name>Ways and Means Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-984, Part I.</text>
+        <type>Committee</type>
+        <actionCode>H12200</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsed00</systemCode>
+            <name>Education and Workforce Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-984, Part I.</text>
+        <type>Committee</type>
+        <actionCode>5000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsed00</systemCode>
+            <name>Education and Workforce Committee</name>
+          </item>
+        </committees>
+      </item>
       <item>
         <actionDate>2026-05-21</actionDate>
         <committees>
@@ -349,8 +434,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-05-21</actionDate>
-      <text>Ordered to be Reported (Amended) by the Yeas and Nays: 22 - 12.</text>
+      <actionDate>2026-12-31</actionDate>
+      <text>Placed on the Union Calendar, Calendar No. 857.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

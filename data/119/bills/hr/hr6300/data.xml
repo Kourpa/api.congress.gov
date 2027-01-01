@@ -1,4 +1,4 @@
-<bill session="119" type="h" number="6300" updated="2026-09-19T23:38:30Z">
+<bill session="119" type="h" number="6300" updated="2027-01-01T09:05:29Z">
   <state datetime="2026-02-11">REPORTED</state>
   <status>
     <unknown datetime="2026-02-11"/>
@@ -39,12 +39,21 @@
     <action datetime="2026-02-11" state="REPORTED">
       <text>Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 25 - 14.</text>
     </action>
+    <action datetime="2026-12-31">
+      <text>Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-1004, Part I.</text>
+    </action>
+    <action datetime="2026-12-31">
+      <text>Committee on Agriculture discharged.</text>
+    </action>
+    <calendar datetime="2026-12-31" calendar="Union" number="877">
+      <text>Placed on the Union Calendar, Calendar No. 877.</text>
+    </calendar>
   </actions>
   <committees>
-    <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Markup By, Discharged, Referred To"/>
-    <committee code="HSII10" name="House Natural Resources" subcommittee="Federal Lands" activity="Hearings By (Subcommittee), Referral"/>
-    <committee code="HSAG" name="House Agriculture" subcommittee="" activity="Referred To"/>
+    <committee code="HSAG" name="House Agriculture" subcommittee="" activity="Discharged From, Referred To"/>
     <committee code="HSAG15" name="House Agriculture" subcommittee="Forestry and Horticulture" activity="Referral"/>
+    <committee code="HSII" name="House Natural Resources" subcommittee="" activity="Reported By, Markup By, Discharged, Referred To"/>
+    <committee code="HSII10" name="House Natural Resources" subcommittee="Federal Lands" activity="Hearings By (Subcommittee), Referral"/>
   </committees>
   <relatedbills>
     <bill session="119" type="s" number="2787" relation="unknown"/>

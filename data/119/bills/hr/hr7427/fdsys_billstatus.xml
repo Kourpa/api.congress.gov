@@ -3,8 +3,8 @@
   <version>3.0.0</version>
   <bill>
     <number>7427</number>
-    <updateDate>2026-10-01T18:35:29Z</updateDate>
-    <updateDateIncludingText>2026-10-01T18:35:29Z</updateDateIncludingText>
+    <updateDate>2027-01-01T09:05:23Z</updateDate>
+    <updateDateIncludingText>2027-01-01T09:05:23Z</updateDateIncludingText>
     <originChamber>House</originChamber>
     <originChamberCode>H</originChamberCode>
     <type>HR</type>
@@ -13,6 +13,22 @@
     <legislationUrl>https://www.congress.gov/bill/119th-congress/house-bill/7427</legislationUrl>
     <constitutionalAuthorityStatementText><![CDATA[<pre>[Congressional Record Volume 172, Number 27 (Monday, February 9, 2026)][House]From the Congressional Record Online through the Government Publishing Office [<a href="https://www.gpo.gov">www.gpo.gov</a>]By Mr. GOLDMAN of New York:H.R. 7427.Congress has the power to enact this legislation pursuantto the following:Under Article I, Section 8 of the Constitution, Congresshas the power ``to make all Laws which shall be necessary andproper for carrying into the Execution for the foregoingPowers, and all other Powers vested by this Constitution inthe Government of the United States, or any Department orOfficer thereof.''[Page H2096]</pre>]]></constitutionalAuthorityStatementText>
     <committees>
+      <item>
+        <systemCode>hsju00</systemCode>
+        <name>Judiciary Committee</name>
+        <chamber>House</chamber>
+        <type>Standing</type>
+        <activities>
+          <item>
+            <name>Discharged From</name>
+            <date>2026-12-31T20:21:37Z</date>
+          </item>
+          <item>
+            <name>Referred To</name>
+            <date>2026-02-09T17:00:10Z</date>
+          </item>
+        </activities>
+      </item>
       <item>
         <systemCode>hshm00</systemCode>
         <name>Homeland Security Committee</name>
@@ -40,6 +56,10 @@
         </subcommittees>
         <activities>
           <item>
+            <name>Reported By</name>
+            <date>2026-12-31T20:21:00Z</date>
+          </item>
+          <item>
             <name>Markup By</name>
             <date>2026-06-24T13:55:42Z</date>
           </item>
@@ -49,20 +69,85 @@
           </item>
         </activities>
       </item>
-      <item>
-        <systemCode>hsju00</systemCode>
-        <name>Judiciary Committee</name>
-        <chamber>House</chamber>
-        <type>Standing</type>
-        <activities>
-          <item>
-            <name>Referred To</name>
-            <date>2026-02-09T17:00:10Z</date>
-          </item>
-        </activities>
-      </item>
     </committees>
     <actions>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Placed on the Union Calendar, Calendar No. 867.</text>
+        <type>Calendars</type>
+        <actionCode>H12410</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <calendarNumber>
+          <calendar>U00867</calendar>
+        </calendarNumber>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Committee on the Judiciary discharged.</text>
+        <type>Discharge</type>
+        <actionCode>H12300</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsju00</systemCode>
+            <name>Judiciary Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Committee on the Judiciary discharged.</text>
+        <type>Committee</type>
+        <actionCode>5500</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hsju00</systemCode>
+            <name>Judiciary Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Reported (Amended) by the Committee on Homeland Security. H. Rept. 119-994, Part I.</text>
+        <type>Committee</type>
+        <actionCode>H12200</actionCode>
+        <sourceSystem>
+          <code>2</code>
+          <name>House floor actions</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hshm00</systemCode>
+            <name>Homeland Security Committee</name>
+          </item>
+        </committees>
+      </item>
+      <item>
+        <actionDate>2026-12-31</actionDate>
+        <text>Reported (Amended) by the Committee on Homeland Security. H. Rept. 119-994, Part I.</text>
+        <type>Committee</type>
+        <actionCode>5000</actionCode>
+        <sourceSystem>
+          <code>9</code>
+          <name>Library of Congress</name>
+        </sourceSystem>
+        <committees>
+          <item>
+            <systemCode>hshm00</systemCode>
+            <name>Homeland Security Committee</name>
+          </item>
+        </committees>
+      </item>
       <item>
         <actionDate>2026-06-24</actionDate>
         <committees>
@@ -328,8 +413,8 @@
       </item>
     </textVersions>
     <latestAction>
-      <actionDate>2026-06-24</actionDate>
-      <text>Ordered to be Reported (Amended) by the Yeas and Nays: 28 - 2.</text>
+      <actionDate>2026-12-31</actionDate>
+      <text>Placed on the Union Calendar, Calendar No. 867.</text>
     </latestAction>
   </bill>
   <dublinCore xmlns:dc="http://purl.org/dc/elements/1.1/">

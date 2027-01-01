@@ -48,6 +48,36 @@
       "status": "REPORTED",
       "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 22 - 12.",
       "type": "ordered-reported"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12200",
+      "committees": [
+        "HSED"
+      ],
+      "references": [],
+      "text": "Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-984, Part I.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12300",
+      "committees": [
+        "HSWM"
+      ],
+      "references": [],
+      "text": "Committee on Ways and Means discharged.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12410",
+      "calendar": "Union",
+      "number": "857",
+      "references": [],
+      "text": "Placed on the Union Calendar, Calendar No. 857.",
+      "type": "calendar",
+      "under": null
     }
   ],
   "amendments": [],
@@ -58,18 +88,20 @@
   "committees": [
     {
       "activity": [
+        "Discharged From",
+        "Referred To"
+      ],
+      "committee": "House Ways and Means",
+      "committee_id": "HSWM"
+    },
+    {
+      "activity": [
+        "Reported By",
         "Markup By",
         "Referred To"
       ],
       "committee": "House Education and Workforce",
       "committee_id": "HSED"
-    },
-    {
-      "activity": [
-        "Referred To"
-      ],
-      "committee": "House Ways and Means",
-      "committee_id": "HSWM"
     }
   ],
   "congress": "119",
@@ -246,6 +278,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-10-06T18:50:24Z",
+  "updated_at": "2027-01-01T09:05:45Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7362.xml"
 }

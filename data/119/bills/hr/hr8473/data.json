@@ -88,6 +88,46 @@
       "status": "REPORTED",
       "text": "Ordered to be Reported by Unanimous Consent.",
       "type": "ordered-reported"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12200",
+      "committees": [
+        "HSII"
+      ],
+      "references": [],
+      "text": "Reported by the Committee on Natural Resources. H. Rept. 119-1001, Part I.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12300",
+      "committees": [
+        "HSIF"
+      ],
+      "references": [],
+      "text": "Committee on Energy and Commerce discharged.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12300",
+      "committees": [
+        "HSAG"
+      ],
+      "references": [],
+      "text": "Committee on Agriculture discharged.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12410",
+      "calendar": "Union",
+      "number": "874",
+      "references": [],
+      "text": "Placed on the Union Calendar, Calendar No. 874.",
+      "type": "calendar",
+      "under": null
     }
   ],
   "amendments": [],
@@ -98,6 +138,23 @@
   "committees": [
     {
       "activity": [
+        "Discharged From",
+        "Referred To"
+      ],
+      "committee": "House Agriculture",
+      "committee_id": "HSAG"
+    },
+    {
+      "activity": [
+        "Discharged From",
+        "Referred To"
+      ],
+      "committee": "House Energy and Commerce",
+      "committee_id": "HSIF"
+    },
+    {
+      "activity": [
+        "Reported By",
         "Markup By",
         "Referred To"
       ],
@@ -114,20 +171,6 @@
       "committee_id": "HSII",
       "subcommittee": "Subcommittee on Indian and Insular Affairs",
       "subcommittee_id": "24"
-    },
-    {
-      "activity": [
-        "Referred To"
-      ],
-      "committee": "House Agriculture",
-      "committee_id": "HSAG"
-    },
-    {
-      "activity": [
-        "Referred To"
-      ],
-      "committee": "House Energy and Commerce",
-      "committee_id": "HSIF"
     }
   ],
   "congress": "119",
@@ -204,6 +247,6 @@
       "type": "short"
     }
   ],
-  "updated_at": "2026-11-20T09:07:47Z",
+  "updated_at": "2027-01-01T09:05:39Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8473.xml"
 }

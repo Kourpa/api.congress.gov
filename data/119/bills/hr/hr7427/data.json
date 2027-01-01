@@ -78,6 +78,36 @@
       "status": "REPORTED",
       "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 28 - 2.",
       "type": "ordered-reported"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12200",
+      "committees": [
+        "HSHM"
+      ],
+      "references": [],
+      "text": "Reported (Amended) by the Committee on Homeland Security. H. Rept. 119-994, Part I.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12300",
+      "committees": [
+        "HSJU"
+      ],
+      "references": [],
+      "text": "Committee on the Judiciary discharged.",
+      "type": "action"
+    },
+    {
+      "acted_at": "2026-12-31",
+      "action_code": "H12410",
+      "calendar": "Union",
+      "number": "867",
+      "references": [],
+      "text": "Placed on the Union Calendar, Calendar No. 867.",
+      "type": "calendar",
+      "under": null
     }
   ],
   "amendments": [],
@@ -88,6 +118,15 @@
   "committees": [
     {
       "activity": [
+        "Discharged From",
+        "Referred To"
+      ],
+      "committee": "House Judiciary",
+      "committee_id": "HSJU"
+    },
+    {
+      "activity": [
+        "Reported By",
         "Markup By",
         "Referred To"
       ],
@@ -104,13 +143,6 @@
       "committee_id": "HSHM",
       "subcommittee": "Subcommittee on Counterterrorism and Intelligence",
       "subcommittee_id": "05"
-    },
-    {
-      "activity": [
-        "Referred To"
-      ],
-      "committee": "House Judiciary",
-      "committee_id": "HSJU"
     }
   ],
   "congress": "119",
@@ -211,6 +243,6 @@
       "type": "official"
     }
   ],
-  "updated_at": "2026-10-01T18:35:29Z",
+  "updated_at": "2027-01-01T09:05:23Z",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7427.xml"
 }
