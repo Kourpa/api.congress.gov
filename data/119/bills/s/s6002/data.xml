@@ -1,4 +1,4 @@
-<bill session="119" type="s" number="6002" updated="2026-12-29T03:08:20Z">
+<bill session="119" type="s" number="6002" updated="2027-01-02T04:00:00Z">
   <state datetime="2026-12-16">REFERRED</state>
   <status>
     <introduced datetime="2026-12-16"/>
@@ -24,7 +24,13 @@
   <committees>
     <committee code="SSEG" name="Senate Energy and Natural Resources" subcommittee="" activity="Referred To"/>
   </committees>
-  <relatedbills/>
-  <subjects/>
+  <relatedbills>
+    <bill session="119" type="h" number="11493" relation="identical"/>
+    <bill session="118" type="s" number="5530" relation="cross-congress related"/>
+    <bill session="118" type="h" number="10428" relation="cross-congress related"/>
+  </relatedbills>
+  <subjects>
+    <term name="Environmental protection"/>
+  </subjects>
   <amendments/>
 </bill>
